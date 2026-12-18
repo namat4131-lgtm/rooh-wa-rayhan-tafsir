@@ -1,2 +1,63 @@
-# rooh-wa-rayhan-tafsir
-Rooh wa Rayhan tafsir data (Tafsir Center CC BY 4.0), loaded on demand
+# روح وريحان — بيانات التفسير
+
+بيانات التفسير الخاصة بتطبيق «روح وريحان»، تُحمَّل عند الطلب وقت
+التشغيل ولا تدخل حزمة التطبيق. تطبيق روح وريحان صدقة جارية عن
+رمضان أحمد الشداد رحمه الله وعن موتى المسلمين.
+
+## المحتوى
+
+- `data/tafsir/saadi/` — تفسير السعدي، 114 ملفاً (ملف لكل سورة)
+- `data/tafsir/ibnkathir/` — تفسير ابن كثير، 114 ملفاً
+- `data/tafsir/tabari/` — تفسير الطبري، 114 ملفاً
+- `data/tafsir/baghawi/` — تفسير البغوي، 114 ملفاً
+- `data/tafsir/irab/` — إعراب القرآن، 114 ملفاً
+- `data/tafsir/words/` — معاني الكلمات، 114 ملفاً
+- `data/tafsir/asbab/all.json.gz.b64` — أسباب النزول (201 آية في 50 سورة؛
+  ما لا سبب موثقاً له يُقال صراحة ولا يُختلق)
+- `public/data/tafsir-by-page.json` — التفسير الميسر مرتباً على 604
+  صفحات و6,236 آية
+
+المجموع 686 ملف بيانات (685 ملفاً بصيغة `.json.gz.b64` + ملف الميسر).
+
+تفسير القرطبي غير موجود هنا: معلّق حقوقياً حتى يثبت إذن مكتوب، فلا
+يُعرض نصه ولا يُجلب ولا يُخزَّن.
+
+## الصيغة
+
+كل ملف `.json.gz.b64` نص base64 لبايتات gzip لملف JSON:
+
+- التفاسير والإعراب: كائن مفاتيحه أرقام الآيات (`"1"`، `"2"`، …)
+  وقيمه نص التفسير للآية.
+- معاني الكلمات: كائن مفاتيحه أرقام الآيات وقيمه أزواج
+  `[الكلمة، المعنى]` بترتيب الآية.
+- أسباب النزول: كائن مفاتيحه أرقام السور ثم أرقام الآيات.
+- التفسير الميسر: JSON مباشر مرتب بالصفحات.
+
+عند الجلب يُفك base64 ثم يُفك ضغط gzip. تطبيع عرضي فقط: وسوم
+`<br>` تصبح أسطراً جديدة ووسوم `div` تُحذف عند العرض، دون تغيير
+أي كلمة من نص المصدر.
+
+## المصدر والترخيص
+
+المصدر: مركز تفسير للدراسات القرآنية (https://tafsir.net)، قاعدة
+البيانات المنشورة `tafsircenter/tafsir-mcp-data`، مراجعة
+`dbbfa77518a724a10e72d8d7fd48d2d36a50fa9e`، بصمة `quran.db`:
+`10e61f615ab5e6a3440e8ecc8ba1dc2273d12cd9048752760fe53a44d191cc27`.
+
+الترخيص: CC BY 4.0 مع النسبة إلى مركز تفسير للدراسات القرآنية
+(https://tafsir.net). التفسير الميسر كتاب مجمع الملك فهد لطباعة
+المصحف الشريف، والنص الرقمي من مركز تفسير بترخيصه أعلاه؛ لا ادعاء
+إذن مباشر من المجمع زيادة على ترخيص المركز.
+
+التفاصيل الكاملة في `ATTRIBUTION.md` و`sources-manifest.json`،
+وبصمات كل ملف في `audit.json`.
+
+## الروابط الخام
+
+```
+https://raw.githubusercontent.com/namat4131-lgtm/rooh-wa-rayhan-tafsir/main/data/tafsir/<المصدر>/<رقم-السورة>.json.gz.b64
+https://raw.githubusercontent.com/namat4131-lgtm/rooh-wa-rayhan-tafsir/main/data/tafsir/asbab/all.json.gz.b64
+https://raw.githubusercontent.com/namat4131-lgtm/rooh-wa-rayhan-tafsir/main/public/data/tafsir-by-page.json
+```
+
+المصادر: `saadi`، `ibnkathir`، `tabari`، `baghawi`، `irab`، `words`.

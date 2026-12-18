@@ -1,0 +1,4813 @@
+{
+ "repo": "namat4131-lgtm/rooh-wa-rayhan-tafsir",
+ "transferredAt": "2026-12-18",
+ "sourceRepository": "nawafalchaddad-hash/rawh-wa-rayhan-quran",
+ "sourceMainCommit": "a43e1dde58bd2ae6f1368a25ac76abf1982bf3d7",
+ "method": "byte-for-byte via GitHub git blob API; git blob SHA of every file verified identical to source",
+ "files": [
+  {
+   "sourcePath": "data/tafsir/asbab/all.json.gz.b64",
+   "path": "data/tafsir/asbab/all.json.gz.b64",
+   "size": 198069,
+   "gitBlobSha": "348d659e1af160d2e01a653257552bf4ff2b036e",
+   "sha256": "a585c8424eb1f6b70d93dc4ccbfdb01ebc8dbc3b9448be2f8b2e46146d08c5ec"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/1.json.gz.b64",
+   "path": "data/tafsir/baghawi/1.json.gz.b64",
+   "size": 16782,
+   "gitBlobSha": "50465ee81b84daa4676f0550f100d647ccca917b",
+   "sha256": "21265925b0b7109d3b144d11fa48bb3abaf6f5c7418aedb319a65dfab72c0255"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/10.json.gz.b64",
+   "path": "data/tafsir/baghawi/10.json.gz.b64",
+   "size": 55485,
+   "gitBlobSha": "79538ffb08ad6d35fb297cb85f7dcf60c605fc91",
+   "sha256": "997a9a4a872ab23bfda7cb4d63c79c549e63025e793ca09493315d9a21c45bd1"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/100.json.gz.b64",
+   "path": "data/tafsir/baghawi/100.json.gz.b64",
+   "size": 4779,
+   "gitBlobSha": "c3473a81ec3e357b12a1f4b477572ca8f7c08795",
+   "sha256": "56ba871ea16847a7bdb4e22d7ea98c14b789057613bf85f554bddc16734363a3"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/101.json.gz.b64",
+   "path": "data/tafsir/baghawi/101.json.gz.b64",
+   "size": 2059,
+   "gitBlobSha": "dc9cb6f4ce0414d8dd7e2197adca331888771c3f",
+   "sha256": "f1a9a7a252641d5feb47318e6a73fecd6c978c76654db017470c07c3605e7aec"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/102.json.gz.b64",
+   "path": "data/tafsir/baghawi/102.json.gz.b64",
+   "size": 7595,
+   "gitBlobSha": "2104fbb39926d25816883347bb46afa6404d89c0",
+   "sha256": "58120ceac565e0bf3a79bc15a4a7cf97d93b1620d0ee247e5aa399cdd7b04dba"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/103.json.gz.b64",
+   "path": "data/tafsir/baghawi/103.json.gz.b64",
+   "size": 1703,
+   "gitBlobSha": "1412fe55b8d6901f48fb2891b30074270c812f28",
+   "sha256": "b0aab1f6ad7f161b355ee3691d529808ff4fb1640e9577095fe4043765b77cb8"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/104.json.gz.b64",
+   "path": "data/tafsir/baghawi/104.json.gz.b64",
+   "size": 3976,
+   "gitBlobSha": "264aa77997f6bfbba46c849e959aace200c4125d",
+   "sha256": "f253dcd0e228ac4d2c40b763985ec8457d338b3998bc09cc3380bffe1efdee4c"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/105.json.gz.b64",
+   "path": "data/tafsir/baghawi/105.json.gz.b64",
+   "size": 11704,
+   "gitBlobSha": "5a222b9084fe0f5101e1535304a92b3ab93179df",
+   "sha256": "6607a8c077b0da67d132d2311c5ef099afc6977d6432f7970a9de550ba47da5c"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/106.json.gz.b64",
+   "path": "data/tafsir/baghawi/106.json.gz.b64",
+   "size": 5755,
+   "gitBlobSha": "310d1a427253466533fdd1753f29315fa1dff12d",
+   "sha256": "7ed2845104d64e22df444a9386515edb7fc95580e38d1553ed17ca004560cc4e"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/107.json.gz.b64",
+   "path": "data/tafsir/baghawi/107.json.gz.b64",
+   "size": 4110,
+   "gitBlobSha": "7a43a691cd87a2066be3bb9146ff12ba036037c6",
+   "sha256": "4f97d6577804b68c506d57fe1895ebfc7f051b4a9790444f5a206dbf45eb5a35"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/108.json.gz.b64",
+   "path": "data/tafsir/baghawi/108.json.gz.b64",
+   "size": 7068,
+   "gitBlobSha": "b27e3102ead270596698c848530749fc5b8025b0",
+   "sha256": "acfa48f4c89793cc25a629b7d447136a8675d960f07b9af50a9f6697a5167b08"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/109.json.gz.b64",
+   "path": "data/tafsir/baghawi/109.json.gz.b64",
+   "size": 3340,
+   "gitBlobSha": "b96331c01c090ac6a79269e7474e3efcbf8d2ed4",
+   "sha256": "f34360c7bccc5d0b30957cdae2acf1b446d062a4a334343bb10e554c75d400dd"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/11.json.gz.b64",
+   "path": "data/tafsir/baghawi/11.json.gz.b64",
+   "size": 74099,
+   "gitBlobSha": "25886a95865831ae168c0a9edb1393b67c0ab284",
+   "sha256": "a77125f8eca46d071352480042b212d35869760cb853417f78cfa6a841181a64"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/110.json.gz.b64",
+   "path": "data/tafsir/baghawi/110.json.gz.b64",
+   "size": 18006,
+   "gitBlobSha": "73244b4665dba3bbe995f150433d9049a44268ad",
+   "sha256": "6080b4eef61788ca9dd64c8056e5aa37b7288cf9132dfbb63e719d22803694fd"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/111.json.gz.b64",
+   "path": "data/tafsir/baghawi/111.json.gz.b64",
+   "size": 5107,
+   "gitBlobSha": "a60d545bf5edcf2daf26d8ae23193ff4846abab4",
+   "sha256": "3aac899f009ae59e4fc7ef802f07c19a8cb74b097a6eabadd2003a249b999360"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/112.json.gz.b64",
+   "path": "data/tafsir/baghawi/112.json.gz.b64",
+   "size": 6071,
+   "gitBlobSha": "7aecc0ec4af39d79e8777aa9b13c72465faa0a42",
+   "sha256": "ef99a7e1d20256dfdaefcb3d5967eaeb05d185113523385f3b8a157a9549dd3f"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/113.json.gz.b64",
+   "path": "data/tafsir/baghawi/113.json.gz.b64",
+   "size": 6412,
+   "gitBlobSha": "ceb550136649d19acdea9c364a921996e693910e",
+   "sha256": "01a7b988e8c7f021a92e5359d660246a6896093bf3196b25f86b9ace239b3e1a"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/114.json.gz.b64",
+   "path": "data/tafsir/baghawi/114.json.gz.b64",
+   "size": 4519,
+   "gitBlobSha": "4e9c484373900d11c5ee7fd75d880476559a7ff2",
+   "sha256": "2c454f85c9b6c7f62228acdbc6da8f4d85994d5ed43279f2cf92736f96184925"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/12.json.gz.b64",
+   "path": "data/tafsir/baghawi/12.json.gz.b64",
+   "size": 123030,
+   "gitBlobSha": "a269c0843540d236558ae652ad3acae0cc0223e4",
+   "sha256": "0f8013ab99a03d4782933e94b32ea8263c64c3d0058d49dee59ac4a33fd6ed23"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/13.json.gz.b64",
+   "path": "data/tafsir/baghawi/13.json.gz.b64",
+   "size": 58439,
+   "gitBlobSha": "f6b4c7c6b09d9ed1ffd49b8f8fbc4c23c7c8a26f",
+   "sha256": "c996ea532581ebc54b93fe9567dd2d44328606308c98ca1609e75569e138b67f"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/14.json.gz.b64",
+   "path": "data/tafsir/baghawi/14.json.gz.b64",
+   "size": 47218,
+   "gitBlobSha": "3483810db0a319d713e046547c4abe799eb09ec4",
+   "sha256": "dd2d75b30772aa9bff31d4023b6665b9613eb719a03b8656ea2d7367d8b7ed36"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/15.json.gz.b64",
+   "path": "data/tafsir/baghawi/15.json.gz.b64",
+   "size": 47542,
+   "gitBlobSha": "90afa16496b0decc42356ee20d1cca183c71fc59",
+   "sha256": "d0aa1a9d11aa59bcb2a3f153e42bfafc52fbabf89c8c46ff4c2b7428022634f2"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/16.json.gz.b64",
+   "path": "data/tafsir/baghawi/16.json.gz.b64",
+   "size": 69637,
+   "gitBlobSha": "dd8527582c62a12d67c8e361589674e36d840d2a",
+   "sha256": "c83d704a2265987b4348028e889a80d178f8dace6c3cd82772da869151308614"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/17.json.gz.b64",
+   "path": "data/tafsir/baghawi/17.json.gz.b64",
+   "size": 129020,
+   "gitBlobSha": "b9fb512f969f0d0424b95c088c23bbabf58c6f27",
+   "sha256": "d5489a3c4123bc93a0e2e71291c115f7ffb14d2626a55f8e92c77eb6bf4e1c66"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/18.json.gz.b64",
+   "path": "data/tafsir/baghawi/18.json.gz.b64",
+   "size": 110475,
+   "gitBlobSha": "834ead4febf3157a3c6d8ebef3620644ecc0afa0",
+   "sha256": "36f94349c7c377b364a2934290e2a8ef5c0d30b7643939d2c5c2a9e2d2c823da"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/19.json.gz.b64",
+   "path": "data/tafsir/baghawi/19.json.gz.b64",
+   "size": 62050,
+   "gitBlobSha": "edfae24649b6cc9369a46d8157fae223e4af129b",
+   "sha256": "9b088ef54920b4bdc798fab00c12bcea54979de64a72e772adbc550e8bc8b675"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/2.json.gz.b64",
+   "path": "data/tafsir/baghawi/2.json.gz.b64",
+   "size": 524062,
+   "gitBlobSha": "c3863a04f9a2e445d2ac279aeb013172880af3b9",
+   "sha256": "c6da0141ddf82103f33891e8396583520eafea6cec96f89ee47c360248fca1e0"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/20.json.gz.b64",
+   "path": "data/tafsir/baghawi/20.json.gz.b64",
+   "size": 63307,
+   "gitBlobSha": "461154676c257a682c1c6f206ecaee444800f029",
+   "sha256": "137a93d5c6430648e0ebea588a9e95ab0a7da684cd4c1e1340b410cc8e5819cc"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/21.json.gz.b64",
+   "path": "data/tafsir/baghawi/21.json.gz.b64",
+   "size": 82370,
+   "gitBlobSha": "7b581f794854abcd6fe37f2b2b9ef03eceefb91f",
+   "sha256": "4bd2dd538e9449747c77ee1d62eff31d6c8075e912805ed12c704273ee5ff13c"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/22.json.gz.b64",
+   "path": "data/tafsir/baghawi/22.json.gz.b64",
+   "size": 64393,
+   "gitBlobSha": "e735e18d35ccd910ba5c7f570e72f14dd80a05f0",
+   "sha256": "18152c107f462be300e938dc1d27a3ca5d2ac22fe4f29c1cdc1f5d1f516537c4"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/23.json.gz.b64",
+   "path": "data/tafsir/baghawi/23.json.gz.b64",
+   "size": 40300,
+   "gitBlobSha": "9c9fd4f1cbf5444e000e92088ad29cc795b5a07b",
+   "sha256": "8c0a88defcac6820dfbd6f4dfdc039f8f482ac26c408cc198c55f3434ea18963"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/24.json.gz.b64",
+   "path": "data/tafsir/baghawi/24.json.gz.b64",
+   "size": 100323,
+   "gitBlobSha": "fdae7858464c5c372830522cc93f814e00ea27b4",
+   "sha256": "4ee6ed8b180694fa3a1c5338c6c4ad84e882fac0948928c85fdfe1c12d74f245"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/25.json.gz.b64",
+   "path": "data/tafsir/baghawi/25.json.gz.b64",
+   "size": 50796,
+   "gitBlobSha": "6e61b359b9eecff364471ebf87063d8070b701cb",
+   "sha256": "e5bb8fc503ebdb0b2be7dc7906a280448d435bb51b8271d08edec1b1253460cd"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/26.json.gz.b64",
+   "path": "data/tafsir/baghawi/26.json.gz.b64",
+   "size": 49670,
+   "gitBlobSha": "59640bad3c9cdf715d28896ef4b4a1b6a1a9eeeb",
+   "sha256": "58a5d71fb223438362c1929cde94f79c9a30e4e8857af548f53c3cc45fa2203a"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/27.json.gz.b64",
+   "path": "data/tafsir/baghawi/27.json.gz.b64",
+   "size": 69556,
+   "gitBlobSha": "931806a58d4b5c954b5329df74ffd0d669d1889d",
+   "sha256": "9372fb55242837c149919f46121f4403e471b8952969b42af4fa0f02ea8ddca8"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/28.json.gz.b64",
+   "path": "data/tafsir/baghawi/28.json.gz.b64",
+   "size": 61738,
+   "gitBlobSha": "f43ccef3aff1c1d95c6debf4a5031c6ec3d02ddc",
+   "sha256": "06a8c5f34adb16e9d80516eaf70af5db68e77cf3e895debf2d115ae4f6a71252"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/29.json.gz.b64",
+   "path": "data/tafsir/baghawi/29.json.gz.b64",
+   "size": 39307,
+   "gitBlobSha": "865f8f8695d7e7875f7d59e7bda3961fe58732b4",
+   "sha256": "87a980bc3ad0a294b97ffeb7d48526a87c03632f7563020d10445f81dd237bb2"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/3.json.gz.b64",
+   "path": "data/tafsir/baghawi/3.json.gz.b64",
+   "size": 252536,
+   "gitBlobSha": "cf51eb82a53d21b0a0e10a438427a4378f8cba0b",
+   "sha256": "847edae0dabd46ed7477376a82319f01ad3a54270ddaf347feebf9e609708690"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/30.json.gz.b64",
+   "path": "data/tafsir/baghawi/30.json.gz.b64",
+   "size": 31818,
+   "gitBlobSha": "c0b05e7a503f0c14e42de9bfce1ab6609e9fe0b0",
+   "sha256": "33d493286bb1321447e08a5fdc82494c501bab6caa4a4488ee5fea715dd407d6"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/31.json.gz.b64",
+   "path": "data/tafsir/baghawi/31.json.gz.b64",
+   "size": 18493,
+   "gitBlobSha": "d793b8114439716ef47e777196ddd751abc42807",
+   "sha256": "f13825489a08bfdf5e36db45c4d9923035afc464b2fb2bd0d5fd5a63fba83813"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/32.json.gz.b64",
+   "path": "data/tafsir/baghawi/32.json.gz.b64",
+   "size": 18776,
+   "gitBlobSha": "437064e56a82c965d2779c37fc5fdd158941cbcd",
+   "sha256": "586d1248b53da95ab1b35bd4ec71c166d42d1a35603a1634fff022f5fcdcf8a4"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/33.json.gz.b64",
+   "path": "data/tafsir/baghawi/33.json.gz.b64",
+   "size": 105803,
+   "gitBlobSha": "9b84a00fdcb6f6dd6a4bacd0936cbe1a7f2afe33",
+   "sha256": "7672ba22a9e0f8b44097db11da280ee20194d4977587ad53281355afbba21e66"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/34.json.gz.b64",
+   "path": "data/tafsir/baghawi/34.json.gz.b64",
+   "size": 35068,
+   "gitBlobSha": "c6fe21e299ba1c98f045bbca32c4b8c0af2e4450",
+   "sha256": "6f9e80492594c7d6c0b044d554275b93cc4940ee3a247eb1993673025e8cce92"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/35.json.gz.b64",
+   "path": "data/tafsir/baghawi/35.json.gz.b64",
+   "size": 24183,
+   "gitBlobSha": "bf41857daddc7bb91d9d0df2d58df89b513a9f81",
+   "sha256": "cc0db50cfc9021e31ac0e86151571a00d8c21ed41559abee940a59cae22d9cf5"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/36.json.gz.b64",
+   "path": "data/tafsir/baghawi/36.json.gz.b64",
+   "size": 36458,
+   "gitBlobSha": "8e0bf207cb434fecae8193b371a85767937c9dd9",
+   "sha256": "581e53ec2a0468f27bcba7fd1c6486d0fe53d16215bb51fc85778cc3adf6852a"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/37.json.gz.b64",
+   "path": "data/tafsir/baghawi/37.json.gz.b64",
+   "size": 52324,
+   "gitBlobSha": "5c9fbb03a28c7b52bd55e94d6e79ea5bead09444",
+   "sha256": "ab5d879cbd91d559d6e87f55ab4f98c83b9fef06bd626982b14ac33788312fe9"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/38.json.gz.b64",
+   "path": "data/tafsir/baghawi/38.json.gz.b64",
+   "size": 55262,
+   "gitBlobSha": "9381426026f8486a82770c909634de6f0de02b19",
+   "sha256": "78cf083ecae0c3900eddd191a1199803e15e7e905a535af34d3707299fc0b66a"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/39.json.gz.b64",
+   "path": "data/tafsir/baghawi/39.json.gz.b64",
+   "size": 39992,
+   "gitBlobSha": "2d00fd4da4d4a891a1f3f895eaf55965ac0de78d",
+   "sha256": "7cb1a50566f652fde4794322ccd83431ada4a5375a8913e8484922a3d0fb70ac"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/4.json.gz.b64",
+   "path": "data/tafsir/baghawi/4.json.gz.b64",
+   "size": 250757,
+   "gitBlobSha": "3affc3a209336654ba8d9bb5cb9d38cfbd02e68a",
+   "sha256": "357dc2398078838a052cb92c09c9d4b75e92db77527c492402410ffc5c90a667"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/40.json.gz.b64",
+   "path": "data/tafsir/baghawi/40.json.gz.b64",
+   "size": 33921,
+   "gitBlobSha": "bf445ea659ee3e3c80064f92584b91fde43b2ef1",
+   "sha256": "2782c00ca0cd34a96388615ae13b81b53e9b6324af2ea7eb2fcc441f75e83292"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/41.json.gz.b64",
+   "path": "data/tafsir/baghawi/41.json.gz.b64",
+   "size": 24223,
+   "gitBlobSha": "a64bfdd453e0f67182480534613a4c8ac0ccf502",
+   "sha256": "7690defc95062ff5c5e1305d2052c1a53d4f5edef12ca6c8a80d96d485c14575"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/42.json.gz.b64",
+   "path": "data/tafsir/baghawi/42.json.gz.b64",
+   "size": 27287,
+   "gitBlobSha": "e855b380cb5b49d296ea6cffdf87aae66719a1c1",
+   "sha256": "c26e4f34259cf8718a3291ad716e4aadaf81b85c135aa1b95660ed79f560a32d"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/43.json.gz.b64",
+   "path": "data/tafsir/baghawi/43.json.gz.b64",
+   "size": 30752,
+   "gitBlobSha": "8c2447dac6bca12b0421b401a59a01123931b6a4",
+   "sha256": "2b052e30b8305cbbbf83f5ad016b42ef26a659c207895214a9c5db443e28345d"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/44.json.gz.b64",
+   "path": "data/tafsir/baghawi/44.json.gz.b64",
+   "size": 19635,
+   "gitBlobSha": "749860a51e186527544b0196dc3f63c107d491e1",
+   "sha256": "243dcd29a7abde153455ad3c6f67445514de81248e30e5d6ab5f0823b8f714d3"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/45.json.gz.b64",
+   "path": "data/tafsir/baghawi/45.json.gz.b64",
+   "size": 11125,
+   "gitBlobSha": "7150dcad95e0d5c7a0e41701e7006e5199e24e53",
+   "sha256": "8581d89cef4d5988576dd5debcd06e7c4e6d91cedb042562ce84a4305d8d34cd"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/46.json.gz.b64",
+   "path": "data/tafsir/baghawi/46.json.gz.b64",
+   "size": 34719,
+   "gitBlobSha": "561ffe07e0168f514b7729dbe5d1c741e75a59a1",
+   "sha256": "ad564e1c44c18bf88a308e9a52bcb00be189640e261809b94ea31b2a9b86e53b"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/47.json.gz.b64",
+   "path": "data/tafsir/baghawi/47.json.gz.b64",
+   "size": 21917,
+   "gitBlobSha": "1e20b4346065885f27576c4bd369a20f62143297",
+   "sha256": "815e4eeed1363953ce21718c0d8240f4a0533ece4aed5b99e3eed2cfc0cfd478"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/48.json.gz.b64",
+   "path": "data/tafsir/baghawi/48.json.gz.b64",
+   "size": 51696,
+   "gitBlobSha": "7e37e1507696dd1e83d64da1d963af3060432426",
+   "sha256": "c6e14e63cf3a02d456b968eb16df93e4905d416a3ed1a83bb4a1a77d7c6ce5b4"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/49.json.gz.b64",
+   "path": "data/tafsir/baghawi/49.json.gz.b64",
+   "size": 30578,
+   "gitBlobSha": "e7327c39018ad28c47992972beac40f97228f236",
+   "sha256": "29c2dbb2699812730ca6dce0219ef6a035152eeb825d538d18d4eef39ab7ebbc"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/5.json.gz.b64",
+   "path": "data/tafsir/baghawi/5.json.gz.b64",
+   "size": 183208,
+   "gitBlobSha": "b15b1512341b5db4ff9d4b4940f0afe9824b2dca",
+   "sha256": "03dedf3a70e0aff9095d0e46406d91cdd5443b2dce7f5cb3f2665d1f6cbafa3c"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/50.json.gz.b64",
+   "path": "data/tafsir/baghawi/50.json.gz.b64",
+   "size": 18971,
+   "gitBlobSha": "6139fdbc5bbf2449caa3a9da282ba017d2393f0e",
+   "sha256": "40b366010cde4f67614920cf3031167bc5229f07bad6fb5eb3a00582255456df"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/51.json.gz.b64",
+   "path": "data/tafsir/baghawi/51.json.gz.b64",
+   "size": 15721,
+   "gitBlobSha": "3c1c4a4058fe838e2a853e7008dc892f25e49095",
+   "sha256": "ffe17d51fcc3e820a8bd6635ee94585dad184f91ec54c708cc6faf34e859ca27"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/52.json.gz.b64",
+   "path": "data/tafsir/baghawi/52.json.gz.b64",
+   "size": 18023,
+   "gitBlobSha": "60cfce566e6be67c02a2c746af0732b90b6e3478",
+   "sha256": "3c41241a3ba1f069bf66b603fa5853c1cec8dda7f95203fcb1bcfd328f101e30"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/53.json.gz.b64",
+   "path": "data/tafsir/baghawi/53.json.gz.b64",
+   "size": 32738,
+   "gitBlobSha": "a66356616b78376b2af10c1cf878f1539470fdc4",
+   "sha256": "e6f676fed5e6330380225dfb10b7949bffdf0ff72697b702cffc4de7e6e9ee05"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/54.json.gz.b64",
+   "path": "data/tafsir/baghawi/54.json.gz.b64",
+   "size": 17532,
+   "gitBlobSha": "f43c90e67bb9551f581174ad70f0b5aca3b057ac",
+   "sha256": "c3c04a31d6f408e239127beb77e2c3ce5383c59f4a305fa849d66df5fafebc81"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/55.json.gz.b64",
+   "path": "data/tafsir/baghawi/55.json.gz.b64",
+   "size": 27165,
+   "gitBlobSha": "9ef160a9dd6bda0f2aeda6aca3a45287c1cf28a5",
+   "sha256": "b7c3e09d90557e697447a72bcb5ff7d314394c9b4aa998b5a4f8ae8407619ecc"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/56.json.gz.b64",
+   "path": "data/tafsir/baghawi/56.json.gz.b64",
+   "size": 33641,
+   "gitBlobSha": "9838a07e8dfb0b11ca6fc61f506fea0bedbd8fa5",
+   "sha256": "b4e90fe7b78fd0c453eaa35c06bcffdabcef73ed1fa523cb02f8ec3115459224"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/57.json.gz.b64",
+   "path": "data/tafsir/baghawi/57.json.gz.b64",
+   "size": 23615,
+   "gitBlobSha": "084d1590e84a0e51d0ca250c20203056565d8965",
+   "sha256": "084cced28943d3a6020a6619c02c78e0cc83e4bb820452d1f6a9b74a56417a7d"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/58.json.gz.b64",
+   "path": "data/tafsir/baghawi/58.json.gz.b64",
+   "size": 22845,
+   "gitBlobSha": "3ebcc04ea18b43a82b5ed02908cb19dc7ec419ec",
+   "sha256": "683f59eb2a01c15aa7e64e6c9f4cc4227c4455feee09252a2d674cc535265300"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/59.json.gz.b64",
+   "path": "data/tafsir/baghawi/59.json.gz.b64",
+   "size": 34436,
+   "gitBlobSha": "79ec590ca295d17e3c72ee4e1bf5120e5f36fca5",
+   "sha256": "aa84de672588e2cadf8bfa87b2f576e2dddb92c5ee99f7e457d9a34ca73bc5c0"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/6.json.gz.b64",
+   "path": "data/tafsir/baghawi/6.json.gz.b64",
+   "size": 129632,
+   "gitBlobSha": "6f08313d97b7d84e0a599b1fe4670c667857be24",
+   "sha256": "145d7c018e9b7289698b7bd116e9aaa2d74dbddf884956d307d3303e5f57e153"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/60.json.gz.b64",
+   "path": "data/tafsir/baghawi/60.json.gz.b64",
+   "size": 19250,
+   "gitBlobSha": "025d8f78b953429bec31b69cfb169013d273577b",
+   "sha256": "693f7deb0855dde2a64a8174f27a29d9a0cb85497a641850ee47952b338a8f9f"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/61.json.gz.b64",
+   "path": "data/tafsir/baghawi/61.json.gz.b64",
+   "size": 5423,
+   "gitBlobSha": "9bb33188f78090567ce207d9ca31d6de57c71016",
+   "sha256": "6317bf0bc3d62045076c0494261da691bd60526fc4fd7415afed787f9f167629"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/62.json.gz.b64",
+   "path": "data/tafsir/baghawi/62.json.gz.b64",
+   "size": 20888,
+   "gitBlobSha": "98587a4e61aeb91e1b7a5c8350e6eb732d56ed4d",
+   "sha256": "070e60b717ec71d904d8bcf2d56a7adee84fcf4f680ff44c4e720bc8f7da8c9f"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/63.json.gz.b64",
+   "path": "data/tafsir/baghawi/63.json.gz.b64",
+   "size": 9638,
+   "gitBlobSha": "fe0e7ff6e272cecfa78b7638c3ce517e958d8489",
+   "sha256": "76a034b78c0ef699095683128df9f38ff8217db59718707f13f7e5dc7ed7f382"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/64.json.gz.b64",
+   "path": "data/tafsir/baghawi/64.json.gz.b64",
+   "size": 8227,
+   "gitBlobSha": "dadda194c2289e6d6802aff0092f096edd9f1046",
+   "sha256": "1f3658f50c3002cae8d455da69b5b8b5ccbc86000dbc5b7d59108e2ee0debd29"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/65.json.gz.b64",
+   "path": "data/tafsir/baghawi/65.json.gz.b64",
+   "size": 15968,
+   "gitBlobSha": "ff83249711da2d07cd8e2e5b0db1e50b69d79c3a",
+   "sha256": "561b47e36857a0f6cdc3e918e2adb2e5ba49f648a3c4a369181dd48cb5bf0a3a"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/66.json.gz.b64",
+   "path": "data/tafsir/baghawi/66.json.gz.b64",
+   "size": 16641,
+   "gitBlobSha": "a5980d084751de15a65824b4ac930e8af0ceaa88",
+   "sha256": "15869c3b2ba3e4549f6dce1f1f7cb8878dcd38022d88b5cc7aa65286be1baa3c"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/67.json.gz.b64",
+   "path": "data/tafsir/baghawi/67.json.gz.b64",
+   "size": 10132,
+   "gitBlobSha": "61d994a3ca790c1170555fbcba218c9c9245e83e",
+   "sha256": "95b2484d2e90522b4fded3d6595bf68a749bb09e8f08cad9ab3ebd48d240c23e"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/68.json.gz.b64",
+   "path": "data/tafsir/baghawi/68.json.gz.b64",
+   "size": 27895,
+   "gitBlobSha": "1284bd5b61ba1a537a6cc7179762125999311404",
+   "sha256": "ee94c82224a0f3cea961097a9e64a81ecad373dd5d2a9b349c02977256350cf0"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/69.json.gz.b64",
+   "path": "data/tafsir/baghawi/69.json.gz.b64",
+   "size": 13621,
+   "gitBlobSha": "f0d5b7e14df22e582fdceb838cc695b14e8e9780",
+   "sha256": "33aba7fa8a0c88d58f427982a644bf18ebebad515fd9620ce1c13587cff3a6f5"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/7.json.gz.b64",
+   "path": "data/tafsir/baghawi/7.json.gz.b64",
+   "size": 169283,
+   "gitBlobSha": "309fd02031c6220f3e897a96b3a707f9c8eaa770",
+   "sha256": "375cdfba0de6838ac435cae074b65e8d6a8950925091a70ca9504cfbb9894cc4"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/70.json.gz.b64",
+   "path": "data/tafsir/baghawi/70.json.gz.b64",
+   "size": 11064,
+   "gitBlobSha": "7ff11aa84a9cd1fec04d161a22379fb9979a995b",
+   "sha256": "cfd6e91e31a1f6a29337130476a1531d539a912b6255d5da1adffd945fe95440"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/71.json.gz.b64",
+   "path": "data/tafsir/baghawi/71.json.gz.b64",
+   "size": 9326,
+   "gitBlobSha": "7d14e71ec705a4b2bd289a2f05bcd4510a954ae0",
+   "sha256": "1e342d7ea316888c8135576bf45e38f529c96e3c9e01be5c8d5e75ef20103e6f"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/72.json.gz.b64",
+   "path": "data/tafsir/baghawi/72.json.gz.b64",
+   "size": 11660,
+   "gitBlobSha": "f8219f060bb92c51d97eea9df641c8d3433ba524",
+   "sha256": "f2bcfd13ed89e1f9ba1de6cb059d932d51aa4f0037deff4c5a6819be288bed3f"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/73.json.gz.b64",
+   "path": "data/tafsir/baghawi/73.json.gz.b64",
+   "size": 15708,
+   "gitBlobSha": "772792c07db4538e7d6b539d492e066fb70dbf57",
+   "sha256": "9b9158936961284b391fae32376087dd3a66fbfaed1e7489fafaf1d432cc37a2"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/74.json.gz.b64",
+   "path": "data/tafsir/baghawi/74.json.gz.b64",
+   "size": 19502,
+   "gitBlobSha": "19dfc17397b3e12b15307af20184312150cc9380",
+   "sha256": "9003fd16e8f75ab6e3cc878961e3a56cf72fc4ce413366cb58dca3aab7ff678a"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/75.json.gz.b64",
+   "path": "data/tafsir/baghawi/75.json.gz.b64",
+   "size": 14549,
+   "gitBlobSha": "4470205461462179b349db593f6bf4a23292b41b",
+   "sha256": "faa5038da28c803c572aabf68882d216819ef998d067941b441fd8bda073c586"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/76.json.gz.b64",
+   "path": "data/tafsir/baghawi/76.json.gz.b64",
+   "size": 15964,
+   "gitBlobSha": "0eda4355052701e8541c525993859de9d3ff425b",
+   "sha256": "82201985ecc232d7168ecdf2f0e1db4b3a4b95f186cc24a49a951f492ff99d4c"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/77.json.gz.b64",
+   "path": "data/tafsir/baghawi/77.json.gz.b64",
+   "size": 8013,
+   "gitBlobSha": "6f3db50bebf2133d36de56609357bfcb967f8843",
+   "sha256": "0c1c626ff0f0351a113dff21e048bb74ab2cf475f3b678bbee17d632ebd36ca2"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/78.json.gz.b64",
+   "path": "data/tafsir/baghawi/78.json.gz.b64",
+   "size": 12085,
+   "gitBlobSha": "7f4b4c7fe319eb1715e9a3200a8a266d52c0de86",
+   "sha256": "4632a61efff190a56addd05cc5fa0e8eac0d194ed2bd8a8fffee37b3a554aa8d"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/79.json.gz.b64",
+   "path": "data/tafsir/baghawi/79.json.gz.b64",
+   "size": 11538,
+   "gitBlobSha": "8226a3fb11f245bac9ede572f38948fe3cdc3992",
+   "sha256": "ce715c5e5db6ed4f67ffb8006e860bc492ede3c52b1cc6befd224e766590d3da"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/8.json.gz.b64",
+   "path": "data/tafsir/baghawi/8.json.gz.b64",
+   "size": 87882,
+   "gitBlobSha": "962a1e5e8d07a8af25a2928eef8c99f5f395299a",
+   "sha256": "378f603bbc4612327187dff0e101e2fbd5595558eb48c3308e776a7798af0d78"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/80.json.gz.b64",
+   "path": "data/tafsir/baghawi/80.json.gz.b64",
+   "size": 9524,
+   "gitBlobSha": "50fd8ada2c3ded153de1b25ab85fca2fb9620690",
+   "sha256": "beec5af1c3954ad43df920608caae24b3bd73b41e2a1239c63c479a5507e14eb"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/81.json.gz.b64",
+   "path": "data/tafsir/baghawi/81.json.gz.b64",
+   "size": 11473,
+   "gitBlobSha": "cff56921d309f7ba0fa0141e28be09f869e9a933",
+   "sha256": "a609fa5200eddc3d04c0cf5e53f63c9333806d56839dce6f2e877f61282622a4"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/82.json.gz.b64",
+   "path": "data/tafsir/baghawi/82.json.gz.b64",
+   "size": 4187,
+   "gitBlobSha": "a1787af79f5fdb756306bd4ec3d22817f5d976d5",
+   "sha256": "d12fe8d46cceb8305f845f02eed6ba00ef93d29f70d618cebac8a6fbddff5ccd"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/83.json.gz.b64",
+   "path": "data/tafsir/baghawi/83.json.gz.b64",
+   "size": 14144,
+   "gitBlobSha": "62ba694d2e684eb8800da95867d2429fcf8e56a3",
+   "sha256": "ca84c6fc054d5cf7165d9274c82c20235b0219a5bc5a3b807b3e7e3ccede8926"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/84.json.gz.b64",
+   "path": "data/tafsir/baghawi/84.json.gz.b64",
+   "size": 6878,
+   "gitBlobSha": "4aa36cdf527de6d65552008a82ea217412d6ae76",
+   "sha256": "af5668ad3cb2356d728d7b2f14675700696c0329c2afe95bd7e119484a25559f"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/85.json.gz.b64",
+   "path": "data/tafsir/baghawi/85.json.gz.b64",
+   "size": 14784,
+   "gitBlobSha": "659d73d66d46e775cdf97e974c5c94e47905515b",
+   "sha256": "ee7a8ce95f3e54c550870efb4d298c04fb4dfb68fe12bb0199c607e897e4bc76"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/86.json.gz.b64",
+   "path": "data/tafsir/baghawi/86.json.gz.b64",
+   "size": 4511,
+   "gitBlobSha": "efc41601b27afb71458c3d3ecbb387d3c5eabb46",
+   "sha256": "4bf7974a7aae3ae619c57fbba9f86d6c41ff08715cca0a2833b76d5cc7f200f8"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/87.json.gz.b64",
+   "path": "data/tafsir/baghawi/87.json.gz.b64",
+   "size": 8142,
+   "gitBlobSha": "a1fbed8eed3b5bacbfc573d8d521bb214f411014",
+   "sha256": "dec4d0edb75935c3e8cb45b5a1dfef8aaefbf17513482790a0af53b95451bfb8"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/88.json.gz.b64",
+   "path": "data/tafsir/baghawi/88.json.gz.b64",
+   "size": 7875,
+   "gitBlobSha": "df09f82e5d0d15ecaae3f56ad5611b9b16f7cd9d",
+   "sha256": "79f636588fe2a7980b725c88c8d7882eef87fdaf0946d4a11f9c62374e9ef5a5"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/89.json.gz.b64",
+   "path": "data/tafsir/baghawi/89.json.gz.b64",
+   "size": 16243,
+   "gitBlobSha": "d942b81357b33c4e4b13150d6d92df9ecada5eef",
+   "sha256": "f78d32d8fcccdb0fb6907bb5f738de1697771ef7aa827140cfc3d373b8544fda"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/9.json.gz.b64",
+   "path": "data/tafsir/baghawi/9.json.gz.b64",
+   "size": 165555,
+   "gitBlobSha": "62239749937874cdf4933f49a7c9da9e5c1617bb",
+   "sha256": "1383250533ffd46ac95638fbee50eaa7da7cf926daa9707177ac7427c2577104"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/90.json.gz.b64",
+   "path": "data/tafsir/baghawi/90.json.gz.b64",
+   "size": 8912,
+   "gitBlobSha": "c53438ad2b4600c8154546edcc323d3ed9b76b00",
+   "sha256": "4d6662bcda271066e36418c90a3aa245d60a16a55371bbd773fc4b666e42c013"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/91.json.gz.b64",
+   "path": "data/tafsir/baghawi/91.json.gz.b64",
+   "size": 6659,
+   "gitBlobSha": "5ae30f69137298af31cadd2e692eea5dee4ff10a",
+   "sha256": "793a0475f8ed4f576520dded23ca20b7cddc878f4383cae9975796721b8a183f"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/92.json.gz.b64",
+   "path": "data/tafsir/baghawi/92.json.gz.b64",
+   "size": 7020,
+   "gitBlobSha": "4aed82d252d4ea18adfd008a0671367564b59281",
+   "sha256": "06d40fed7711639775fc6a4fd5e179ded55463171bdea7acd40badf9049e20f7"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/93.json.gz.b64",
+   "path": "data/tafsir/baghawi/93.json.gz.b64",
+   "size": 14784,
+   "gitBlobSha": "01d581b6ac24715a87d50083feab132c90aeca04",
+   "sha256": "880204c408f0d79ec7d073e4b84b3d6490f4f3fbb1ebac0e5e682f5ed8b8e74b"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/94.json.gz.b64",
+   "path": "data/tafsir/baghawi/94.json.gz.b64",
+   "size": 6967,
+   "gitBlobSha": "3a3e440b1a9734f092174a86a8d6ee33e7727932",
+   "sha256": "f62735ee44e1796f641c1ebd59e637faf6d64061d2320462571a91dbbac6d6a5"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/95.json.gz.b64",
+   "path": "data/tafsir/baghawi/95.json.gz.b64",
+   "size": 4645,
+   "gitBlobSha": "6641b8ec485eba727c13bcc861be1096c02834b0",
+   "sha256": "bf6e250a35849ded2449cdc032da36c8312621ac30d17c7863d4d9204b61d0de"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/96.json.gz.b64",
+   "path": "data/tafsir/baghawi/96.json.gz.b64",
+   "size": 7863,
+   "gitBlobSha": "1a102d00c3c3e43eb369b300d6006425c6ce5af0",
+   "sha256": "def323b20e537a4ea5d9619d5f4e7bbda9304d1f1eb1745ef85b0fa0d2a2dc45"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/97.json.gz.b64",
+   "path": "data/tafsir/baghawi/97.json.gz.b64",
+   "size": 11935,
+   "gitBlobSha": "01a80dd3e7ff821aa28257d3a05c7abd998fdd60",
+   "sha256": "21879485d8e3e7c066bd0ad92ed7c23c9aff633c8144102dad658367869bc8f7"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/98.json.gz.b64",
+   "path": "data/tafsir/baghawi/98.json.gz.b64",
+   "size": 4389,
+   "gitBlobSha": "fd40f7d99f96d9aaca79faadb602f97af480f377",
+   "sha256": "f41eefd09661f38538229af833a24fe0c1b71a1f21e4321952af87c190e6a8f9"
+  },
+  {
+   "sourcePath": "data/tafsir/baghawi/99.json.gz.b64",
+   "path": "data/tafsir/baghawi/99.json.gz.b64",
+   "size": 5804,
+   "gitBlobSha": "6229ecc6bd3700df0d799116d03fcb00c5a602d0",
+   "sha256": "34087b84c837325901c082573b22b833a6d471657a87d826b6c649c4cc82c71f"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/1.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/1.json.gz.b64",
+   "size": 132708,
+   "gitBlobSha": "2cd5c4414521fc647fe9b5bf31d7ba035d99f342",
+   "sha256": "14fb27567e6c65c4ad5cce4a00187a29b836b5c141318a79415e4cfdec1a700e"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/10.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/10.json.gz.b64",
+   "size": 102755,
+   "gitBlobSha": "16c5aee4658e476e183740284c789d929eda36d1",
+   "sha256": "1fa7aca9f18db1b3b3f162dad8a1dc0c06b331a467f6e9094bb7eb9795cbf4a9"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/100.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/100.json.gz.b64",
+   "size": 5889,
+   "gitBlobSha": "ad5c1432494620df68c6cc11f551a2c16823fed7",
+   "sha256": "b7ca09a8940f353b9302a5a0972f41b886db57c3da7fda4fabf79765d37bfe10"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/101.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/101.json.gz.b64",
+   "size": 4815,
+   "gitBlobSha": "f2ffdfc69a37897364009d271d70f9b485fc3bce",
+   "sha256": "aa7fb91b3b6d347d5c66f1861a68833852df345123708de9979aadfff6a3e63e"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/102.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/102.json.gz.b64",
+   "size": 11032,
+   "gitBlobSha": "92846a9974d99f02fc6c7b1d42e347e189ddd3c1",
+   "sha256": "46d21733d44eb2a23e316c0fc23ed3c0da808594c95dbfae40c58950306cce9a"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/103.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/103.json.gz.b64",
+   "size": 1974,
+   "gitBlobSha": "ff5f3d3f699bbbf5dc4798d19286500e42553996",
+   "sha256": "0f0a2b613bfbc9ce3f3769ddf651434309a82acc1bca50a81a608d3ed22b3490"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/104.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/104.json.gz.b64",
+   "size": 2914,
+   "gitBlobSha": "c94c77ddf1f1d43cbad246771ee4897c3a81f846",
+   "sha256": "2541cbe36009590d65aecc42873f65403697699737301b45a051845ea2aca8e4"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/105.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/105.json.gz.b64",
+   "size": 13625,
+   "gitBlobSha": "a2d4da0e471bc64c3ddd28fe1750d96218946011",
+   "sha256": "de3bc55c7e1fa1b3d84cd89517b3d3703f4f687f388b620e4d41866d6cd80051"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/106.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/106.json.gz.b64",
+   "size": 3644,
+   "gitBlobSha": "370521992b53c6264a4bc4730c7b9199927a0860",
+   "sha256": "d2bb937ad458a3eef969719f753fde7b473bd19cdb0ebb3fe76c27ea6058a7aa"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/107.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/107.json.gz.b64",
+   "size": 8600,
+   "gitBlobSha": "b7b866e04bcb8aba782457ec79e7a1180a07d816",
+   "sha256": "f0807999415a8020b79a708468c05665a3153720eee6a6541cf7a14894f14cc3"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/108.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/108.json.gz.b64",
+   "size": 10930,
+   "gitBlobSha": "eb2c97c949472b00376b912fa041fef0577b5961",
+   "sha256": "e861102deb7fec5ab7fc0037655d34610e2d04c28f1f9953e30711e0101187fd"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/109.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/109.json.gz.b64",
+   "size": 5253,
+   "gitBlobSha": "9b6e51435ed9af27280941c5d25a82c8ee26f43a",
+   "sha256": "e5a5033626718c6c4e30f4a632e83f16cd58a5b96423ee5ed3ffe342f03b5122"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/11.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/11.json.gz.b64",
+   "size": 96473,
+   "gitBlobSha": "6ee9fcbac3306376e27d37fb92b88258c25186a5",
+   "sha256": "9e5dbc65ab2420d35cb7b17ee2c1dbcd18167cf520bd0db536ad46db815ac7da"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/110.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/110.json.gz.b64",
+   "size": 8102,
+   "gitBlobSha": "04a62cf4373f8fadedd29fe2a9c19afb413bb4f1",
+   "sha256": "b78a6b522829b9b4f4636e23ea83885189991cda555151d8a85795819961176c"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/111.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/111.json.gz.b64",
+   "size": 6537,
+   "gitBlobSha": "33fc96f20618c2a1709f88c16b4f3c5a8badfc21",
+   "sha256": "30befb82ca9fbf391eecc90fe701df7e8ef86ba94a9247f95f1a39b31f1e2299"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/112.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/112.json.gz.b64",
+   "size": 16365,
+   "gitBlobSha": "70ef5945b66f552a943bf0bcce5b973a7e24ea36",
+   "sha256": "dd9870b25052c743edb1ec3916e6834c9a4bbc72beb1bd51197f274a68f62552"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/113.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/113.json.gz.b64",
+   "size": 12766,
+   "gitBlobSha": "1dad36e961aa004fceca5259f3b0c91a29e352f6",
+   "sha256": "d3c1f270ab289609d15a25f8f49c961fdfc33ee0315e0b1670060f2dace4d762"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/114.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/114.json.gz.b64",
+   "size": 10841,
+   "gitBlobSha": "22b33a92fd59d85a03e52e0895577b730a6daaec",
+   "sha256": "11a87975cc6aa6d60545cb8ec90a2456e3a67a3921fe1b1c0d87696ae267113b"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/12.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/12.json.gz.b64",
+   "size": 97272,
+   "gitBlobSha": "46949e61a8626d3f46d6def8f0bcba508627a69a",
+   "sha256": "673095fb47fbf036330175e744e5cad774a8595a2fb711aebafb538e4d925719"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/13.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/13.json.gz.b64",
+   "size": 75205,
+   "gitBlobSha": "e1a41ced8357db23e1e524f6119d453afed69f99",
+   "sha256": "a989c0312bccf76b2ee5e1ac2196ac337428d2c97487acb4c58f70839b9af71b"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/14.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/14.json.gz.b64",
+   "size": 82678,
+   "gitBlobSha": "cf9e625437cc4a4caabe0d83dd5164ab956d9cac",
+   "sha256": "d2852d6b14b5bcbb722d9a58021795c18e4d5bb4a138071aeeaa3fa3755e601f"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/15.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/15.json.gz.b64",
+   "size": 62383,
+   "gitBlobSha": "db85eddd9e380f6e2642c36994bfd70e1f8fb176",
+   "sha256": "3730b9cdc58365d8ef3950a40cd58a541c63c4f6fcd2c16565d25590ad481166"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/16.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/16.json.gz.b64",
+   "size": 95472,
+   "gitBlobSha": "e33da965c8896be004c61a0424e8a95557b26cb9",
+   "sha256": "7fc4d2c1ccca0b1715a5dfe67997c7b82778949b7eb97f984aad0bff8213e556"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/17.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/17.json.gz.b64",
+   "size": 189441,
+   "gitBlobSha": "dd117a97e81c05230deb9961e9d487c31386c986",
+   "sha256": "e042f05180af0a2b3ee1c013aaa9d0ee8f68f4044a51c83fb170a3b7b0ddd9de"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/18.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/18.json.gz.b64",
+   "size": 111172,
+   "gitBlobSha": "59b57efa9e70eddb8c9a79abc77e48a6ebc3d3c3",
+   "sha256": "045efdb01918af91e8c6d0c19ffbbf96436e6134e3bd2db8f4554d08277877c4"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/19.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/19.json.gz.b64",
+   "size": 89515,
+   "gitBlobSha": "4923e907c98119ffc61e4992b744d95f8423d853",
+   "sha256": "74438903b59c44adff1543d0d3cd4ef192abfb9c72fe71c5b0d0a2643e3089bd"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/2.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/2.json.gz.b64",
+   "size": 1046925,
+   "gitBlobSha": "81b1e0afead888f928e6ee74d06562a40ba95e82",
+   "sha256": "55d3e2d8a205aeadb0ad41e14205b9bade8a072e70cb09f382783dc2fe4dbc92"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/20.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/20.json.gz.b64",
+   "size": 88279,
+   "gitBlobSha": "e94c849cf5546056a3533c015bf718c3c8b49b32",
+   "sha256": "bde25347a8650fca8cdd77e6b25a357da8d17fb37450fc7811b57f651ceb5273"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/21.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/21.json.gz.b64",
+   "size": 88421,
+   "gitBlobSha": "a986275fc79d138e26d79f94966d27a6212eec40",
+   "sha256": "c9d018238f5f253d94a1762204bf8246257450ae3acce6f12ad14c11338c4839"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/22.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/22.json.gz.b64",
+   "size": 101535,
+   "gitBlobSha": "f079b297d48fc04c12ba6b74380e712315f28fba",
+   "sha256": "ac1caa28da0275471aca9e99004d4589b6351260906c4d6ee5c971aa0bcd60fd"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/23.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/23.json.gz.b64",
+   "size": 68741,
+   "gitBlobSha": "3e9d47d4f4b26efa05a8f4f1b81fdd21c6258ee3",
+   "sha256": "3aa24fd89e72c5fe43221deec29818b641bbb9f1a4216df4a02838807fd187f3"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/24.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/24.json.gz.b64",
+   "size": 134710,
+   "gitBlobSha": "422828daccaf48ea3cc5d3a8916a0cd9fea12772",
+   "sha256": "5c67645e6449e545518d3547c4594f3ffe12b68b116de81541ef37a564397e1a"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/25.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/25.json.gz.b64",
+   "size": 67667,
+   "gitBlobSha": "1d2a97ad6adde131fe47ed8c36757b73effcdf62",
+   "sha256": "8656ef9c1cae8bb37900ce8bf8ff79b6a56c98f37c6751969d5d386c01a7fdbb"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/26.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/26.json.gz.b64",
+   "size": 88798,
+   "gitBlobSha": "fe253d3920c61e22c2db7ebe889da8193207f19c",
+   "sha256": "f550899bf0a0f35bc5cf1891b0c5f8df4d3da22e8646b8ac51903eb55756793e"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/27.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/27.json.gz.b64",
+   "size": 78334,
+   "gitBlobSha": "d7ab6353af73943d0d4cbe971e4d78e08ec3ac60",
+   "sha256": "8963abb2efe1080a0249ab31b26db0be0c0b686a9e91356dd703fb3abbdf8bd2"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/28.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/28.json.gz.b64",
+   "size": 80850,
+   "gitBlobSha": "740ca2fba79a4eaf1842fa3136b714a77aad03f5",
+   "sha256": "2b9c48aed337f9a263054bc4ed698374e557a9453568e12953a733d8ccf2ac84"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/29.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/29.json.gz.b64",
+   "size": 64952,
+   "gitBlobSha": "83b989a7d77af02eb1e9a6547214c7773b1cc567",
+   "sha256": "ee9461751bff9ece7178d088c7ac13405a84972058d73f1331eb66f0a8e60a82"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/3.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/3.json.gz.b64",
+   "size": 318063,
+   "gitBlobSha": "76b0f24fa8458d555b0920a41e8fe10600fefb38",
+   "sha256": "27325b78ae10d3449038d79e1b443e43d2b4b4c26fd2a7a46d132a58d93c074d"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/30.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/30.json.gz.b64",
+   "size": 65823,
+   "gitBlobSha": "c9ad0510c4dc7b42c079116b1ba498e89e4fc966",
+   "sha256": "05fc2e9f11decef515d235ddded8ad7f0dd9cb8a5bae96c7c77e5d4a0512f4fb"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/31.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/31.json.gz.b64",
+   "size": 60040,
+   "gitBlobSha": "84eb6abb32ed8a579a1f210268c64ea5454ea7b8",
+   "sha256": "78f903a39ee456aac6a6fbb0b7392a70ac05909f317bd7d9e3c3b74c5c0550e9"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/32.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/32.json.gz.b64",
+   "size": 39809,
+   "gitBlobSha": "9f89d666670d1c9792f4881c8e75bed685a3635b",
+   "sha256": "50ab5d5bdfe6112e0a7bf114c890fe594f848e2ce7d569a7db4e101aab6d32d7"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/33.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/33.json.gz.b64",
+   "size": 157376,
+   "gitBlobSha": "735f95d761d6f5654c5e119089113a413c1159be",
+   "sha256": "a03f95026acbb80410186f3c2d874e93104f4508669b082377af47a2fe5f37c7"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/34.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/34.json.gz.b64",
+   "size": 58565,
+   "gitBlobSha": "bd9bad5c8cedcb2a142107aeb1dfe87586d26c4e",
+   "sha256": "d3aabbc3a2cdcf780f1dde00e47ff010243681f1cc4810364f145a84dd543466"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/35.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/35.json.gz.b64",
+   "size": 44628,
+   "gitBlobSha": "31553694500792f8b9ae7f4db3d86447faead864",
+   "sha256": "cf4a8356b944625b9fd470d93d54d1b2823715e90ef1ee07d0b50251f1d68a48"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/36.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/36.json.gz.b64",
+   "size": 68636,
+   "gitBlobSha": "d9dd2e4e99c619aa8f8e81c115326d9cbb42de91",
+   "sha256": "31c0e1e6e634bf999333f4a16b4555c0ce704e6cb2935abcb680cd3af8569662"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/37.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/37.json.gz.b64",
+   "size": 66776,
+   "gitBlobSha": "bbc1105313ec5b0a1172899c51980d583386354b",
+   "sha256": "513ba99b689e321deaae7a2276497894bf356598d03dc0824ea271c98fbb0b10"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/38.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/38.json.gz.b64",
+   "size": 64721,
+   "gitBlobSha": "c83e4d08f8a0ced680d821b15817e7be8de03599",
+   "sha256": "a9e6000c113775af358ecb70065fc30d8070b44e24a4724d3a63c878dcfaf8d4"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/39.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/39.json.gz.b64",
+   "size": 64664,
+   "gitBlobSha": "3e0f0da697edfe4c6e8a62ae7a6638fcb690799a",
+   "sha256": "04b3a6f7fad128ce33a0daf3675fab8d497479009a01ee276a3d3b83d085c347"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/4.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/4.json.gz.b64",
+   "size": 439322,
+   "gitBlobSha": "684d9c02b106a43581ec8ac838738b0b3a52d79c",
+   "sha256": "1598c1b95083d5720e80f0d02924f7d587ca6dfa5a7173975b379321333e7cae"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/40.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/40.json.gz.b64",
+   "size": 68320,
+   "gitBlobSha": "37f5bb5ac45a5fc20b3cbb642d8c815baa4fc007",
+   "sha256": "12e9a42120f8e2efab5967ade3c06a44c3234c8bf6a11adddf2d5724c2c0a6f0"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/41.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/41.json.gz.b64",
+   "size": 43088,
+   "gitBlobSha": "62f83f9012296f786b74b68c39c9d4ebbbef402b",
+   "sha256": "39a93504e902340ddbcbe5a8926470215ed7d9e89d2cfd5978bad05b5f8c3e58"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/42.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/42.json.gz.b64",
+   "size": 72745,
+   "gitBlobSha": "3e2924e8e217d779d675d7d37fed51b6ae94e3dc",
+   "sha256": "691f2bb141573638f353844ca4f70b183a02c7294d1aeb399cb21fca661721ac"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/43.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/43.json.gz.b64",
+   "size": 55112,
+   "gitBlobSha": "f9947cf9fc7cb05bfffb8df4435bfbeb02d37ba1",
+   "sha256": "7ed3589e0ee30a03aa18d80dee01b7ba464da403705f3fc05f23656ce452e7a4"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/44.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/44.json.gz.b64",
+   "size": 43222,
+   "gitBlobSha": "846ee40d6fcb79f1b44403ea9ce8c30e9275a71e",
+   "sha256": "47ab58507ffe9d2e83188935d6e86df82e6c380be9f74e54c72402a914a463e3"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/45.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/45.json.gz.b64",
+   "size": 29544,
+   "gitBlobSha": "40d2061aa1399ca8598b068b3dd4b6b5e2caa071",
+   "sha256": "96da72a95c53b5ea98e7f3ce741d7f69cbcf30b41abfd6687d1293e883bd0e83"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/46.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/46.json.gz.b64",
+   "size": 65738,
+   "gitBlobSha": "a39ae9a15a0990dd478accb68c2da6aefb6b0499",
+   "sha256": "058ad500349e5e0b4b68fbbb0b9224279a6e4721aa5592d397c469c2ed33e98e"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/47.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/47.json.gz.b64",
+   "size": 27603,
+   "gitBlobSha": "85c68cf363d4b6cc7b37d349efd65a54534e0401",
+   "sha256": "e698b5e1bbd875c1a023248cdfcfb8cd885ed1fc1564563b8b050580a2581476"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/48.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/48.json.gz.b64",
+   "size": 59262,
+   "gitBlobSha": "2b3bf2e3556f91f4f0cd4fb8610a27de93463d2b",
+   "sha256": "c25d1d3d0c9e9d9f8e4e0fba0e1a4ec014dba284feabaf9341a79d4a094d415c"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/49.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/49.json.gz.b64",
+   "size": 38326,
+   "gitBlobSha": "435e1a9664b0fca7b87bb0d0c10a220b0c7f8ad2",
+   "sha256": "10ceab7f7626e7cd8f86f433dfb4ccc4db524ee4b5f9b4bff22bb01e2d017e50"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/5.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/5.json.gz.b64",
+   "size": 362164,
+   "gitBlobSha": "7ab9e8a86342950f56966a1dcca7421b09af7ec0",
+   "sha256": "bbb9ddd5be6ccce028043c6ab4b05830d7b73251e835a0b432fa9563331b3f11"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/50.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/50.json.gz.b64",
+   "size": 33289,
+   "gitBlobSha": "e37b11e12b192b6837d7456bca4b240bfcd50294",
+   "sha256": "9b3673fb626aca19d5bf105cccb98fbfaba302ac78ef4e3f6b42907f9ee9e17a"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/51.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/51.json.gz.b64",
+   "size": 22335,
+   "gitBlobSha": "b15d4b6d3bd8f4254e50bfd534a10d2bdb9cadba",
+   "sha256": "e03ba33c3b6b007a8d361dc16dfcafb8209747e959e0477c2732f66da637f7b1"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/52.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/52.json.gz.b64",
+   "size": 22691,
+   "gitBlobSha": "58ceac237e6b84b266a0a21d61f302608fffe67e",
+   "sha256": "26b9ef6973b6a11b3e573c2cfa61972c332a0a5a8b677a12351adcb54eb8f503"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/53.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/53.json.gz.b64",
+   "size": 43611,
+   "gitBlobSha": "0af31f5fb1a463399cf2ed69dca6fb782b46051e",
+   "sha256": "3f92f857cf9ef4c007d0be5a8038de14efa0d3ac46c074c7a6ff3de731bf8308"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/54.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/54.json.gz.b64",
+   "size": 25913,
+   "gitBlobSha": "55f4dc90dce4b964ccfb2a79e680cef0b98396c9",
+   "sha256": "47b6472d18f824bfba435fb04924738f8703e3e9798dfa8e6c92ff46dda0e9b8"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/55.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/55.json.gz.b64",
+   "size": 36762,
+   "gitBlobSha": "550ed0ccc1a7a7a7c04718ccf4d25f7c63189129",
+   "sha256": "63c2fb0bffc824e5ebcbe0147709978cabcaa743a33449ca7d49a53abfbb6f9d"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/56.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/56.json.gz.b64",
+   "size": 61892,
+   "gitBlobSha": "441d912f8c08d25cf29a8e8d024086e795c9aa67",
+   "sha256": "3f35c7eb544680aee1cdcfcc4435aae0d5d6909bf7181a93f803a7268f287937"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/57.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/57.json.gz.b64",
+   "size": 45147,
+   "gitBlobSha": "1a52e64bc6fb17ce1d3373a3041404c2b2a18ca3",
+   "sha256": "6615215ac12eaa0b5adbd656d5547e3c4721cb1b7878a0f9d7aa4059237a2d89"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/58.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/58.json.gz.b64",
+   "size": 31919,
+   "gitBlobSha": "68adf6904bc37bb0ef2c8ad83e2b63f2824db9b8",
+   "sha256": "3f7a0d2fd16cf42e8bc8e8fc1ad2a83031ac525ae311448a67b9c7ec71119757"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/59.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/59.json.gz.b64",
+   "size": 38849,
+   "gitBlobSha": "da47ea78d0783b7f38b0a8a0b40bab38b42ff3d6",
+   "sha256": "87d0db4c96388974b16da125f134b40e9a7348e0b29d0a0da0454e868475ae10"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/6.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/6.json.gz.b64",
+   "size": 218762,
+   "gitBlobSha": "0238ede67f96bd1c4e01bdcf08755421baf147bb",
+   "sha256": "76db5c1263b2fd51118623d1055f2c15cbfc1361e259080cb3d80c61329a83dd"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/60.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/60.json.gz.b64",
+   "size": 31319,
+   "gitBlobSha": "c16ea15d805ec7c7f638de371bdd3d1d3d0aabe3",
+   "sha256": "ac3c1a7e31986b1438bf658244cce261bee50f79a12722bbcf5a6e6dd17377db"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/61.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/61.json.gz.b64",
+   "size": 18047,
+   "gitBlobSha": "d2a5186eccaeaa4994234303de3063a7c73ecd1e",
+   "sha256": "4b7d1dd30689020276ce142d5a80407b0d72a7541229ba98621f806116227e49"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/62.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/62.json.gz.b64",
+   "size": 15538,
+   "gitBlobSha": "afa6d78af689ce2ca48a7810b1c59158bd36d108",
+   "sha256": "e4c6b4fef58094f0f284220592e6363902956b0b5547318906263bdad3846507"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/63.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/63.json.gz.b64",
+   "size": 15105,
+   "gitBlobSha": "235eb472a9358ac602114ed3d48853ef163b25ff",
+   "sha256": "ef39f18f8b81c1a4b9f70a7aa07aa8db5c9c0a9314b104a65d10aa0532d0aec3"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/64.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/64.json.gz.b64",
+   "size": 11287,
+   "gitBlobSha": "b91169a3bed755dfbdcc9a96e7835e00ee7d673f",
+   "sha256": "a40042b3055327e0451820a8745731be2bdb3d646485b5910cebab89f3679fb6"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/65.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/65.json.gz.b64",
+   "size": 24794,
+   "gitBlobSha": "cc5a8cc26246b61e45ec37014de5300346649813",
+   "sha256": "f00b8e2bc362d94599d938ef67504dc804d6b323a36ec06594d672b39130e74f"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/66.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/66.json.gz.b64",
+   "size": 24713,
+   "gitBlobSha": "5ad5457c3618c0749954262e84ab57f1e7c7936c",
+   "sha256": "3fd86de8f8a6f6629e60830d244a27501eee3e2eb8c51f39dd92f5b2be95fd12"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/67.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/67.json.gz.b64",
+   "size": 15919,
+   "gitBlobSha": "8c190e0c79adfc74d8d593b1bb0160c3a2f3d5b0",
+   "sha256": "15c2c908bdd6054672bb6234fdd600f46482d2d4f44552a5f582706191c6aafc"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/68.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/68.json.gz.b64",
+   "size": 34906,
+   "gitBlobSha": "70343dae6ab0f6d8294c30ecbec0ff1f168f1d71",
+   "sha256": "0342d1c85b6248753d6e732e21710df9586a8a18b65dca48963c5418811515b9"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/69.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/69.json.gz.b64",
+   "size": 18314,
+   "gitBlobSha": "aa9358bb889a1e7ab6df1650430779743dbb606a",
+   "sha256": "d4e5e9c15a36d7a231b340bda83381aad4fec176471a1d60a2ab97e2a08ebd4a"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/7.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/7.json.gz.b64",
+   "size": 285026,
+   "gitBlobSha": "12a1c1fbe941a1cf9f689f090d79e07165c85f21",
+   "sha256": "5d154b48a8822bbfcd19541b09645465e8efeaf0db2a1dd3119b508b6c424ef2"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/70.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/70.json.gz.b64",
+   "size": 18416,
+   "gitBlobSha": "415e197def39632b132082a97c9cd5cd6e9538cf",
+   "sha256": "48371b151e3a746fd27459fa0e866126e63dad689117a027e43f31f640d8801e"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/71.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/71.json.gz.b64",
+   "size": 12851,
+   "gitBlobSha": "4d6ac894893c5a92237419ad005427c2ee2d16f7",
+   "sha256": "8b01e62281ffc6ac967ff828e9dcfc742aa64326604e5a1e31c3518befc07547"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/72.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/72.json.gz.b64",
+   "size": 17382,
+   "gitBlobSha": "9fb7225c356c1bc2845e96be1f3f6db15017f32e",
+   "sha256": "0c1a617fb736062419b5f1e66b751223b1036c4e8a569155a2e5c060f46beeb9"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/73.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/73.json.gz.b64",
+   "size": 19048,
+   "gitBlobSha": "02348845b41f2af98cc9ee0ac3d4ea5ddf29cea0",
+   "sha256": "70763a5bcf23e91147184172c2f1afa90914b8bc14661cb800a2f460cae7e06d"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/74.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/74.json.gz.b64",
+   "size": 22865,
+   "gitBlobSha": "2afb0e74def29521bb4d133eef6597b11e52f464",
+   "sha256": "b068063347ffe34c4f509c7641413c359a1ca2b9ff394e3000543749aebaeb04"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/75.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/75.json.gz.b64",
+   "size": 17678,
+   "gitBlobSha": "b920094a6272610abe944deedd05b3f83fbd2977",
+   "sha256": "9deb2fdef3f5b91d0b89d6261b50fbc3fd7ae13f4839e91470ec61e89b1a22da"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/76.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/76.json.gz.b64",
+   "size": 16697,
+   "gitBlobSha": "3d756139b1fa15554d8eed0bc02c2b979e8e5e81",
+   "sha256": "df47f3018abc510f62a44fca5634278ed6eebfb9df467c33a566d4d4ef22bce3"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/77.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/77.json.gz.b64",
+   "size": 10785,
+   "gitBlobSha": "eb4300d68a4c156349f1565bb528c6a13e51bb43",
+   "sha256": "ecdd6e661469b00ecb13e67aad2f0996941bd162b9cddb578b1f658cc23f1cbf"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/78.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/78.json.gz.b64",
+   "size": 15725,
+   "gitBlobSha": "7a88e4124693889ee55bdaf4af16a2beafa862a9",
+   "sha256": "d30ca52f44b11381e7bbedda0b159e1b6b56d454a1eed2b2c150e524b829041f"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/79.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/79.json.gz.b64",
+   "size": 12025,
+   "gitBlobSha": "945fa82abce3acb1658dcca6be0b1f9c822e2ee4",
+   "sha256": "00070a44318dce4c8a1cee7f12af2696b3864915f903ad4841acd79a034c9387"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/8.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/8.json.gz.b64",
+   "size": 143739,
+   "gitBlobSha": "f631e68db7d78ea1b112f8532483be591dac567f",
+   "sha256": "076e3c41d48d018a09c66ce3fd3bc1907c7ef286812096ac3271d176420bbfdb"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/80.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/80.json.gz.b64",
+   "size": 14720,
+   "gitBlobSha": "093bdb95151ee1446dd48b1d50f5998b31fc9b72",
+   "sha256": "583c03185a50fb3dddf5a3903ea4b51dd169e369a189a846ca8a9baa1992a676"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/81.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/81.json.gz.b64",
+   "size": 18938,
+   "gitBlobSha": "2998cba9a24bebd6f28bd77e298be7af3e0bf2e0",
+   "sha256": "feff62fc7a1ff445b33d8de08e89b28b3255d2879adf3fdebc15c3297b240707"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/82.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/82.json.gz.b64",
+   "size": 8130,
+   "gitBlobSha": "1009a7da1ee2a8e7bd2534a41416ab28f16359d5",
+   "sha256": "a81a4b13edbe4a9f60e318131d830e6239dfd49f4e797587c96d945c1730851c"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/83.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/83.json.gz.b64",
+   "size": 14100,
+   "gitBlobSha": "be083e522b734f5cc00c616f922894f02cc41763",
+   "sha256": "0548d72cb1c354f803fa19c8e693421de17f98725ec18c2ba05cbf1fa0d87c2d"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/84.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/84.json.gz.b64",
+   "size": 11915,
+   "gitBlobSha": "996f5a8fab8ca521d50e0b1ce0f9ca364072c74b",
+   "sha256": "b04a6c9a13c0bb971e0314bc2adb1fc2fd0dfd50864f0f23a1890e23bdab0dd6"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/85.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/85.json.gz.b64",
+   "size": 17800,
+   "gitBlobSha": "acd178358cb97e8f414982ccec9c425d78c466bb",
+   "sha256": "58eef312ddb0dfd8338b4e4d421049ba7329e1b6b81d292453aafbd65e3c1c01"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/86.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/86.json.gz.b64",
+   "size": 5447,
+   "gitBlobSha": "efa9acec3c475837309b6202a357f930365ca53c",
+   "sha256": "802e9bca986d3eca67b4178ff21b834f3771903a82b7faffb0f3d19aa582c4da"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/87.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/87.json.gz.b64",
+   "size": 11887,
+   "gitBlobSha": "759ada8769af341b48f337f9adc2601f25431b57",
+   "sha256": "c43a44b4251bacd94092b9b9b4a351fd92ff4ce61552759300bcb30b7176e98e"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/88.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/88.json.gz.b64",
+   "size": 9407,
+   "gitBlobSha": "c473c1579e8af121bfe51812fd53d7f3c4bf6887",
+   "sha256": "097ac5543d437312cab6869e83bf9963d0ec2a99a809ac5e613943b11ed1e42d"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/89.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/89.json.gz.b64",
+   "size": 20292,
+   "gitBlobSha": "cb62924ab3bde3cbac6c48a5104cfba4014da0eb",
+   "sha256": "33c8129384a7721f0645c4f6390695a5be6f7790943b558dff49984f1758bdc2"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/9.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/9.json.gz.b64",
+   "size": 214502,
+   "gitBlobSha": "f3906d148b4a3c6bf8e32fc73864e394de88a1e1",
+   "sha256": "c6f0b033cef5f704a49d7fc1e64025fd79e96141fc6400d412906379afbe11c6"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/90.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/90.json.gz.b64",
+   "size": 13070,
+   "gitBlobSha": "0b29620f1bc1014bac8c75abb0b26627e579cb1f",
+   "sha256": "19e55b7ce3cf046e1334023b53e1526e917e0939f0e1a449d780cf260d51aa03"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/91.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/91.json.gz.b64",
+   "size": 8746,
+   "gitBlobSha": "bfd083e82f2c8fc14aa0f537314cea0cf0815bf6",
+   "sha256": "1dc4ea0c0a11e56bf0affa3859ef1955c4edeb341696c065d32fcc654f480023"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/92.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/92.json.gz.b64",
+   "size": 12312,
+   "gitBlobSha": "6ab7a69e80395ef826f155d9668ea8c4c0d6b7a3",
+   "sha256": "9b3fa9132aa2e1e1da248ac7268be736685c79bf75402f8d117234230f48bd8d"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/93.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/93.json.gz.b64",
+   "size": 9500,
+   "gitBlobSha": "8d62f75bf057e3bb51877a2fd33bf5380accbff2",
+   "sha256": "4baa42cb468ea90205feb15f34cfce3352b8456cd4ad5b68431481ee19464642"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/94.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/94.json.gz.b64",
+   "size": 7530,
+   "gitBlobSha": "33572f8234530331cceffdd1ce6635b9132a2320",
+   "sha256": "9a29265a9aff3dc460aff34c5f90ceb6d5f86467437f7a4c6c81137a754dfd0d"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/95.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/95.json.gz.b64",
+   "size": 4102,
+   "gitBlobSha": "3e71504780ea0e170bd483d4003b77639a4a1887",
+   "sha256": "865593d9cc6e926779d3f87a494c58c7654d0f08bcff505d9421deb373718c5e"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/96.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/96.json.gz.b64",
+   "size": 7688,
+   "gitBlobSha": "80bb6c35a68955fd477ef25b889e6844f3eb1f79",
+   "sha256": "0b37204e565250e36260c29b3aec45c2c48b01032c7b95c33ac58a6bd7ba0dac"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/97.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/97.json.gz.b64",
+   "size": 19717,
+   "gitBlobSha": "d524872e6e68b25bfa41d4f6e3448cc4d41bed55",
+   "sha256": "ca5f516c812b44f2cdf470c6b8fb04ac00f239094cb43e6414e10f4755e7c830"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/98.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/98.json.gz.b64",
+   "size": 7611,
+   "gitBlobSha": "5ae614620233a2646f998098b58b4cb72e568ea6",
+   "sha256": "c9f57fd53972581c42fdd61e9dd8186077d31f89e02edd0742370e4dab3adc0f"
+  },
+  {
+   "sourcePath": "data/tafsir/ibnkathir/99.json.gz.b64",
+   "path": "data/tafsir/ibnkathir/99.json.gz.b64",
+   "size": 9755,
+   "gitBlobSha": "6f03f6a53c28c4aaa0d29b942ff868d60f8aab17",
+   "sha256": "48813641119cdb8d447c8fee9fe70b1e63892ed4c9bc34518d84aa5b0ab8ed5d"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/1.json.gz.b64",
+   "path": "data/tafsir/irab/1.json.gz.b64",
+   "size": 1857,
+   "gitBlobSha": "c50b42a6b9e059b72471f7ae3ddd14b8e120ecef",
+   "sha256": "69f6695f767870a88ba7252b76ac58ee2f6c6bfac0f0f09f119e6a29b3f6e664"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/10.json.gz.b64",
+   "path": "data/tafsir/irab/10.json.gz.b64",
+   "size": 53617,
+   "gitBlobSha": "e841dfde1ee7acb9680fad249ee4f0d560be0954",
+   "sha256": "6bd9236c454f7b28e6b563c07bb30b6e99c09508b9c1ad2e3ea75be41cc8ed4f"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/100.json.gz.b64",
+   "path": "data/tafsir/irab/100.json.gz.b64",
+   "size": 2339,
+   "gitBlobSha": "32c95e3f81abf5eddca0cfa78c664a230f598617",
+   "sha256": "a78f8d6a74335a6272bd73f0abab607579f750c7dc699c7478e4d13356a899ea"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/101.json.gz.b64",
+   "path": "data/tafsir/irab/101.json.gz.b64",
+   "size": 1998,
+   "gitBlobSha": "3d8798120aa1aef79668dead2ac87cd6dc4bd5c2",
+   "sha256": "e9f309a907736af1880839dbff3f072d313c9f9428a814ee5bfefa52e670a6ed"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/102.json.gz.b64",
+   "path": "data/tafsir/irab/102.json.gz.b64",
+   "size": 1715,
+   "gitBlobSha": "bfa1045aed971c8f3cacc42f7de40f36da765219",
+   "sha256": "952b3bcf46772e7237bf8d4793364f5ad220f9b58c168b41a6abb47c9fc0b393"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/103.json.gz.b64",
+   "path": "data/tafsir/irab/103.json.gz.b64",
+   "size": 1103,
+   "gitBlobSha": "2dd6413c62abfdd3820c8090e6169c2d91dfae85",
+   "sha256": "b57099e558f8ed4d891974a717d9bcdfb6c07e57539c055a8bd93b2b0babc62b"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/104.json.gz.b64",
+   "path": "data/tafsir/irab/104.json.gz.b64",
+   "size": 2035,
+   "gitBlobSha": "736b99d3c9ffe1cb9738ebf5165a90ae7956d5f8",
+   "sha256": "1e6f43e8727942db8164cccd51db8832b72f7cc8a3fc456260893fd69fdb8522"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/105.json.gz.b64",
+   "path": "data/tafsir/irab/105.json.gz.b64",
+   "size": 1605,
+   "gitBlobSha": "222db08778085c32ce2ba385aa15408dbfdf4f3f",
+   "sha256": "3a7bb16ec34211fa958a9aa2e2bd1bf08bf1a633abd6bd7ab4e9952cd3423875"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/106.json.gz.b64",
+   "path": "data/tafsir/irab/106.json.gz.b64",
+   "size": 1293,
+   "gitBlobSha": "1d9dfcd17c28066f00572ea75ef02099ee87814d",
+   "sha256": "157ee735c7d2dd833c82e4baf1c8f6b25dcf1379933f820d59681cf828b38f81"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/107.json.gz.b64",
+   "path": "data/tafsir/irab/107.json.gz.b64",
+   "size": 1719,
+   "gitBlobSha": "8bd383b38288fdf5aaf31e68d44b04ddbbac678e",
+   "sha256": "5144232354664e571c50e60341dfa3a1a14b9ac3ad71d553e5b413534dadabc7"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/108.json.gz.b64",
+   "path": "data/tafsir/irab/108.json.gz.b64",
+   "size": 1001,
+   "gitBlobSha": "e83c053f4633153c7cb2f267ff4a1020cadc4689",
+   "sha256": "7905f57e8eb0e109abd2117124b151f7ed194fb8e0506e92f76350659ab35baa"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/109.json.gz.b64",
+   "path": "data/tafsir/irab/109.json.gz.b64",
+   "size": 1597,
+   "gitBlobSha": "f68bdfac35b2b7a0e5f3b733e62c39275d18b798",
+   "sha256": "2b249bd4d6ada28a0c231f8917e3e76ef8244c3abf20a7a0d3f9e9583e3df880"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/11.json.gz.b64",
+   "path": "data/tafsir/irab/11.json.gz.b64",
+   "size": 57665,
+   "gitBlobSha": "c91bf984814a7192183423d68ed011e00fffe08f",
+   "sha256": "48d0f2e39ce6a311f1a5f0bd64e2f150d9f7eda3d5cd53a933215adf1afc5455"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/110.json.gz.b64",
+   "path": "data/tafsir/irab/110.json.gz.b64",
+   "size": 1423,
+   "gitBlobSha": "02ed0604460c990a682dc6f1ebd1e02c3f52872f",
+   "sha256": "21cc98572c09c1b4b8ee381cbc2084440fa5e98ec795707d7e2487b0079c4f12"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/111.json.gz.b64",
+   "path": "data/tafsir/irab/111.json.gz.b64",
+   "size": 1447,
+   "gitBlobSha": "d1870fac986886105c75b66398617ce6d0322767",
+   "sha256": "d4d53c94ae3307d1cbf2f8ae1162815af991bfc2ec89eabf5b7755503ea70b5a"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/112.json.gz.b64",
+   "path": "data/tafsir/irab/112.json.gz.b64",
+   "size": 1018,
+   "gitBlobSha": "5854dfb94dfd3f1b33cf3b540043e049667204ac",
+   "sha256": "1fb61f848a83f42037e585bf0465269f136ed4dc47d5a4ca42fe0b9926bd207e"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/113.json.gz.b64",
+   "path": "data/tafsir/irab/113.json.gz.b64",
+   "size": 1070,
+   "gitBlobSha": "a30b94119365a4258d5795ccf45d7152d88b0c94",
+   "sha256": "98cee9cd0f8e857f9378114893bf89810b0242997ee44184687bbc1f8dbfdce4"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/114.json.gz.b64",
+   "path": "data/tafsir/irab/114.json.gz.b64",
+   "size": 1139,
+   "gitBlobSha": "1d94103a470cbd4030c0d70d704a5ca688acaa55",
+   "sha256": "22a888936c1882912b3f0e37f6c2048382021fd9820e56bab38a47fde6462612"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/12.json.gz.b64",
+   "path": "data/tafsir/irab/12.json.gz.b64",
+   "size": 53001,
+   "gitBlobSha": "7a33bf63d439b895ee308a3a56fa845217741587",
+   "sha256": "0bca904786a74f639cd366a9326be3615388e533a8d1a66eb02a0996fb2e342b"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/13.json.gz.b64",
+   "path": "data/tafsir/irab/13.json.gz.b64",
+   "size": 32620,
+   "gitBlobSha": "b4190c9b5088212d591abc6a3d195295b5bdbe08",
+   "sha256": "5efb29c9da212c4571eb120cf50c4a5bafc962955b60134b2f20bb737d0653af"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/14.json.gz.b64",
+   "path": "data/tafsir/irab/14.json.gz.b64",
+   "size": 31498,
+   "gitBlobSha": "c914f6de09d7ef707f6df1020d3b3ab71925f683",
+   "sha256": "d3400432c3cda3d7a0609d72dc6d025440fc6f2e6aef04ff29c70fb1fdf1474d"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/15.json.gz.b64",
+   "path": "data/tafsir/irab/15.json.gz.b64",
+   "size": 22286,
+   "gitBlobSha": "4a390c46d6b2d28e883e2809577167afcc1f1b86",
+   "sha256": "e9b5e9bc10bdfcd2c2ebaa936b11aa2ff5660096e23f625ed563ae1a1872fc13"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/16.json.gz.b64",
+   "path": "data/tafsir/irab/16.json.gz.b64",
+   "size": 52154,
+   "gitBlobSha": "910f4f20f4bf938fa40601fd8579aeada3b186dd",
+   "sha256": "1f2ea5baef76ef058fc9f8b0dbdd9ed31c7710b0017ee1f30a63b62615d43b37"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/17.json.gz.b64",
+   "path": "data/tafsir/irab/17.json.gz.b64",
+   "size": 47534,
+   "gitBlobSha": "b9bcc1eccfa9fdb1692e0f83b05bcf28bb6756f8",
+   "sha256": "0abbd7aa9318fe5eb45db4c9476f1a864d7eb06808e9073b66abd2cabc3687ce"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/18.json.gz.b64",
+   "path": "data/tafsir/irab/18.json.gz.b64",
+   "size": 47546,
+   "gitBlobSha": "c22a03977ec33e9b4875239181b56a320cfd9a2d",
+   "sha256": "409b0fdedf0cdf1c65de0857d372bb636b37b5e59da56ee2178e20d0ea7a315e"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/19.json.gz.b64",
+   "path": "data/tafsir/irab/19.json.gz.b64",
+   "size": 30805,
+   "gitBlobSha": "06f2b8fe99eafae2d21a748e2847a25dc9809c06",
+   "sha256": "5294b9d964c9dfbc669b58f37837bde4ffb7e1c6bc9f212a62e8160b4b4d0665"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/2.json.gz.b64",
+   "path": "data/tafsir/irab/2.json.gz.b64",
+   "size": 214774,
+   "gitBlobSha": "05d470a136d4a8e7cd4274b6cbbabfb107995d4d",
+   "sha256": "5da15a0b8f903049c324127b4c6800e11428a814d7ba0a71d0a91d8245822ed6"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/20.json.gz.b64",
+   "path": "data/tafsir/irab/20.json.gz.b64",
+   "size": 42606,
+   "gitBlobSha": "d5ecc951475b862fba606835e373a6d8b3434d93",
+   "sha256": "65f92ce794986505eb4415fa12fd8225b07bfde3b44ecafec7bd919f9c16f440"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/21.json.gz.b64",
+   "path": "data/tafsir/irab/21.json.gz.b64",
+   "size": 39250,
+   "gitBlobSha": "19856439ed2219a16a048f71238a7fd54ad56f0f",
+   "sha256": "11076b443a2cd18088afaa9dcf8d28ae4a131c16308b8c749acdca4593cbdf56"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/22.json.gz.b64",
+   "path": "data/tafsir/irab/22.json.gz.b64",
+   "size": 37597,
+   "gitBlobSha": "6aa822cd3345cc295ef1707389578b5f766fe7a9",
+   "sha256": "6c38b130a3f5fb6dcb8469a91fdb9ec570fb6588b799059e54bd1c46fbbaff4c"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/23.json.gz.b64",
+   "path": "data/tafsir/irab/23.json.gz.b64",
+   "size": 34472,
+   "gitBlobSha": "346dd085f5b30c9a4ce52b8a25d06d6dd4ea7ed6",
+   "sha256": "ac3d0cbab2e558d69f7721637902cf4413a7eb5d3f7e796a27fbc987a04aa71e"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/24.json.gz.b64",
+   "path": "data/tafsir/irab/24.json.gz.b64",
+   "size": 38975,
+   "gitBlobSha": "c6b506fe059d9971801035ef5db4e1256838f672",
+   "sha256": "69cde3a32f3d2d47619679c81d494385010b3db3caa8c40cc6c6f6e56713290b"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/25.json.gz.b64",
+   "path": "data/tafsir/irab/25.json.gz.b64",
+   "size": 28649,
+   "gitBlobSha": "ce54ecf93d5e361a0b90a7e6c0d97c3ff3fde9e8",
+   "sha256": "66275f06ca05597a01428c0bc0c5c8329b01b5bb7907e594a9a45b7e4a2ee19e"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/26.json.gz.b64",
+   "path": "data/tafsir/irab/26.json.gz.b64",
+   "size": 41455,
+   "gitBlobSha": "bad292cd156b8be54e33c4df6538f29bfcf8a95c",
+   "sha256": "33f5c8d037346a5a54b615954e5619b02d668f63d164336f7f65f6f63612083c"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/27.json.gz.b64",
+   "path": "data/tafsir/irab/27.json.gz.b64",
+   "size": 38861,
+   "gitBlobSha": "98cb5e75c2caed7e1ac329c540c4113838e3cc7c",
+   "sha256": "fdda271af471dccb126691661b3405fa9b2e2b9fec162408c21dd60269f51313"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/28.json.gz.b64",
+   "path": "data/tafsir/irab/28.json.gz.b64",
+   "size": 45876,
+   "gitBlobSha": "292ba20e1ef86172eeb043a9753ba43f7bc51438",
+   "sha256": "d2456ac65b1650c9430bcc2df029555b95eefe2b6a611eace2ac0871654a3172"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/29.json.gz.b64",
+   "path": "data/tafsir/irab/29.json.gz.b64",
+   "size": 33556,
+   "gitBlobSha": "06730188a0a58fd7abf087e99844b9745d95d577",
+   "sha256": "fc4e5d9c9da510ed0fd4d960d013e24bc3e8d2081d4c22d0c3e69fd2578678f7"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/3.json.gz.b64",
+   "path": "data/tafsir/irab/3.json.gz.b64",
+   "size": 102994,
+   "gitBlobSha": "5cf88419d6f8c9c5713c95cc92425b867f09f5b7",
+   "sha256": "755ea05754ff2e5d1cc1f796771a653b9fe40a9d1cefbb564e641ca9e0ef7e21"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/30.json.gz.b64",
+   "path": "data/tafsir/irab/30.json.gz.b64",
+   "size": 26213,
+   "gitBlobSha": "c6ef9c5e3e0a1c3ab7c1f3286e1e259c82547724",
+   "sha256": "5f58ab52b1b3d0e2715a7ad2ab16b145d218faf56776aa8c5906856223a4eecc"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/31.json.gz.b64",
+   "path": "data/tafsir/irab/31.json.gz.b64",
+   "size": 17897,
+   "gitBlobSha": "46f2bb8f0a27ac5e2e277cc504013e6607d99873",
+   "sha256": "80a6fed7410eccdc5310021e0403d3d252e1213550ce4f27a7c9ab19d1122562"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/32.json.gz.b64",
+   "path": "data/tafsir/irab/32.json.gz.b64",
+   "size": 15141,
+   "gitBlobSha": "b6e7cab5b3819346cf5985e76b3eb235c3f6b5ca",
+   "sha256": "f4d18364dbeba13c15128df3916d3fb0d08746b6b8a11b93c621266c534275c1"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/33.json.gz.b64",
+   "path": "data/tafsir/irab/33.json.gz.b64",
+   "size": 39206,
+   "gitBlobSha": "fb6abade90b20efde52f93d88b8cb8cdd0c9559b",
+   "sha256": "ad383a4a009591291510dd5abd1ab9c12d81842b173be95c055c802ecba4495b"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/34.json.gz.b64",
+   "path": "data/tafsir/irab/34.json.gz.b64",
+   "size": 27335,
+   "gitBlobSha": "4141fdb2f844439072059190268087e150398463",
+   "sha256": "8283b5cc48d7d6fc7dcc94e66851c2db660bdfceb4d8247fbec24a2c7f1c9b36"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/35.json.gz.b64",
+   "path": "data/tafsir/irab/35.json.gz.b64",
+   "size": 25086,
+   "gitBlobSha": "fd5b604173e0d4a0568660efc1c50b0df5396a72",
+   "sha256": "31cb8d52da7133cf65c4bcb7af39f12069347b5438f39d25cc076283ea64ae91"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/36.json.gz.b64",
+   "path": "data/tafsir/irab/36.json.gz.b64",
+   "size": 26152,
+   "gitBlobSha": "b3ab26da8aff92c03b50a5fc73f0ff986e4debf7",
+   "sha256": "2607b9b810cf7cc6a53e4aa2771e19e7b68c44ac27851761e59b9e978696bc8e"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/37.json.gz.b64",
+   "path": "data/tafsir/irab/37.json.gz.b64",
+   "size": 30310,
+   "gitBlobSha": "0d541b1b8955f131a15dacd37bdc057956068a35",
+   "sha256": "555b4239a64f7de4ce2dbb8541468f446d39c6d17c917e7ff0e2c00bbd936eac"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/38.json.gz.b64",
+   "path": "data/tafsir/irab/38.json.gz.b64",
+   "size": 26063,
+   "gitBlobSha": "4a7ed4b0a565ac215ad68355d544b008f4e5011c",
+   "sha256": "28808426e36d38b6247736ae9536f1f1cbb519f25cadab3c6a9adc80ab288307"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/39.json.gz.b64",
+   "path": "data/tafsir/irab/39.json.gz.b64",
+   "size": 37755,
+   "gitBlobSha": "4613c9dbec1e277e4acff3c20d2f6159d2edf006",
+   "sha256": "68b3354627d04a1d2420136323c030c49d628e596c35a65034be51116704516c"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/4.json.gz.b64",
+   "path": "data/tafsir/irab/4.json.gz.b64",
+   "size": 105341,
+   "gitBlobSha": "cf614987ab8e36c72b47b08646f9cea5371e2bbf",
+   "sha256": "0941644265af5da948460368a845128e1c2bad7393cffd779a6c9aae36c8263e"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/40.json.gz.b64",
+   "path": "data/tafsir/irab/40.json.gz.b64",
+   "size": 40413,
+   "gitBlobSha": "ccc91a70103fa77004a756b96aa282651cc5c697",
+   "sha256": "00d0d2530b36e2cb3efe21171525f60badb71c2f03b9986e37086b98d7365ba3"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/41.json.gz.b64",
+   "path": "data/tafsir/irab/41.json.gz.b64",
+   "size": 27356,
+   "gitBlobSha": "046503f048c5df7fe412fb14be315b2f7b6256c6",
+   "sha256": "9a7c8c9ea3e1bdd140d6e53e6243f13e4b1238b7e887221179f81de42e9e2e9d"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/42.json.gz.b64",
+   "path": "data/tafsir/irab/42.json.gz.b64",
+   "size": 26306,
+   "gitBlobSha": "b0c9c6ee9af8323d10eac5fabcf12246d4299a65",
+   "sha256": "8083e4ccfcb709c7fda9113f6d864a448607f6d0e630ea8ac1af0a769fa3c907"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/43.json.gz.b64",
+   "path": "data/tafsir/irab/43.json.gz.b64",
+   "size": 29491,
+   "gitBlobSha": "49841bb694643ab05a6ce2058ca3ee3e059a9065",
+   "sha256": "80c19ff6d8f89cc5cfa27f2ddf4ae7872f685b8e5b0d5c78fa2adb74ea46d548"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/44.json.gz.b64",
+   "path": "data/tafsir/irab/44.json.gz.b64",
+   "size": 13123,
+   "gitBlobSha": "fe93d25157e1563db8c8fe71fd4d600d55a062f7",
+   "sha256": "545618d99b2ebb770a535c96d83900b2577ccc2528710cf805446943c1baa5f3"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/45.json.gz.b64",
+   "path": "data/tafsir/irab/45.json.gz.b64",
+   "size": 18865,
+   "gitBlobSha": "1e86c0bc74adfafbef9b7d1a98a680a794339e8a",
+   "sha256": "38dd70d5b6b5a8f940d948aa4cdaa1abe0fe2f968b3293434d42343365dbcf2a"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/46.json.gz.b64",
+   "path": "data/tafsir/irab/46.json.gz.b64",
+   "size": 22740,
+   "gitBlobSha": "94b53ef475860d326ec44538386d702f079626d1",
+   "sha256": "e73cc073d05c9421224bc31a7932254b4147c03f16b6415e5ddd613ca31662e7"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/47.json.gz.b64",
+   "path": "data/tafsir/irab/47.json.gz.b64",
+   "size": 18955,
+   "gitBlobSha": "7057f5b8a69fb54c9de80be771de7c3c5d51d2be",
+   "sha256": "9cc8f96875acb3e7fad2f37f36aa3a365e06c371a7452f624272ba9290c30baf"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/48.json.gz.b64",
+   "path": "data/tafsir/irab/48.json.gz.b64",
+   "size": 18845,
+   "gitBlobSha": "b456bfaef6577c60a8863984e57b088d85a11545",
+   "sha256": "83407550d4bb2fa4f55c92cd2233f23340d20d02bd2f2983c2f62cc55cd5c137"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/49.json.gz.b64",
+   "path": "data/tafsir/irab/49.json.gz.b64",
+   "size": 11555,
+   "gitBlobSha": "707865c702d574d0e2424ef2f9cd4256de138b64",
+   "sha256": "cade3abe8639a6f33693fb4508bf9a7666e0eafb38a68fc6801ec3072e0a3e1b"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/5.json.gz.b64",
+   "path": "data/tafsir/irab/5.json.gz.b64",
+   "size": 79955,
+   "gitBlobSha": "da8b195ab79c390a3566da979f626e5b25830c3c",
+   "sha256": "afa53d9f9a002abb28f51b58ff0a7ccdef928bda29c5fa17fa885a948215f2e7"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/50.json.gz.b64",
+   "path": "data/tafsir/irab/50.json.gz.b64",
+   "size": 13382,
+   "gitBlobSha": "20248f417ee09670e7d2561a7cd71840072a4244",
+   "sha256": "427d5654a6c428b18fd13f4edd80deb1fe44fc3426fba9364db79b46fd33ad1a"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/51.json.gz.b64",
+   "path": "data/tafsir/irab/51.json.gz.b64",
+   "size": 13804,
+   "gitBlobSha": "2041ae9ff3168df2c17f72e52a4442b1e60f7a29",
+   "sha256": "db29edc5e1b6a4b664e490d22c5c0dad8477fea8db06cb410c7a0010da677e9f"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/52.json.gz.b64",
+   "path": "data/tafsir/irab/52.json.gz.b64",
+   "size": 11956,
+   "gitBlobSha": "b79fdb33207bf09496de3df0faba390529de2d96",
+   "sha256": "86540849e6c323028c8300013eba0aac5c31c6303bcb4f0412b4209e1952679a"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/53.json.gz.b64",
+   "path": "data/tafsir/irab/53.json.gz.b64",
+   "size": 13054,
+   "gitBlobSha": "452a7d709fd1fad067c67dce2bb22254346356e8",
+   "sha256": "39b1625596c97a235d57eac56c872b6f45761e686f202901acf901d145f21bdc"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/54.json.gz.b64",
+   "path": "data/tafsir/irab/54.json.gz.b64",
+   "size": 12300,
+   "gitBlobSha": "108d1316c8d9f30fc62435b5d658e499dfe0a8a9",
+   "sha256": "68a124f0ebc007b91cfde61ef01b1096a81fc92fb1230691447cfa9e198d39a1"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/55.json.gz.b64",
+   "path": "data/tafsir/irab/55.json.gz.b64",
+   "size": 10189,
+   "gitBlobSha": "d6da2d64a1d56c9be8c618fcd212d70761400d3b",
+   "sha256": "6201f09b3ecda334497a775f95799c30548bf3b5d693f902a1a7f6652cc34e5f"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/56.json.gz.b64",
+   "path": "data/tafsir/irab/56.json.gz.b64",
+   "size": 14456,
+   "gitBlobSha": "46bd7cb4ab00aaddd954f92b7573bf826578a371",
+   "sha256": "01f56cd12ecc183ed718b74829defcb4e29653919a82e547d72dc3271f9fa723"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/57.json.gz.b64",
+   "path": "data/tafsir/irab/57.json.gz.b64",
+   "size": 19486,
+   "gitBlobSha": "22cab3a9e5771280619405e26ad2288d1d3a7ef5",
+   "sha256": "ac9956a71947c88e484b79cdd04cb4200db8e5d8d2d6065d0125bc42ff25aa9a"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/58.json.gz.b64",
+   "path": "data/tafsir/irab/58.json.gz.b64",
+   "size": 15721,
+   "gitBlobSha": "848a6998f8cb783ef5024ac0c3db632194f18f66",
+   "sha256": "77474b3aeef51352f80bc33094f39ad0bc223af1ee248e3a4bc3eaa17e98c5fb"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/59.json.gz.b64",
+   "path": "data/tafsir/irab/59.json.gz.b64",
+   "size": 16033,
+   "gitBlobSha": "0cb2b6a076ce2d2dae733617d9fbd0d28bcb8edd",
+   "sha256": "fb5a248591759b63f2038574d2cf18963d619f34a1b0968430fb500c4a9101d1"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/6.json.gz.b64",
+   "path": "data/tafsir/irab/6.json.gz.b64",
+   "size": 89349,
+   "gitBlobSha": "6c47ae13d9941d85d373866fc7cc186196a1f62b",
+   "sha256": "0c849adce7f617920a38bdd51463187c7cc5decedae06362640953a324b256db"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/60.json.gz.b64",
+   "path": "data/tafsir/irab/60.json.gz.b64",
+   "size": 13046,
+   "gitBlobSha": "9cd4f0dfc733b39be6264ee2c07780bdba522028",
+   "sha256": "c105497003cd7a0e83c79f53a0de5560c0b3b9df97d80fce7c0c8da8b2a01bab"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/61.json.gz.b64",
+   "path": "data/tafsir/irab/61.json.gz.b64",
+   "size": 8552,
+   "gitBlobSha": "bf182898d7f5cb65f869db37c0e49842436bedfe",
+   "sha256": "6e3c53264d130e49358384846d28cff9533fcc0e54d8a1af308ccc5e96149fec"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/62.json.gz.b64",
+   "path": "data/tafsir/irab/62.json.gz.b64",
+   "size": 7105,
+   "gitBlobSha": "1305a0343f6e901c01db20ae18847ca646326018",
+   "sha256": "35819e01f529d956eb0f06d06d8de3e08c4858f786e1f00004deffb35dcf714d"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/63.json.gz.b64",
+   "path": "data/tafsir/irab/63.json.gz.b64",
+   "size": 7611,
+   "gitBlobSha": "66dfcb8f31eb00b81bcd07419cf28ec0e8a2b28c",
+   "sha256": "b4d18661ae00f6b2a29b30e4d180c16ac4cbd10301d126b1cc0cc8476a84970a"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/64.json.gz.b64",
+   "path": "data/tafsir/irab/64.json.gz.b64",
+   "size": 10010,
+   "gitBlobSha": "68b2ccf1ee2187a63013bd2c71e4f3bb04bfba73",
+   "sha256": "9de9d16cde243cc03794cef08af3552766c2ee6b9924499d996a22130bde0027"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/65.json.gz.b64",
+   "path": "data/tafsir/irab/65.json.gz.b64",
+   "size": 10383,
+   "gitBlobSha": "d518fbabe7c95034073945c8e4bd9c7428196554",
+   "sha256": "562d4a331a2234f0fce30dff6c9716bae8d39a835d7a54dd934199949f929d1c"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/66.json.gz.b64",
+   "path": "data/tafsir/irab/66.json.gz.b64",
+   "size": 9674,
+   "gitBlobSha": "3db978e4d3f5291a263d12473c1e577f51c3d918",
+   "sha256": "c61dc14cfdcc3cde3d7346c7e32322e8045d5169e2d01f65cf74541e285dbeab"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/67.json.gz.b64",
+   "path": "data/tafsir/irab/67.json.gz.b64",
+   "size": 12033,
+   "gitBlobSha": "e183b141c6f67999d186dc2ecd5dbe4e3552c5de",
+   "sha256": "5b48ea2e5e54b22e0112c8ab09d130f433892bca98267328045384edb1bebc82"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/68.json.gz.b64",
+   "path": "data/tafsir/irab/68.json.gz.b64",
+   "size": 12851,
+   "gitBlobSha": "370539c293673559745f1c66c0ec845081a755d2",
+   "sha256": "80c4c315968e4a606c2dae40e90845c072e66c0b210e26c8b6b93c6f7944c136"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/69.json.gz.b64",
+   "path": "data/tafsir/irab/69.json.gz.b64",
+   "size": 10489,
+   "gitBlobSha": "9c5a2c5ade5e23ca69669f0ec0da303d2ff52a15",
+   "sha256": "2f1ccbaac010cfa76222e8e75b6caaca094a2641034e986dcbab19dfaaf66069"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/7.json.gz.b64",
+   "path": "data/tafsir/irab/7.json.gz.b64",
+   "size": 104173,
+   "gitBlobSha": "9ff394ce12facfa75db5a7fcecffd73d11af3413",
+   "sha256": "1038fd457663156d98cebe9b745169dd17673b68d49d66bf4e75bc0251b3c60b"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/70.json.gz.b64",
+   "path": "data/tafsir/irab/70.json.gz.b64",
+   "size": 9001,
+   "gitBlobSha": "b2f9898621023cfadff007264b7a86c368bad285",
+   "sha256": "957e720b032face16ee56b7938c9413a1b02d445b718d32e02ef01da72b4969f"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/71.json.gz.b64",
+   "path": "data/tafsir/irab/71.json.gz.b64",
+   "size": 8758,
+   "gitBlobSha": "3b7313ca5c3392b82de2977c0fc3b3d289c13444",
+   "sha256": "e62366cbbfa506a2b2033ed6676db901b4dfec815421ae8428f89ed9e85f7e93"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/72.json.gz.b64",
+   "path": "data/tafsir/irab/72.json.gz.b64",
+   "size": 10464,
+   "gitBlobSha": "b3c51fef9ccbf01fe945867ac93b46c244a22c18",
+   "sha256": "6d452478408cbf8bb33932a26be8d8e2c32c6b39882df5b1cd01bc9a86c05fa0"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/73.json.gz.b64",
+   "path": "data/tafsir/irab/73.json.gz.b64",
+   "size": 7656,
+   "gitBlobSha": "f465be41e18d5eb18c3f1005cf14828225571965",
+   "sha256": "238eb6af4cf3f994e9b24ed65fdb66345a79a2c26d21e2b5a60d93fa6962e163"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/74.json.gz.b64",
+   "path": "data/tafsir/irab/74.json.gz.b64",
+   "size": 10286,
+   "gitBlobSha": "c1c2195c53c24ce692704662e6d8df61926a9431",
+   "sha256": "51a12d50887dd7ccc00c65a45f102a27a43a48707be6140652cf25d74767b728"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/75.json.gz.b64",
+   "path": "data/tafsir/irab/75.json.gz.b64",
+   "size": 6991,
+   "gitBlobSha": "f8535009f24c5242c24450c555636aa2529087e0",
+   "sha256": "8069789336dccb06d28675c119a8cc2c4ce0d31f8c164c619aa4031b6a1e444a"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/76.json.gz.b64",
+   "path": "data/tafsir/irab/76.json.gz.b64",
+   "size": 8900,
+   "gitBlobSha": "dbd08d14122b169f18ba3ddab3164cea75b177e5",
+   "sha256": "69977867cf8728da4f557071b2fc4536308cc95a703ea1b84450842248a2f324"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/77.json.gz.b64",
+   "path": "data/tafsir/irab/77.json.gz.b64",
+   "size": 7283,
+   "gitBlobSha": "fa28c08b0d35a955d388844faa96b9abc2dada86",
+   "sha256": "5505d1e430f5a863a157f0e17e614c204e66080d48e89da03755e4d8b4f14564"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/78.json.gz.b64",
+   "path": "data/tafsir/irab/78.json.gz.b64",
+   "size": 6894,
+   "gitBlobSha": "8c1b709fbcada7c18bfa800fac3446ff8f2e1b6a",
+   "sha256": "7bbc944bb48debddd4a5147c7d6283b0ea15382d1c4af38302e4f5e3a169456e"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/79.json.gz.b64",
+   "path": "data/tafsir/irab/79.json.gz.b64",
+   "size": 8049,
+   "gitBlobSha": "aedde5bbddc0d257a2fd7a7e11ea2b46a4506ccb",
+   "sha256": "61a46344dd765f4fe6b9fec1bd7dda03cc7339107e4f69d9f67858c6d3516c16"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/8.json.gz.b64",
+   "path": "data/tafsir/irab/8.json.gz.b64",
+   "size": 37459,
+   "gitBlobSha": "e1191137f7628906878e32aedd6affd311c2b595",
+   "sha256": "4f6df167d0fd54a29e6f72fd473bae6f956043e17d2c7d5510e78f01824c7fca"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/80.json.gz.b64",
+   "path": "data/tafsir/irab/80.json.gz.b64",
+   "size": 6902,
+   "gitBlobSha": "fdfd132f7794a690c19be2c300ca868278909dae",
+   "sha256": "ace8b80b17f4682f3ca756504d744554ad2a908a970db721973e5bf23e4dc19f"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/81.json.gz.b64",
+   "path": "data/tafsir/irab/81.json.gz.b64",
+   "size": 4381,
+   "gitBlobSha": "f8878157c678dbff27799e72c7eaae2ecd795ce4",
+   "sha256": "d9fa8eb82b5e22004956e3f684b2f985decddb048f0376a0ff154ed66281e9f0"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/82.json.gz.b64",
+   "path": "data/tafsir/irab/82.json.gz.b64",
+   "size": 3765,
+   "gitBlobSha": "24b6b7e43df923af9b3c0510ade75449bb10f873",
+   "sha256": "c34dc87c24257412725856db54c6299bbe54b2f0eb174f27bc6ffb71895bb183"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/83.json.gz.b64",
+   "path": "data/tafsir/irab/83.json.gz.b64",
+   "size": 6635,
+   "gitBlobSha": "6425131099d20b1c294561435aeed8c1f6573164",
+   "sha256": "9e541af6b701f456e07664a8770456118fd0c220b96418d920f1214fa99a1cbc"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/84.json.gz.b64",
+   "path": "data/tafsir/irab/84.json.gz.b64",
+   "size": 5172,
+   "gitBlobSha": "f1f6be7671c5d69cc4e99e9f70ec282b07ecc122",
+   "sha256": "6f8ae39e18a7e1163dae1858a32854b7d70ea17115cb42676bc4cbea948bda19"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/85.json.gz.b64",
+   "path": "data/tafsir/irab/85.json.gz.b64",
+   "size": 4710,
+   "gitBlobSha": "51c95bf39a17f5ef291b9916aedd00b9e52b9de2",
+   "sha256": "8719e775bbdde26007d4eca2ff2c5e2e6d4b880b41610a994658333a2235680f"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/86.json.gz.b64",
+   "path": "data/tafsir/irab/86.json.gz.b64",
+   "size": 3595,
+   "gitBlobSha": "97b585012a5ae70a797ee5bec90e691569622e87",
+   "sha256": "cfe74010aff6b93ae425f6c1463a03734c61cbbebdf61a13908581a090d9b37d"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/87.json.gz.b64",
+   "path": "data/tafsir/irab/87.json.gz.b64",
+   "size": 3457,
+   "gitBlobSha": "d79e9bfe93106c541a1af6f086e8f873e31f7acd",
+   "sha256": "bed1e3ebcd44b295083fe823f1e51d917df7dfb03ba2ddf504238894a4ad8b14"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/88.json.gz.b64",
+   "path": "data/tafsir/irab/88.json.gz.b64",
+   "size": 4021,
+   "gitBlobSha": "49c4c447256367ef11d88136ea21c7f52923f45c",
+   "sha256": "b32b3f720520f7955a44a43bd1c062457e3bd25165b56c12964295b6cf67bcf6"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/89.json.gz.b64",
+   "path": "data/tafsir/irab/89.json.gz.b64",
+   "size": 6079,
+   "gitBlobSha": "58bd34e4696be1a295140fba1d1098749f671b40",
+   "sha256": "0f2a4c99469f5222a6805bc1ad2b2af2fed5581b6313d83decc8383bf542b607"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/9.json.gz.b64",
+   "path": "data/tafsir/irab/9.json.gz.b64",
+   "size": 71144,
+   "gitBlobSha": "451fc8134cee7880488acb6c18d9f7692246395c",
+   "sha256": "43a28f401363a4b0774b1aa13bf55ccb9e4245240a09eaf845df38a9c8b37a13"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/90.json.gz.b64",
+   "path": "data/tafsir/irab/90.json.gz.b64",
+   "size": 4086,
+   "gitBlobSha": "75cd1ff5e9bd1d963622cb4a533ed8b77e0b018a",
+   "sha256": "c599484c05e5d39125179f543ac8b5ca7a6fd78cc4c7a982ce5dd79d68085915"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/91.json.gz.b64",
+   "path": "data/tafsir/irab/91.json.gz.b64",
+   "size": 2817,
+   "gitBlobSha": "5e29c1daa5619cc12a58ce9645a891d3c3def42c",
+   "sha256": "208089cf4367688be638e6831a12f162e82e6f434aa5015204c3ad9b59265f91"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/92.json.gz.b64",
+   "path": "data/tafsir/irab/92.json.gz.b64",
+   "size": 3830,
+   "gitBlobSha": "f0add881afeee536935fdb16fdd6880670c0ddf4",
+   "sha256": "ac062d792e39d710dc8d0d48a25b344ff2e785f05f56315e9841168d2c57523d"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/93.json.gz.b64",
+   "path": "data/tafsir/irab/93.json.gz.b64",
+   "size": 2335,
+   "gitBlobSha": "b07b7966475a6f1ecfb5f7a57282fc7a8a94bb28",
+   "sha256": "32e3a1cae23b8349ed333872ed21ce78bff051a978927c7143f8d33900cc5fff"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/94.json.gz.b64",
+   "path": "data/tafsir/irab/94.json.gz.b64",
+   "size": 1638,
+   "gitBlobSha": "276f1471f95416c8036acee2c0070e5b1571a5af",
+   "sha256": "d5c6fcc830ed81fd28a7b64d9f965ca45c442a58d4155d35baa7b6df49851719"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/95.json.gz.b64",
+   "path": "data/tafsir/irab/95.json.gz.b64",
+   "size": 2181,
+   "gitBlobSha": "f444b02fde21cb607f8a62924c410f3b6cf8ba69",
+   "sha256": "b44458a4543621d1f4ff0cee1ec525badf5be6e435b699e2eedcaac037eb9f9d"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/96.json.gz.b64",
+   "path": "data/tafsir/irab/96.json.gz.b64",
+   "size": 3887,
+   "gitBlobSha": "a78068bfd809e1f63470a4733e0f3dd4e219f9fd",
+   "sha256": "9cb9c051706143b670fc510c14328fcede22e3004aaadb21f84beee887780bce"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/97.json.gz.b64",
+   "path": "data/tafsir/irab/97.json.gz.b64",
+   "size": 1581,
+   "gitBlobSha": "7114403a7fabd1c5da6e1e2bf5b06d6b23e71cbe",
+   "sha256": "c9354aa46a916c900b6a1fa423e95185c491b23a0309a0301557b943d8596220"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/98.json.gz.b64",
+   "path": "data/tafsir/irab/98.json.gz.b64",
+   "size": 4025,
+   "gitBlobSha": "f89c26ba7ddc438db01416bf9b77ebc5336dbc6d",
+   "sha256": "3f80fcf0572fd1e02b06ddcc529aeefa369efb25ca1bdbed67dd22795a562b24"
+  },
+  {
+   "sourcePath": "data/tafsir/irab/99.json.gz.b64",
+   "path": "data/tafsir/irab/99.json.gz.b64",
+   "size": 2294,
+   "gitBlobSha": "5006b5f028772d56a0cfabb1cb123211fad9233c",
+   "sha256": "05c0b358e7fa78bb5c42288621e09e3ce469490bdcc76c0ad181bc3c2a120250"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/1.json.gz.b64",
+   "path": "data/tafsir/saadi/1.json.gz.b64",
+   "size": 4272,
+   "gitBlobSha": "f930a0cbf965aa2a90897d5286da140ecd999f1c",
+   "sha256": "0525be15874b7559599ade3d65314fe3e16cf5911a4bfdef89a4b9573f42f429"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/10.json.gz.b64",
+   "path": "data/tafsir/saadi/10.json.gz.b64",
+   "size": 58233,
+   "gitBlobSha": "2a3306443c7c32a481852c57313c4949ed77dd6c",
+   "sha256": "3175a95a49c04fa4fc075dd527750726411e6f7f8035c22701a30df7e41d6442"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/100.json.gz.b64",
+   "path": "data/tafsir/saadi/100.json.gz.b64",
+   "size": 2614,
+   "gitBlobSha": "9b61155bbb6ba4882b4d58ee0481f025beff26c3",
+   "sha256": "f11eeb758e60868f61aa2d49f593a74b1fd8d559b509eae87328a1ec425acf29"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/101.json.gz.b64",
+   "path": "data/tafsir/saadi/101.json.gz.b64",
+   "size": 1893,
+   "gitBlobSha": "8c0e089dcb47e6cd4e2c961f099a6c5fe77271d9",
+   "sha256": "c4ec5d0d991dd064c1d43d1f62884f0874747c20e6cb5d1ad4b8fef7f885fe5f"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/102.json.gz.b64",
+   "path": "data/tafsir/saadi/102.json.gz.b64",
+   "size": 2156,
+   "gitBlobSha": "770f8438c0e9919c7231b5ec1798d8845781656f",
+   "sha256": "2821710552779f3994efb865b22850ce4e55b6ae476dbb23cc8edb4855a33d01"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/103.json.gz.b64",
+   "path": "data/tafsir/saadi/103.json.gz.b64",
+   "size": 1228,
+   "gitBlobSha": "2cebc482a0d70ba6c6c7c9d1631daa028201eb44",
+   "sha256": "69ac7e79dc78fc697c8d13863c273e6d530e5a5b15ee8e2289e0556ae3596464"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/104.json.gz.b64",
+   "path": "data/tafsir/saadi/104.json.gz.b64",
+   "size": 1601,
+   "gitBlobSha": "fc1388d43119da5e1831d90014414c1a76efa41b",
+   "sha256": "b8d55f8d9a061194741dffe47bb4e3d2c6ad16ca4cd10d0d95e9f366ea281f29"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/105.json.gz.b64",
+   "path": "data/tafsir/saadi/105.json.gz.b64",
+   "size": 1318,
+   "gitBlobSha": "f710b2d85e604462875aaf7d8e4f6aeec890a3c2",
+   "sha256": "e4d4e02215b3555216f65355937a6c3a2f92c883fdf2bcf0a6b4b5cdb56a1880"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/106.json.gz.b64",
+   "path": "data/tafsir/saadi/106.json.gz.b64",
+   "size": 1180,
+   "gitBlobSha": "dbf5777740d35fb4b0dfd95da49eda56c66c0780",
+   "sha256": "25c8c1b12a8105e59fcf608028fd2dab779ad97704be2292d086d62bbf0d0bbe"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/107.json.gz.b64",
+   "path": "data/tafsir/saadi/107.json.gz.b64",
+   "size": 2015,
+   "gitBlobSha": "f107a6035b66d88fa0f864b36c7a3408bc862bbb",
+   "sha256": "f913d795ad31fa74161ac3396bbf25949eab6b157dd3aae1b2f51a64024337f3"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/108.json.gz.b64",
+   "path": "data/tafsir/saadi/108.json.gz.b64",
+   "size": 1468,
+   "gitBlobSha": "f523f01c7804d352acf45fc10021cd65ec9a390d",
+   "sha256": "47845fb2de7c37ef272326aff9b52b193b3a815d642a162f298b3db6ee612eb0"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/109.json.gz.b64",
+   "path": "data/tafsir/saadi/109.json.gz.b64",
+   "size": 965,
+   "gitBlobSha": "2b73576db7a5b25686b3909bb5328891008065ea",
+   "sha256": "822bf3f75024ce1cdda09f1c9d7f2027067c3cbb1c0677565f696372471faddc"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/11.json.gz.b64",
+   "path": "data/tafsir/saadi/11.json.gz.b64",
+   "size": 55781,
+   "gitBlobSha": "a66bea19d7dd853685c6c117bd20a927be5b4b01",
+   "sha256": "4202344201aab2eb70578e9e3338e194c33813feb76846ead0a745e0cad4218f"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/110.json.gz.b64",
+   "path": "data/tafsir/saadi/110.json.gz.b64",
+   "size": 1861,
+   "gitBlobSha": "65e0d33fdb27ab3602b706a9c1567bdbdb3787d0",
+   "sha256": "cd8bc53c096be0fd2f167835ac43f9dad22dec145e935ed271020c41bcdaff0f"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/111.json.gz.b64",
+   "path": "data/tafsir/saadi/111.json.gz.b64",
+   "size": 1447,
+   "gitBlobSha": "394db2c93f8adf9f1e5a2ea44aec28531f77f0f0",
+   "sha256": "02a1a184fb6f96f62c3213c7cb7c160d11e530816dbd0cb5aa5108d78fa692e5"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/112.json.gz.b64",
+   "path": "data/tafsir/saadi/112.json.gz.b64",
+   "size": 1022,
+   "gitBlobSha": "32ba74024506c449a560d80e5b427cc739084cc0",
+   "sha256": "cf1e2ef3e84f0508bddec073c823887f2c809fb32f79c7d7fabe4c52ef15cf0f"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/113.json.gz.b64",
+   "path": "data/tafsir/saadi/113.json.gz.b64",
+   "size": 1245,
+   "gitBlobSha": "798d04a261bd119cb9fd60b26a3140a8922f20ab",
+   "sha256": "755fe4a7944acfef88057c61db6cff6c19a949cca82a170cf117372b51af9145"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/114.json.gz.b64",
+   "path": "data/tafsir/saadi/114.json.gz.b64",
+   "size": 1767,
+   "gitBlobSha": "ce7230d71b1ae77856fafcec5b00699f594aaddc",
+   "sha256": "2425506465d5fb3198da6cb318e3c8ab3c95fffa2d6bc979fc37af2df000324e"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/12.json.gz.b64",
+   "path": "data/tafsir/saadi/12.json.gz.b64",
+   "size": 62067,
+   "gitBlobSha": "e5d0672f36a658d470fd76206519073109705de6",
+   "sha256": "0cc39ba43ef8793d2742c14c430eba52002bcad325f7e1c63ad6ab878bd331e3"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/13.json.gz.b64",
+   "path": "data/tafsir/saadi/13.json.gz.b64",
+   "size": 29722,
+   "gitBlobSha": "38ff9ab241500da1494dec915ee29be4632e752e",
+   "sha256": "9047a600acd91f07b7798f68d863c043f0265bfb139292f03774301b8c4ff1b7"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/14.json.gz.b64",
+   "path": "data/tafsir/saadi/14.json.gz.b64",
+   "size": 28154,
+   "gitBlobSha": "9f6326bb8d121d10afbae8bdea283715cb4d8018",
+   "sha256": "b217088d89382e58f7fb6c16ead8ea94cc0a73e81856250c2cfb89d86d4c3d73"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/15.json.gz.b64",
+   "path": "data/tafsir/saadi/15.json.gz.b64",
+   "size": 22351,
+   "gitBlobSha": "9731973cab9269337240fd193d57e78b79e23304",
+   "sha256": "b9130b93a2714141883d22c37c06754b5fa6dcad46f651eb87eb2166ff8d311c"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/16.json.gz.b64",
+   "path": "data/tafsir/saadi/16.json.gz.b64",
+   "size": 56401,
+   "gitBlobSha": "2df018e0da74a99634d98957d23511fe67647cab",
+   "sha256": "1198256273eddce722ef916996a0d9b08e4f79a88d58463ecba7b4742b5d351f"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/17.json.gz.b64",
+   "path": "data/tafsir/saadi/17.json.gz.b64",
+   "size": 51100,
+   "gitBlobSha": "bf37d56777b680bfd94c06746e669ef0e4bcd0da",
+   "sha256": "6c12ffbaa4846a2f13957a3da4d17886c3e41569beb9b5274b9531eae1e0a66c"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/18.json.gz.b64",
+   "path": "data/tafsir/saadi/18.json.gz.b64",
+   "size": 65264,
+   "gitBlobSha": "de527816efd7a40d7c374a87f8cbb8c05af189e5",
+   "sha256": "4f4f579675dc8686aab13aa226ee976777ad7abe3b123750b19f783c4796df09"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/19.json.gz.b64",
+   "path": "data/tafsir/saadi/19.json.gz.b64",
+   "size": 42367,
+   "gitBlobSha": "18df396f68ddee0ba04aa04f62844f2d46402695",
+   "sha256": "b7626319dfb75e1434c3c32e0583ba6d120f667d8bd3d0b4671ed94dbba3c976"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/2.json.gz.b64",
+   "path": "data/tafsir/saadi/2.json.gz.b64",
+   "size": 226206,
+   "gitBlobSha": "d9486be74d69252605bed4efe6ce1ddeb50fb1cf",
+   "sha256": "f0020e3cf09ba92165831be98ade9a3dd632da1153f20af44d075c63126b2adb"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/20.json.gz.b64",
+   "path": "data/tafsir/saadi/20.json.gz.b64",
+   "size": 56352,
+   "gitBlobSha": "d2865f7b02f9e12278fcdede72ab3f05a6f2b02b",
+   "sha256": "6eca890e6bb56b876489359e2d21197abbeb2dc5691442bf9fbbdc7c6af5840d"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/21.json.gz.b64",
+   "path": "data/tafsir/saadi/21.json.gz.b64",
+   "size": 51282,
+   "gitBlobSha": "8b68986aaad7dc7ec94bdfe746036eb4fce37514",
+   "sha256": "cf7ba341289aab79a234c22f486bddd4cb69af43be1d076d02e55f77226f6fba"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/22.json.gz.b64",
+   "path": "data/tafsir/saadi/22.json.gz.b64",
+   "size": 49434,
+   "gitBlobSha": "fa0f2808c08e4152bad5edcb4cd8544ed04ee888",
+   "sha256": "9f08556b34d8cd1fd155418cd4b984419608823b64531a0343846e1a57e16cac"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/23.json.gz.b64",
+   "path": "data/tafsir/saadi/23.json.gz.b64",
+   "size": 46784,
+   "gitBlobSha": "c9ee07145b9e562165a4463c86f9a6d96a1f91e1",
+   "sha256": "44893931046a2dc81433dd8bd897c9a6735f290d4fc1708a3df1d075857fcbe8"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/24.json.gz.b64",
+   "path": "data/tafsir/saadi/24.json.gz.b64",
+   "size": 53155,
+   "gitBlobSha": "498d06e0d90948e28c56e3cd0da57a33fda814c4",
+   "sha256": "67527f7212af9a5df6519e56602a494e8ef282e40a3ebc8754edf20c5e0ccf8c"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/25.json.gz.b64",
+   "path": "data/tafsir/saadi/25.json.gz.b64",
+   "size": 41118,
+   "gitBlobSha": "d8a4e465127359707c6cd00e7f6bc2f189360699",
+   "sha256": "c5e6086afdc5e5775fc93bc759343641a9f201f8513612b0040abfee7a2024a6"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/26.json.gz.b64",
+   "path": "data/tafsir/saadi/26.json.gz.b64",
+   "size": 44717,
+   "gitBlobSha": "55c9ffbdf58e7f2acfa18ffc90eac81d65ce3f56",
+   "sha256": "8076609cea5776a24c9df05554e8134608e4266a0c85b050fc3d31465c6d0c0e"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/27.json.gz.b64",
+   "path": "data/tafsir/saadi/27.json.gz.b64",
+   "size": 39801,
+   "gitBlobSha": "e3bcebf216774ccf21b6ae4a0c93fdab036c4d72",
+   "sha256": "55940142324166e36f28146f716b1abefbd05c0351bea27f922bcc5f2c10d7b4"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/28.json.gz.b64",
+   "path": "data/tafsir/saadi/28.json.gz.b64",
+   "size": 51619,
+   "gitBlobSha": "b43759f77265b1818e7eae179068bfce5831b835",
+   "sha256": "8817db6d69f9dd78861e75b619c305336b0197f39321a06abe73e19eac35ef34"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/29.json.gz.b64",
+   "path": "data/tafsir/saadi/29.json.gz.b64",
+   "size": 35007,
+   "gitBlobSha": "a0adda48c19f6087db7ae79a30548c3a823c3f79",
+   "sha256": "255296a52078b8b9f4721684aa00c6da6fa1791eb005fb0051c57596e8ea48df"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/3.json.gz.b64",
+   "path": "data/tafsir/saadi/3.json.gz.b64",
+   "size": 89701,
+   "gitBlobSha": "4e049f253cbe7f86c1ba6275387a1a97b333ccab",
+   "sha256": "2fb74e721c3bfbe23d9d874578463b2d72f2308aca41edab11464cdbf3e3fc7c"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/30.json.gz.b64",
+   "path": "data/tafsir/saadi/30.json.gz.b64",
+   "size": 29787,
+   "gitBlobSha": "ba725b0faf7f13ae456b1ded680579fc7785d275",
+   "sha256": "0df9cc4a56aa9e072a9fe5bc00ae31c0f2bd2004788d0c57de51a9e577f548f0"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/31.json.gz.b64",
+   "path": "data/tafsir/saadi/31.json.gz.b64",
+   "size": 23822,
+   "gitBlobSha": "200fcd90b55b950e98cba8bfaafc8e38f74f3355",
+   "sha256": "71e2804cc70dd8bb2b3f703e7d367dc8e7cc5004d62f2ef6180d74dd7570280b"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/32.json.gz.b64",
+   "path": "data/tafsir/saadi/32.json.gz.b64",
+   "size": 14647,
+   "gitBlobSha": "e2891dfea03c7c170891bbacae5bd8f0413f84c2",
+   "sha256": "da3057888594db39fa946e6517248811acc81d87c716b78a4c3ab455ce000fb2"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/33.json.gz.b64",
+   "path": "data/tafsir/saadi/33.json.gz.b64",
+   "size": 51201,
+   "gitBlobSha": "73b14daed8dfb50185d230c30702346ecb4ffe7e",
+   "sha256": "465d67a641c7b68fdcfd82ad2e97cf03afd74f33e92d4e0a807747827d823e0b"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/34.json.gz.b64",
+   "path": "data/tafsir/saadi/34.json.gz.b64",
+   "size": 34006,
+   "gitBlobSha": "3c1ce419f888053542019e8e13dd5bf5bbc40b1f",
+   "sha256": "f65986c6c126692c98d1581f20fb2580e6ad3e0d41af20860412052cd2eec883"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/35.json.gz.b64",
+   "path": "data/tafsir/saadi/35.json.gz.b64",
+   "size": 28053,
+   "gitBlobSha": "8eb6d96c1a7fc22645c71a827cbdde1de05db2b9",
+   "sha256": "fa38a2c166e25484734266996425995da3f09bf0222ffe3d5a2e167e0f5c63ba"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/36.json.gz.b64",
+   "path": "data/tafsir/saadi/36.json.gz.b64",
+   "size": 29034,
+   "gitBlobSha": "93b024e8aa342d735fbf8cbfa8955ce8bab28d7d",
+   "sha256": "1dadee4eb4f4f27aaeab7bd84784127e3dc8f01401df3162349ecdce9e2c906f"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/37.json.gz.b64",
+   "path": "data/tafsir/saadi/37.json.gz.b64",
+   "size": 32490,
+   "gitBlobSha": "03837ce253fdd5185ec43fc8c154e1ae2b4686da",
+   "sha256": "f57854aa35fe65c7c052b9fbc9505db077772aa957ab0e59846bffc2b504dd1c"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/38.json.gz.b64",
+   "path": "data/tafsir/saadi/38.json.gz.b64",
+   "size": 29021,
+   "gitBlobSha": "dd84fb1e4019148a23cc2cde1d4cafd4a4cd75e7",
+   "sha256": "94efb6a89830a2c526b371616717179e0030471e77f4ba14a4e72ffe69b420be"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/39.json.gz.b64",
+   "path": "data/tafsir/saadi/39.json.gz.b64",
+   "size": 45661,
+   "gitBlobSha": "28e8a8b4f146d9f6c1e06f2ebe3a2e31c2869a1f",
+   "sha256": "a179d807f7c539705f7d49c62741c389aaf1d1af19dd10262541a2a63ef5f9ef"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/4.json.gz.b64",
+   "path": "data/tafsir/saadi/4.json.gz.b64",
+   "size": 164339,
+   "gitBlobSha": "175e519a96408d13b82db844f411cb3ed42f44e6",
+   "sha256": "4bc0271a77705d66e4fe4afa328f4d174737b40d3419c781aff1905ce9d23030"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/40.json.gz.b64",
+   "path": "data/tafsir/saadi/40.json.gz.b64",
+   "size": 43420,
+   "gitBlobSha": "126aa923d02b3ffde6233c9ec07a2a0d43e7ffc8",
+   "sha256": "8fb7da6c9566bbea5bd89450fd5c359b10495e0dca4d152257fe246e178206a3"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/41.json.gz.b64",
+   "path": "data/tafsir/saadi/41.json.gz.b64",
+   "size": 28754,
+   "gitBlobSha": "570e3349aaa3a540ad09e3a88a42f810609009c2",
+   "sha256": "b9e3ede0c6b0273db1c63145ba8fd52279bca820c2d711a735da6e4ed9786814"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/42.json.gz.b64",
+   "path": "data/tafsir/saadi/42.json.gz.b64",
+   "size": 33625,
+   "gitBlobSha": "0cae359ac45a99d04a03b39edd574b2dd587fa5d",
+   "sha256": "da9ea4b0f71781cb8abc7a7db7b6fd1dc499aa641f71418027ed7d3a5ed000e2"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/43.json.gz.b64",
+   "path": "data/tafsir/saadi/43.json.gz.b64",
+   "size": 31360,
+   "gitBlobSha": "23eb4f1c931e41e91816f8a01fa67abcbf5605e0",
+   "sha256": "289650fcfa2a5c19d9f9b3b8a466a34c1231223d32e14a4f88aa7bcd6a7827ac"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/44.json.gz.b64",
+   "path": "data/tafsir/saadi/44.json.gz.b64",
+   "size": 14412,
+   "gitBlobSha": "e36031c8d8f61e76a85c98072c4b485290c0ed79",
+   "sha256": "01d8599cd35ad7c65b2f707cac0ca932f2cd86cab7a9430fa34eae4c30531e29"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/45.json.gz.b64",
+   "path": "data/tafsir/saadi/45.json.gz.b64",
+   "size": 13544,
+   "gitBlobSha": "62d468a1c750466a2bd8d5b59cf56dd3d219698d",
+   "sha256": "85c690cc763a89e7313fd037ce953203bd0cb45179f14a382fd0be08c49434a3"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/46.json.gz.b64",
+   "path": "data/tafsir/saadi/46.json.gz.b64",
+   "size": 19498,
+   "gitBlobSha": "232ddf8450e137484202324a537a425ade232a27",
+   "sha256": "db660582265221d58e8843f0816a263523e73a0538b7e237c628817ff9278b69"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/47.json.gz.b64",
+   "path": "data/tafsir/saadi/47.json.gz.b64",
+   "size": 21747,
+   "gitBlobSha": "a6a6d92478c2547ada85691c09c81b06165223ff",
+   "sha256": "9ab854a31f0e905bb025dea3aad13b3ebd5e1db3fb0f203df6ac18163313ec76"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/48.json.gz.b64",
+   "path": "data/tafsir/saadi/48.json.gz.b64",
+   "size": 25321,
+   "gitBlobSha": "45a3b46b2abc7e17df1e97a5302551decd37a451",
+   "sha256": "9fbcd5f92d62c8bfd36565e60fa0d70ea32a7cdea95949eca41e6ff7d74faa2f"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/49.json.gz.b64",
+   "path": "data/tafsir/saadi/49.json.gz.b64",
+   "size": 13856,
+   "gitBlobSha": "b0ddc763ad1b43ba9c6cd548f26674580d919537",
+   "sha256": "6af32bffd5bb107f3bbe451df823281dc970c7d14425214fa980baeb5179bdd2"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/5.json.gz.b64",
+   "path": "data/tafsir/saadi/5.json.gz.b64",
+   "size": 99513,
+   "gitBlobSha": "4ab74be3161f0537c119d5b41dd4c4a4520630d2",
+   "sha256": "a71f61c546bca0423316947f214a99b43e53c8e8ce1ad01abdface6b39c2f26f"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/50.json.gz.b64",
+   "path": "data/tafsir/saadi/50.json.gz.b64",
+   "size": 15409,
+   "gitBlobSha": "4fae26d9a993d5f370bfe6d6cee21bfa2d23a27a",
+   "sha256": "27a85577efdf8ba4c245969d641c3486e2f13aa64ba2ba3fbe52959456eb8a49"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/51.json.gz.b64",
+   "path": "data/tafsir/saadi/51.json.gz.b64",
+   "size": 17864,
+   "gitBlobSha": "5f924737c9e11bfeab3ce96ff4036fd0001df48c",
+   "sha256": "dbd6075d8dd353b050946e0ed0aea6a99b9d91d2b9af0392b2beda15de18dcd9"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/52.json.gz.b64",
+   "path": "data/tafsir/saadi/52.json.gz.b64",
+   "size": 16316,
+   "gitBlobSha": "700dc2591fdc1d05df8f0745b61a07ab0c6e011a",
+   "sha256": "c74612343543b2b13fff118efeee46ea1c453925180fc3199b099b2c58946af6"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/53.json.gz.b64",
+   "path": "data/tafsir/saadi/53.json.gz.b64",
+   "size": 17735,
+   "gitBlobSha": "236802bc7943805f58db471a3e32592d5646b0d7",
+   "sha256": "6f851293515e3c7edc76d096f74c702c02769122b365deba5ca451f449dee37a"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/54.json.gz.b64",
+   "path": "data/tafsir/saadi/54.json.gz.b64",
+   "size": 14841,
+   "gitBlobSha": "ebc50b2ea5070274da6415daa15bb70df8c57225",
+   "sha256": "16a65080d7e622c01509382fe58a08e8c2578779b2de91e829908d84a1353654"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/55.json.gz.b64",
+   "path": "data/tafsir/saadi/55.json.gz.b64",
+   "size": 14140,
+   "gitBlobSha": "4dfcdb49f20974fb9471aed761001406441ffeaa",
+   "sha256": "f1ffe7631b6d49a398d569b31601cca782895f2c05ccb1388274a8f3357e9520"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/56.json.gz.b64",
+   "path": "data/tafsir/saadi/56.json.gz.b64",
+   "size": 17848,
+   "gitBlobSha": "b502b0f021ccf986fa3afb3bc62fe387716f15ee",
+   "sha256": "c6edcf0ddb5bf9589608ba6c62647bb2ec92bf9b7110375b383b28553d47aaba"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/57.json.gz.b64",
+   "path": "data/tafsir/saadi/57.json.gz.b64",
+   "size": 20977,
+   "gitBlobSha": "f0d2f054721da70f4381e67ca89d933836d37e9b",
+   "sha256": "7b9c2e67cef575301c40cbda6179db9542337c39d4a5386423317e5fcc312a91"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/58.json.gz.b64",
+   "path": "data/tafsir/saadi/58.json.gz.b64",
+   "size": 14578,
+   "gitBlobSha": "66d5ac69b9c7427da55701a3fdaf62bc5e09e888",
+   "sha256": "16e8ddc3ee33dbd2771ee1b325e46056e3663b3fa52d27c0a34474b9be9e43ce"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/59.json.gz.b64",
+   "path": "data/tafsir/saadi/59.json.gz.b64",
+   "size": 20896,
+   "gitBlobSha": "2df703758f08f89b8fd6c6dc42617b35113b22da",
+   "sha256": "bc1881a0ed1f4e00bb9d05195a1c6a8fc0e87e9c9422c955970cdc483b7a7869"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/6.json.gz.b64",
+   "path": "data/tafsir/saadi/6.json.gz.b64",
+   "size": 104769,
+   "gitBlobSha": "d075d00dadcce5dd2bf6dae3597f558fd8085b71",
+   "sha256": "f97b376ffd41ca550005db08f2de82057b1df21990d25651dcb52aead4b4ad27"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/60.json.gz.b64",
+   "path": "data/tafsir/saadi/60.json.gz.b64",
+   "size": 13119,
+   "gitBlobSha": "917b77a0af8f50096b98c8633f4e12111133a7d1",
+   "sha256": "7ca6cb671135e8a5078411efab531a0921248b9bde0405d422133cdb86f81386"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/61.json.gz.b64",
+   "path": "data/tafsir/saadi/61.json.gz.b64",
+   "size": 11109,
+   "gitBlobSha": "5401ad424e450cc29e21ab6eff30160ca157e7e0",
+   "sha256": "a4103cf8eedd09748ecf8d267857073cbbc668c7511ade41e2a1e7423826033e"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/62.json.gz.b64",
+   "path": "data/tafsir/saadi/62.json.gz.b64",
+   "size": 7360,
+   "gitBlobSha": "6388945bb200b1f792962662c1c974a7a96be8f5",
+   "sha256": "996c215647d675862837302f3e64b31a680690fe2f2f817c98617fdc60687fcc"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/63.json.gz.b64",
+   "path": "data/tafsir/saadi/63.json.gz.b64",
+   "size": 6335,
+   "gitBlobSha": "c5cc2095f1e773cd188c595950e9494cb5d604e1",
+   "sha256": "5e7c106daf6dceb693274de87057d8bd6397fc402932fbf948cc6a5947e016c2"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/64.json.gz.b64",
+   "path": "data/tafsir/saadi/64.json.gz.b64",
+   "size": 11745,
+   "gitBlobSha": "029fb571cde4ef5e14a8dfed118a13086309707b",
+   "sha256": "b8ca48bbad63ae6fe80d457986c969d9baaa5c6067b2f721bd3cf490d6d8b828"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/65.json.gz.b64",
+   "path": "data/tafsir/saadi/65.json.gz.b64",
+   "size": 10780,
+   "gitBlobSha": "4936f6bbe09f61d85380b0cb0f284c7b7ee87a07",
+   "sha256": "9a4f88b2502a9791ab89956bbc590ffaf6ca384b3b5ac86a8aff3762fb5ba2fe"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/66.json.gz.b64",
+   "path": "data/tafsir/saadi/66.json.gz.b64",
+   "size": 9301,
+   "gitBlobSha": "5e29af2f2588c8e11be63e3a2dd139c013d370e6",
+   "sha256": "7f1d204972d5880757281c4852879c6b0637e6e1e583af46702e5022d80ae4a9"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/67.json.gz.b64",
+   "path": "data/tafsir/saadi/67.json.gz.b64",
+   "size": 12223,
+   "gitBlobSha": "62aa4f5c25b175cc61fadf77c24fe892c4bb997a",
+   "sha256": "df934c6ae14bd50bfa2e269ef3998577fbe2428453fb589a752bd4bd9fa1bc0a"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/68.json.gz.b64",
+   "path": "data/tafsir/saadi/68.json.gz.b64",
+   "size": 13447,
+   "gitBlobSha": "40d24171d51fc606c5d234cc01b5489739267215",
+   "sha256": "96d5ef8dd72f6070a7328194687e8453911659092c1ca0dab00d0af1e7f7cdc3"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/69.json.gz.b64",
+   "path": "data/tafsir/saadi/69.json.gz.b64",
+   "size": 11867,
+   "gitBlobSha": "4b8856a71a1568e3baaf5ed77ce18ff08a3adee9",
+   "sha256": "e4625088500f9af7f7a0d41a09507dee87f4d4ee31ef0f1069519c82149066d4"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/7.json.gz.b64",
+   "path": "data/tafsir/saadi/7.json.gz.b64",
+   "size": 105993,
+   "gitBlobSha": "21a9b16875d19ef0fb5ebaaafe1eef78f9305572",
+   "sha256": "dafa59c68419dc896e1d77f5394459432b358da7b40fc732ed4c6af51ff93f79"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/70.json.gz.b64",
+   "path": "data/tafsir/saadi/70.json.gz.b64",
+   "size": 10663,
+   "gitBlobSha": "83c2b917bf098366f7fb104610c5a84499e986a8",
+   "sha256": "b78ba0edd80fd3380bfd1b4fd609b2b849730264f1ec4f6c5e89d66b3fcef6c3"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/71.json.gz.b64",
+   "path": "data/tafsir/saadi/71.json.gz.b64",
+   "size": 7218,
+   "gitBlobSha": "a3567637ca5e95e08848680e367967e8c4e483dc",
+   "sha256": "e92b2c30844c4ce9362e864263914462ec782745d469661cf824a46d6e31c190"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/72.json.gz.b64",
+   "path": "data/tafsir/saadi/72.json.gz.b64",
+   "size": 9382,
+   "gitBlobSha": "2b222c196ace5bf9a4c05b9eca2c0bf05006d390",
+   "sha256": "6da8e4906b3ff020c6bc20a97c971cdd89a0093801d7b2f4d580c47c94b1138c"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/73.json.gz.b64",
+   "path": "data/tafsir/saadi/73.json.gz.b64",
+   "size": 9046,
+   "gitBlobSha": "bbffb020f81bece216504a2c2ba970c7fa543ace",
+   "sha256": "1df2504ef09a8a64ffdbc3c4e1ecefbdecdb0180a3f3ba4d6b8f2e9c5d6c91d7"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/74.json.gz.b64",
+   "path": "data/tafsir/saadi/74.json.gz.b64",
+   "size": 11729,
+   "gitBlobSha": "0bbbb5c63742afb934544af40c5a01d1648b957c",
+   "sha256": "1c4d2525f960518d536e195ff045174df24b3c076027f0a1ea6fefc7bd4d585f"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/75.json.gz.b64",
+   "path": "data/tafsir/saadi/75.json.gz.b64",
+   "size": 8337,
+   "gitBlobSha": "430c3353b76f8c2c28910b5e93991c30e934955d",
+   "sha256": "648d6bb3def1e8510c2a50b9e3c55d36c9e6197a425e1a591a8a446008ee6bb0"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/76.json.gz.b64",
+   "path": "data/tafsir/saadi/76.json.gz.b64",
+   "size": 10789,
+   "gitBlobSha": "9a56f2e3404a9fcf712f56d060f69f6784aff60c",
+   "sha256": "3f1fca40d1fdd5454fd463649280c004d88652fb0b05bd5b481eee6bd279cb15"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/77.json.gz.b64",
+   "path": "data/tafsir/saadi/77.json.gz.b64",
+   "size": 7802,
+   "gitBlobSha": "7669ccbcc558c95a4677e94867291b846ca38006",
+   "sha256": "c74d607bc533685331f0c7e35b5d9db3d153a2783bae6652ffcdb47c56dc4109"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/78.json.gz.b64",
+   "path": "data/tafsir/saadi/78.json.gz.b64",
+   "size": 7871,
+   "gitBlobSha": "2c1249a7ba2b92809af8e5004d980b6ea8a8356f",
+   "sha256": "9f2c533a8dc3afa53427e4d3d1bb0a6ef7957aab89728bfaaa62e5907cbddcf5"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/79.json.gz.b64",
+   "path": "data/tafsir/saadi/79.json.gz.b64",
+   "size": 8090,
+   "gitBlobSha": "8ab6413a7c26df550b3e0efe1e1cceb9306d63f3",
+   "sha256": "d941208183a65d06f0d5feae09d66b6d0c8fd146ad1264fe8f22efc76af8785d"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/8.json.gz.b64",
+   "path": "data/tafsir/saadi/8.json.gz.b64",
+   "size": 41957,
+   "gitBlobSha": "8c402dbff624a1cd5ce51c85f80ed6af7bb37a61",
+   "sha256": "fb83ec9e57b02ecefb77a7dc817beefa0f59ff266b2c6671d18f6f3f03e08db6"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/80.json.gz.b64",
+   "path": "data/tafsir/saadi/80.json.gz.b64",
+   "size": 5913,
+   "gitBlobSha": "5c88731045f75b9c0b3130c808c09fd62601e3ee",
+   "sha256": "33be7a4dde018935226a2fe840e09297d46679052605b5e239bd711906d032c5"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/81.json.gz.b64",
+   "path": "data/tafsir/saadi/81.json.gz.b64",
+   "size": 6878,
+   "gitBlobSha": "d4baba58774d417145c420e71059e155da1380ad",
+   "sha256": "c7be927c1febd7283414a87e436d99df336d97e7ec1e44a5f958dad17e860a36"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/82.json.gz.b64",
+   "path": "data/tafsir/saadi/82.json.gz.b64",
+   "size": 3311,
+   "gitBlobSha": "59c9eab00f7f1d73de7dfeae9575782ec425dc96",
+   "sha256": "20835c3c7b43d28f33b8c12b31f246cf09a5c1c905fa2816cc0925d2602caa55"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/83.json.gz.b64",
+   "path": "data/tafsir/saadi/83.json.gz.b64",
+   "size": 7514,
+   "gitBlobSha": "b75d7e26546063669ff1bb9ad23167f3c0ea3097",
+   "sha256": "c3fd3fdd1ccfb3cf5f093d4b1c50a027d3adfb2329a6f39ff3c97282b5a4b2e2"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/84.json.gz.b64",
+   "path": "data/tafsir/saadi/84.json.gz.b64",
+   "size": 4523,
+   "gitBlobSha": "706cf47862afd12e1201d0bfe4239c39c599009c",
+   "sha256": "68f5853277ed014a6c701e656055ab68b9f388d6fd44284af6a74fa06428a106"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/85.json.gz.b64",
+   "path": "data/tafsir/saadi/85.json.gz.b64",
+   "size": 6371,
+   "gitBlobSha": "9cad71634031c9379a3f37820085aef0dab75e9b",
+   "sha256": "9b10a1d05123c22688e453255ca24f4eb28e8dec72c37689f80fff932985ba48"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/86.json.gz.b64",
+   "path": "data/tafsir/saadi/86.json.gz.b64",
+   "size": 3291,
+   "gitBlobSha": "e3161e8d9d517dc2c0d45f2f5f7dd71d2484a74c",
+   "sha256": "d387b0f13230529801c028ea1fe2330fe59b90b03973a150af785abed48b11af"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/87.json.gz.b64",
+   "path": "data/tafsir/saadi/87.json.gz.b64",
+   "size": 4126,
+   "gitBlobSha": "dbcbe333e7e91733d99df80269a00702f68a1340",
+   "sha256": "b5abc0b636db04f8d79da97de8783332739f76d7c1bdff3c18dae89db3824d7a"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/88.json.gz.b64",
+   "path": "data/tafsir/saadi/88.json.gz.b64",
+   "size": 5715,
+   "gitBlobSha": "4196743b611765f8518263b21458e9b962c8e48a",
+   "sha256": "990279b3c5a95bac085f4f41090f2e049f3f5a4803f2a04958a0732f9ad1c0c5"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/89.json.gz.b64",
+   "path": "data/tafsir/saadi/89.json.gz.b64",
+   "size": 6744,
+   "gitBlobSha": "b8187049f029682c0ef7a00d95b222a2e23c5bb1",
+   "sha256": "8e9cac1262aa4b889fd3c04faa9da74ec70dd0f4b65d7be8883da70ec403eaab"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/9.json.gz.b64",
+   "path": "data/tafsir/saadi/9.json.gz.b64",
+   "size": 87857,
+   "gitBlobSha": "47ebd8494b9c305d2a72a1ee29573a7b4007f18d",
+   "sha256": "29c5e84de95af4341759e86c756f7eba1bf4c730fff847b8d52c11ad59b83e8c"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/90.json.gz.b64",
+   "path": "data/tafsir/saadi/90.json.gz.b64",
+   "size": 4256,
+   "gitBlobSha": "c17fbf27a8b7cf4214685c528754949dbc00b693",
+   "sha256": "3aa9a5abf56f54094a042c136bd500da941c949dc28fec30f0d8f0895176b2b8"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/91.json.gz.b64",
+   "path": "data/tafsir/saadi/91.json.gz.b64",
+   "size": 3153,
+   "gitBlobSha": "c0addbbf651bfa65656319a151468af530b5abfa",
+   "sha256": "2e0c60b8a0f89538f5cb1488626b9968abc7eb5a88ab4e5b8daa754635f009b5"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/92.json.gz.b64",
+   "path": "data/tafsir/saadi/92.json.gz.b64",
+   "size": 4653,
+   "gitBlobSha": "eea1644535e549f49403dfb8460721fb317107ee",
+   "sha256": "f7f021efc53c30991e17d9fa5ef42b85563f971dd20ea7569845f76c5bba5df2"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/93.json.gz.b64",
+   "path": "data/tafsir/saadi/93.json.gz.b64",
+   "size": 3117,
+   "gitBlobSha": "c2a341c4172ca47980125190fc0c78255173a5ce",
+   "sha256": "e9d639bf3b691bf8530e7601141db0a3b96f1af485885bd24b831be552b8ba63"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/94.json.gz.b64",
+   "path": "data/tafsir/saadi/94.json.gz.b64",
+   "size": 2517,
+   "gitBlobSha": "fcca93bb640f054163cf81ad563804c3ae99c501",
+   "sha256": "884f44f94d61cad76bde9cb211c0559c55051fe722f10bd3d8c46d406aad8c13"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/95.json.gz.b64",
+   "path": "data/tafsir/saadi/95.json.gz.b64",
+   "size": 2266,
+   "gitBlobSha": "4f5c76d312fd73c123fc526e1d48a13f154d0b0d",
+   "sha256": "e310733a83818aa60cdc915ef0f64acd81e08e282c09afc2f059124b244847e4"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/96.json.gz.b64",
+   "path": "data/tafsir/saadi/96.json.gz.b64",
+   "size": 3676,
+   "gitBlobSha": "3d0c1754aaf8cef596ac9ca2dadf974cc03f4674",
+   "sha256": "4feed058c5400c37c1b1950ee77db068354ced017043bff1c22b31b518b183c6"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/97.json.gz.b64",
+   "path": "data/tafsir/saadi/97.json.gz.b64",
+   "size": 1861,
+   "gitBlobSha": "2b6ca5822b06337f59b17dc3a340d2ba243f2584",
+   "sha256": "8273bc0829fe773245cd355f81eb935c8d4590bafaf9a2b0e4255a31fd08d5fc"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/98.json.gz.b64",
+   "path": "data/tafsir/saadi/98.json.gz.b64",
+   "size": 3251,
+   "gitBlobSha": "cce63e57344ca6cfbab8bd008b0e2e111b3ed084",
+   "sha256": "bab72a047b21baadd66b14cfd87020e72fd90d2c5ac763292d87e654a10de5a6"
+  },
+  {
+   "sourcePath": "data/tafsir/saadi/99.json.gz.b64",
+   "path": "data/tafsir/saadi/99.json.gz.b64",
+   "size": 1836,
+   "gitBlobSha": "6008f816118245046649b8b2a8d82ab2c9a1bb2d",
+   "sha256": "57c0c26797e0dd1a9ee1ddab1043769779ebdd1a58574ace42b98f5ef7637855"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/1.json.gz.b64",
+   "path": "data/tafsir/tabari/1.json.gz.b64",
+   "size": 77754,
+   "gitBlobSha": "61a936bb73b805970ee1f3d4e082898c865e9e84",
+   "sha256": "9b5d990d6073ca977137bdfa40c33cb86cdac094be4f945057a778e2dd4d87b5"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/10.json.gz.b64",
+   "path": "data/tafsir/tabari/10.json.gz.b64",
+   "size": 154819,
+   "gitBlobSha": "4d419b4ef1697b1671b383a21827c70fb12c564e",
+   "sha256": "070b585bab6693297d6a3fb288c08914b91bd6cdde3cd3091da5b566932a2f83"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/100.json.gz.b64",
+   "path": "data/tafsir/tabari/100.json.gz.b64",
+   "size": 11664,
+   "gitBlobSha": "939b128e7621ccbafc947f61a632c2d9d5367b24",
+   "sha256": "7b901383d19c18cbb5ba7484477d4b6ff8f473bc6f525eb728027be509349daa"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/101.json.gz.b64",
+   "path": "data/tafsir/tabari/101.json.gz.b64",
+   "size": 3956,
+   "gitBlobSha": "d32a20801731f785b6cd4fbac196fccce914a415",
+   "sha256": "2218571aaa6860933192c897963fb2f9638c1bf868088180e2dd19551c57c9d4"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/102.json.gz.b64",
+   "path": "data/tafsir/tabari/102.json.gz.b64",
+   "size": 11190,
+   "gitBlobSha": "95b27b8bfd7d5347caea5072794599c170133194",
+   "sha256": "a7b16dec604e6f29418e1888bb5d8f0bb2380b4a24f2a38ce5330ca63d33f53f"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/103.json.gz.b64",
+   "path": "data/tafsir/tabari/103.json.gz.b64",
+   "size": 2610,
+   "gitBlobSha": "e824fb95ee933bd8bad5d02a88bd5bd355a86dea",
+   "sha256": "487d2d9b3be18dd9ee08f5507cb074068f5731c9e48dd609821f1b99ea82804f"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/104.json.gz.b64",
+   "path": "data/tafsir/tabari/104.json.gz.b64",
+   "size": 8199,
+   "gitBlobSha": "0780036d2e62fd0f1debed98bd41072a770d2a12",
+   "sha256": "c66eaeb32a7d74d6b5140a7389c897ba1ad7a01527870b9f6b6bf2cab7819a65"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/105.json.gz.b64",
+   "path": "data/tafsir/tabari/105.json.gz.b64",
+   "size": 16401,
+   "gitBlobSha": "33ae89af4aef73adc2f918f0f70b5e7cc8222112",
+   "sha256": "3ae3479ecd8f28712acec6cd9b3160a2052a4c9bbcade83e19c229746fb29e80"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/106.json.gz.b64",
+   "path": "data/tafsir/tabari/106.json.gz.b64",
+   "size": 8187,
+   "gitBlobSha": "0ff2325762f549bbea90cda321c00cee8babde86",
+   "sha256": "48fe06349c90ed87675226496b5a1111a9e674b6e1be4bda4d3c7f451962ca58"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/107.json.gz.b64",
+   "path": "data/tafsir/tabari/107.json.gz.b64",
+   "size": 12434,
+   "gitBlobSha": "734c802b58529fd8c7358d47f8d921f0c659dffc",
+   "sha256": "7216fce4c71742c8a3cab8521d9ae1cb32c43076d30dfd9019bbc4e512bf53e5"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/108.json.gz.b64",
+   "path": "data/tafsir/tabari/108.json.gz.b64",
+   "size": 15429,
+   "gitBlobSha": "fbe363efeff4c414f78753252c80abf14a2f680b",
+   "sha256": "59c5d5fc73bf7d5b0d50f47ea311410ae21a732f9f5087b3ef157580d6c2d865"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/109.json.gz.b64",
+   "path": "data/tafsir/tabari/109.json.gz.b64",
+   "size": 3701,
+   "gitBlobSha": "fcf593e48a72685c92a3ffbe45124a70d48d68db",
+   "sha256": "e2a188f41faa05bac997fec5a0b45cbdf3d99d7d7df418ed5fff761382dcd051"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/11.json.gz.b64",
+   "path": "data/tafsir/tabari/11.json.gz.b64",
+   "size": 235434,
+   "gitBlobSha": "597c5f23a0fff8e826e069fbdfe907f7af8e1e73",
+   "sha256": "369624f189d0c0039bc9ae0884637caf0bbac97b45cba08d4dbfa7de42cc639e"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/110.json.gz.b64",
+   "path": "data/tafsir/tabari/110.json.gz.b64",
+   "size": 7267,
+   "gitBlobSha": "0515e663cde4549e7fe052ea9992d962dfe02b31",
+   "sha256": "50221ddf0fd3642c4b5bb08fd87f3472adcdfa774194584638bcbf7b1f50ec39"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/111.json.gz.b64",
+   "path": "data/tafsir/tabari/111.json.gz.b64",
+   "size": 9293,
+   "gitBlobSha": "98598a30bbc40a965b02f78da46d1c6eaf68055b",
+   "sha256": "59e43e72d9dbfa7b07b5d109ede0786e8ba7ab7b85043fd512d2433d916f1ed4"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/112.json.gz.b64",
+   "path": "data/tafsir/tabari/112.json.gz.b64",
+   "size": 6335,
+   "gitBlobSha": "b9657ca72da550c33c09d5ee5020818b0917eb74",
+   "sha256": "8b1f14ac65409fac7107b9f7223cb9446595db7b80de76e4d682ff9aa3739da3"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/113.json.gz.b64",
+   "path": "data/tafsir/tabari/113.json.gz.b64",
+   "size": 7822,
+   "gitBlobSha": "235a0c2824e051c9757dc96eac86761ca50dbbf9",
+   "sha256": "ce7cb12a25b4b176e7011a51b831f985aec69a591ab059736810fd7cb9eff0b0"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/114.json.gz.b64",
+   "path": "data/tafsir/tabari/114.json.gz.b64",
+   "size": 3575,
+   "gitBlobSha": "44157877b31caf503eb2fc8c03008e50c2c4dc1b",
+   "sha256": "e5ea348d6654b6bb25267fc80032d1127f77035824e51b3776386c87e9f5f986"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/12.json.gz.b64",
+   "path": "data/tafsir/tabari/12.json.gz.b64",
+   "size": 247949,
+   "gitBlobSha": "efed3dd36e7ad8423ee97593d611cf6873bd3104",
+   "sha256": "753a5b2162bf3aed29fff3028c9c8bf89973bcb46870b8b0fe23fa55b1220a98"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/13.json.gz.b64",
+   "path": "data/tafsir/tabari/13.json.gz.b64",
+   "size": 124311,
+   "gitBlobSha": "9b91c1b273e050887377f08f37083efc3881c805",
+   "sha256": "cf3a6b55a9048a938b8115d9416da95110c06fb938883b20dfe18333bb78122e"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/14.json.gz.b64",
+   "path": "data/tafsir/tabari/14.json.gz.b64",
+   "size": 115845,
+   "gitBlobSha": "4061cf1892d7a9b60ca9fdc51b64bb81043aa0d3",
+   "sha256": "f2a190266455f802ad9bef90b4e3b73f4d502776a608c8b8228b5c7b94ee041c"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/15.json.gz.b64",
+   "path": "data/tafsir/tabari/15.json.gz.b64",
+   "size": 101880,
+   "gitBlobSha": "3421934654d98efd659672aa7d9a866c4aa6f4b2",
+   "sha256": "59735eed309b6c2b7faa495cd23fea6f8078d88cdee22d3abf6509e5ddf4a810"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/16.json.gz.b64",
+   "path": "data/tafsir/tabari/16.json.gz.b64",
+   "size": 178940,
+   "gitBlobSha": "20f035a2761a68cc8976068ec4ef0b8781d1eb00",
+   "sha256": "7eda0ed045b2fcf51cf4fb1d492b151bc2c3f8cc835243b32d6f9cf218f4bf58"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/17.json.gz.b64",
+   "path": "data/tafsir/tabari/17.json.gz.b64",
+   "size": 301897,
+   "gitBlobSha": "c24f88124adb8d23cf1170fa788d666cda2033c5",
+   "sha256": "52fb436fb1c2debef9d73755966e5958720e0f5b432f0f4e3f2f50b02b2dca9a"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/18.json.gz.b64",
+   "path": "data/tafsir/tabari/18.json.gz.b64",
+   "size": 234830,
+   "gitBlobSha": "6fe5663ebd6630bd2ce3f58fa552b6d2a967a603",
+   "sha256": "285805a96ecec6642e5956937a220632d442f6ae4757f0083d71853ceb9c82d7"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/19.json.gz.b64",
+   "path": "data/tafsir/tabari/19.json.gz.b64",
+   "size": 141591,
+   "gitBlobSha": "0f06cb2506dfa4881f5239f32601d965db3a7868",
+   "sha256": "cc3e150bda6683128259b2eb33b728be2aedb6784cda916ece3bef3bea41affd"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/2.json.gz.b64",
+   "path": "data/tafsir/tabari/2.json.gz.b64",
+   "size": 2156681,
+   "gitBlobSha": "8047d3461216f2aa5c83c2290764e0034e42f88f",
+   "sha256": "7ab18e2e36a4702307f51746378345d08a4ad74e617ec20535d54ea69991bef6"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/20.json.gz.b64",
+   "path": "data/tafsir/tabari/20.json.gz.b64",
+   "size": 147119,
+   "gitBlobSha": "26c909ebd80eda180f00f6ba077cf0d0f9172e5f",
+   "sha256": "fde03fa7c97ef0336e3b2f4eae6d616882d83e6aed2c6e16adb7efb1f69e7e3a"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/21.json.gz.b64",
+   "path": "data/tafsir/tabari/21.json.gz.b64",
+   "size": 178948,
+   "gitBlobSha": "6c89370ba4db01279cc4cfa393bba5748cbef8b9",
+   "sha256": "b8023bef7d650d7650172f0011aa3a79aeff80082cb62489c15482e963f9b0d0"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/22.json.gz.b64",
+   "path": "data/tafsir/tabari/22.json.gz.b64",
+   "size": 140371,
+   "gitBlobSha": "155443dee4fb86d02d86baef2af7a431fff860c9",
+   "sha256": "094fc70585ad1c31141ff3f492d77882b5af26366cb7f8ba0fd58066f8a80ba9"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/23.json.gz.b64",
+   "path": "data/tafsir/tabari/23.json.gz.b64",
+   "size": 91225,
+   "gitBlobSha": "083e0f994ef5ea5f4dd744e28c50b700efffe41d",
+   "sha256": "00def6bdbc0cd52f018cc3eeaa69a7bd493a7ecd11e0cfb00e7bcf3ca68a548b"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/24.json.gz.b64",
+   "path": "data/tafsir/tabari/24.json.gz.b64",
+   "size": 177441,
+   "gitBlobSha": "24b8e757f7f0b0b85f574a4bb4c75facae0dd3a6",
+   "sha256": "e2748625317c0ef84c77f443f347aea3b793beaf978b11a4e944a544951d1fa8"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/25.json.gz.b64",
+   "path": "data/tafsir/tabari/25.json.gz.b64",
+   "size": 104133,
+   "gitBlobSha": "4cd4da4b7a6353ab3e9d235cda1628c37e17977f",
+   "sha256": "0c9954612551fd060f998bf894c2bc6a6efce97ea7bc930984849b850c5328cf"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/26.json.gz.b64",
+   "path": "data/tafsir/tabari/26.json.gz.b64",
+   "size": 100980,
+   "gitBlobSha": "16d15b7d4f3dd0f1cc9853c114be6e582b4bd02f",
+   "sha256": "b8f72eb53f03b2a32effaeb821802839ede4090d76afecd80772f1281acc5429"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/27.json.gz.b64",
+   "path": "data/tafsir/tabari/27.json.gz.b64",
+   "size": 102577,
+   "gitBlobSha": "61d12a8f262d0b1aaaf264a5a8d0db9a7e538038",
+   "sha256": "f4480cb70c29bce0105d661179b8ae2238f0f42cd498f1323a57a94ed5e3aea2"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/28.json.gz.b64",
+   "path": "data/tafsir/tabari/28.json.gz.b64",
+   "size": 133543,
+   "gitBlobSha": "9891896b8e4af1f703dcd9992559bf3c6b7968ed",
+   "sha256": "7cb994fe8d8a8bc91391ca860c929aa408fb9584b4f34d523f4bc8963493587a"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/29.json.gz.b64",
+   "path": "data/tafsir/tabari/29.json.gz.b64",
+   "size": 64133,
+   "gitBlobSha": "fce0c8efc7f4715fdc65b19e30158beb0dee9422",
+   "sha256": "bad24a51c54dd28b905f4cce27ed7e88006a217e3b84db0d5a3e75a8adcf6e3c"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/3.json.gz.b64",
+   "path": "data/tafsir/tabari/3.json.gz.b64",
+   "size": 665747,
+   "gitBlobSha": "5c3c887950cd1982117988bd6c46b9ca07564b2a",
+   "sha256": "a39efd33545d9ae2d92798b9e1b06e630ebad1bc9e1b3e4cfbb9e9db437c92c4"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/30.json.gz.b64",
+   "path": "data/tafsir/tabari/30.json.gz.b64",
+   "size": 62678,
+   "gitBlobSha": "0ab319450bcb988e37a22ed2def81af67da3d521",
+   "sha256": "4782c1246624d592edde2ffa2b1546abc4368d2f213f9d48e8047266316cbd4b"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/31.json.gz.b64",
+   "path": "data/tafsir/tabari/31.json.gz.b64",
+   "size": 41868,
+   "gitBlobSha": "26c022bcf698d13cedc8d0150589bd1d933c0f99",
+   "sha256": "8ca609008286c7fdcef23a0f33055aa0b8dabf8a3e4051a70117cf2be44cb8d4"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/32.json.gz.b64",
+   "path": "data/tafsir/tabari/32.json.gz.b64",
+   "size": 39635,
+   "gitBlobSha": "af258856f9bd867f28e48f7e763690757438a32b",
+   "sha256": "583d84cf7c4017bc61ce7e306757bd0e14a6968dfcfc9eb2aaf257c45bec5fba"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/33.json.gz.b64",
+   "path": "data/tafsir/tabari/33.json.gz.b64",
+   "size": 157875,
+   "gitBlobSha": "c6b26297d21102d54b5faa7c69ceadede17f2692",
+   "sha256": "9bc68dfc03e6cf7dc6da731b90aacde93b6af3df07ba2887abe958b0e9a8d5be"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/34.json.gz.b64",
+   "path": "data/tafsir/tabari/34.json.gz.b64",
+   "size": 85515,
+   "gitBlobSha": "131446b3cc243429e63d70327a4ebb1a6735c653",
+   "sha256": "07277ce64f421ec1065303670be7d5c463047113053c25ff5ce67d8656f6f10d"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/35.json.gz.b64",
+   "path": "data/tafsir/tabari/35.json.gz.b64",
+   "size": 52867,
+   "gitBlobSha": "6a1142867f5118919a0a51b3edc87a906657d801",
+   "sha256": "57dcb626082c6e43ad9192956141cfaa60960e444495e3c50a48db11f9792bc1"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/36.json.gz.b64",
+   "path": "data/tafsir/tabari/36.json.gz.b64",
+   "size": 63821,
+   "gitBlobSha": "9de12d55ec282ecda275630021951208832f8712",
+   "sha256": "9e2c9d328aa483c2bb5587c01de62dfc6e4a3b13d0e8b19c177952c0ef12cbd1"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/37.json.gz.b64",
+   "path": "data/tafsir/tabari/37.json.gz.b64",
+   "size": 113377,
+   "gitBlobSha": "112f313830a92ee8b30e7ecdb1f81bfefc7176f5",
+   "sha256": "a1666d5f00865ea4d5ff9383082f9390cfe4b10588fd152a2891a09cdd1d5e38"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/38.json.gz.b64",
+   "path": "data/tafsir/tabari/38.json.gz.b64",
+   "size": 109969,
+   "gitBlobSha": "bb3b0d86aac37d81f85dae8a373035e4520435f6",
+   "sha256": "d657d5cba6d70314a28fab3c45e93d12589c5c514a8821d6aac99f277eeaaaae"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/39.json.gz.b64",
+   "path": "data/tafsir/tabari/39.json.gz.b64",
+   "size": 88838,
+   "gitBlobSha": "11f86fabe1dc2b7c6348639bf675a59016deb26c",
+   "sha256": "c468107ccc5523d2e94d8510974ed23cb34e658eb1b9f94dfacc45de00ebfab3"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/4.json.gz.b64",
+   "path": "data/tafsir/tabari/4.json.gz.b64",
+   "size": 796302,
+   "gitBlobSha": "bba1c875dfcd77c939b26a0e93012b3a39462e13",
+   "sha256": "741eacc1dbe6fcade7ce0fb055febcc8660c3342210cd0cd91abdeb55c0dcc05"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/40.json.gz.b64",
+   "path": "data/tafsir/tabari/40.json.gz.b64",
+   "size": 79967,
+   "gitBlobSha": "041670e6d17e33341def38b0ef20ffbc2f2b3ae4",
+   "sha256": "61cadb8403833c675e3b55d54a14f3d64759d610fc4f060d3778d8e368c68abe"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/41.json.gz.b64",
+   "path": "data/tafsir/tabari/41.json.gz.b64",
+   "size": 64243,
+   "gitBlobSha": "44cec98fcfcd472e19788fb206310a205ef0265c",
+   "sha256": "efc7721807617822052d12ebd67964c1eb1fb920b96e27a64a45dc99193f4afb"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/42.json.gz.b64",
+   "path": "data/tafsir/tabari/42.json.gz.b64",
+   "size": 60441,
+   "gitBlobSha": "f706bdd31bed33d4631199a64613d5dd6ed9097e",
+   "sha256": "5f82b9d89241722cfe7368dbad9882f9087e7ab744cc760ad75302c1e93b60e9"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/43.json.gz.b64",
+   "path": "data/tafsir/tabari/43.json.gz.b64",
+   "size": 79084,
+   "gitBlobSha": "bcd4a85098aa467cdda68b5e922eb5095cd58bf1",
+   "sha256": "68b7bf9e1191edb4d1cf4a0827b62535381f63a62e06a963edbbcaf9e2c95bd2"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/44.json.gz.b64",
+   "path": "data/tafsir/tabari/44.json.gz.b64",
+   "size": 47858,
+   "gitBlobSha": "4ebffbcef550731d3c0982e1f95630171b055331",
+   "sha256": "6e43155fd453493cd39319436f66df378d671f30efc7ecf3ed276673d3e0964b"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/45.json.gz.b64",
+   "path": "data/tafsir/tabari/45.json.gz.b64",
+   "size": 32823,
+   "gitBlobSha": "54b10d6656165d2d18247b4bc8662ed452cb13be",
+   "sha256": "639daf47ef5f1d347856aa4e42e54872a6507051b22bf1a087351fa8c6380f1e"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/46.json.gz.b64",
+   "path": "data/tafsir/tabari/46.json.gz.b64",
+   "size": 59290,
+   "gitBlobSha": "4967b851234ed4cee9e121db35a48f08588df8a1",
+   "sha256": "5d3e2d35bb9fed9ca168f4c5d50196ec4be7bc17bc3ef220625252fbedf60d45"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/47.json.gz.b64",
+   "path": "data/tafsir/tabari/47.json.gz.b64",
+   "size": 41751,
+   "gitBlobSha": "c5e40690d165d0018aa5c39bebd2dc23aac590d6",
+   "sha256": "7a23f2aceb09c76c4568948a75efe02fb286373b02f89cc8a8fcb3aea6cf5892"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/48.json.gz.b64",
+   "path": "data/tafsir/tabari/48.json.gz.b64",
+   "size": 75177,
+   "gitBlobSha": "fc03242b6b0323e5a78cda4bc615edee86b3ef36",
+   "sha256": "faeb3d1d4763114f2b71155099a84932022eb953ac1a86c615696f0d84d4cf06"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/49.json.gz.b64",
+   "path": "data/tafsir/tabari/49.json.gz.b64",
+   "size": 47623,
+   "gitBlobSha": "bbaf9063465d69d5187e27837edd7387bfb1408e",
+   "sha256": "3ceb9d96cf6ef54c110e84c0ef8a60f2aab309eb446b3dd4598b45ce9fb9dd3a"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/5.json.gz.b64",
+   "path": "data/tafsir/tabari/5.json.gz.b64",
+   "size": 661058,
+   "gitBlobSha": "91a6f2c556e7782b01383a73de48e14558c66b1e",
+   "sha256": "a43a055e4da728fbe860af6052d5af9f3d4a815102ade7123312b4ee3b182350"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/50.json.gz.b64",
+   "path": "data/tafsir/tabari/50.json.gz.b64",
+   "size": 53475,
+   "gitBlobSha": "2a9717eddf6f38a23097d2c3ff210e86b465e3b5",
+   "sha256": "8308abec1300d59d4298b2dd60aa21b342058bff226626c8cacf6cffb64c7f1c"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/51.json.gz.b64",
+   "path": "data/tafsir/tabari/51.json.gz.b64",
+   "size": 47035,
+   "gitBlobSha": "4c79b28d869c59cfd3bee0f742c553b52f0f516a",
+   "sha256": "2e749ba4978f3742c80258b27fe35439210319f787b8b009362ff794ebd10859"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/52.json.gz.b64",
+   "path": "data/tafsir/tabari/52.json.gz.b64",
+   "size": 33568,
+   "gitBlobSha": "2a62826041a94da0a091365f4bcff507d1e6674c",
+   "sha256": "9fa64c261a4428d00bb2aafab0dac2ec712c1ba8fae16aec1cc850fecbd56df2"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/53.json.gz.b64",
+   "path": "data/tafsir/tabari/53.json.gz.b64",
+   "size": 64628,
+   "gitBlobSha": "51c1d46047f3e3607b3dcd08c84ff1df8ff24685",
+   "sha256": "a49b5880fc367dd08c663bb54248c861ab191e6a31095ae5f86f0b62d5b106ca"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/54.json.gz.b64",
+   "path": "data/tafsir/tabari/54.json.gz.b64",
+   "size": 45540,
+   "gitBlobSha": "b8c7d285e38ca12f65b9d6243fb56c4ff4aa2a1c",
+   "sha256": "fc5be3c494729d999b1db471f96ed7ec26cddf077c0e1166f96c5cca06915fb6"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/55.json.gz.b64",
+   "path": "data/tafsir/tabari/55.json.gz.b64",
+   "size": 60774,
+   "gitBlobSha": "e1d2c8c7c0081ed183da8613e3909ea9aa5d40aa",
+   "sha256": "6993f8149e7f8d18d8cdd89e860caf3a23913d7e7e7fee87127d6496dae8fc8c"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/56.json.gz.b64",
+   "path": "data/tafsir/tabari/56.json.gz.b64",
+   "size": 61106,
+   "gitBlobSha": "729666a75391a2ee7e3b58f35cb3b5c8df0118f6",
+   "sha256": "5ba4998383ebf62446ed46489720d0411b6c3b28bf4a60d575b7fac248a33c91"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/57.json.gz.b64",
+   "path": "data/tafsir/tabari/57.json.gz.b64",
+   "size": 45171,
+   "gitBlobSha": "6079edec6a1f4e51dc23509cb7a906ee2313dbc3",
+   "sha256": "961bcb73957d1b58388828b9b3f61bc5a59922ea758a6b3ba86b00db8ef94752"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/58.json.gz.b64",
+   "path": "data/tafsir/tabari/58.json.gz.b64",
+   "size": 39210,
+   "gitBlobSha": "d07caa350f63f460a41d63503b75ce5fbb77acb3",
+   "sha256": "26629ad63802b28e5b474c203e312bd89ab26a9ae44c5e37a104ee67a19b0200"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/59.json.gz.b64",
+   "path": "data/tafsir/tabari/59.json.gz.b64",
+   "size": 44138,
+   "gitBlobSha": "8f071408510c42f092397e01569a25af73ad3481",
+   "sha256": "0bd4a5b8e332c409249552aa70f01b34840fb458df7a8d7677a3480cd22cc310"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/6.json.gz.b64",
+   "path": "data/tafsir/tabari/6.json.gz.b64",
+   "size": 442560,
+   "gitBlobSha": "b54daa478bcf50dfb62e1940e8155f9f0f5a6951",
+   "sha256": "1feb8fc3780a7cd25166d85773632d2a23ed8a9ad5a9e2c29881cd1775f9ca18"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/60.json.gz.b64",
+   "path": "data/tafsir/tabari/60.json.gz.b64",
+   "size": 38788,
+   "gitBlobSha": "5368818f7dc94b5dec697ab6162026303db3849b",
+   "sha256": "b3e5d72d46826f4106981203e1e07558947b3f5f278c6539399f67ebf4bbc49f"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/61.json.gz.b64",
+   "path": "data/tafsir/tabari/61.json.gz.b64",
+   "size": 16138,
+   "gitBlobSha": "4f4642196cc2ea2b1de33a4214f1c185fbc83eda",
+   "sha256": "d94b833c947d4b1ebdf5cd56028876ffe30c3b73aa4c11dc004000d4d2442dda"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/62.json.gz.b64",
+   "path": "data/tafsir/tabari/62.json.gz.b64",
+   "size": 17581,
+   "gitBlobSha": "5637dd896b1a388983e77a8f0ac6d5ba7cadd65f",
+   "sha256": "0ee1c6206c0da0fbd8d38139c72ee42a9f198f0d5aa61a3051955bc1e9b89255"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/63.json.gz.b64",
+   "path": "data/tafsir/tabari/63.json.gz.b64",
+   "size": 21244,
+   "gitBlobSha": "5968deb939a7d3842ab411a98da4f8ac6a5520be",
+   "sha256": "96b6c3acc1a8267ff881a757038242cc8d004cee82ca341e5bd22108af9e1407"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/64.json.gz.b64",
+   "path": "data/tafsir/tabari/64.json.gz.b64",
+   "size": 14108,
+   "gitBlobSha": "31029aab816f8b150b0a1c3dcb7bc16470b358b1",
+   "sha256": "06f351da9575f62bc6784045cff616693123ab5c7ac8c0c95fe65738b38e60ca"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/65.json.gz.b64",
+   "path": "data/tafsir/tabari/65.json.gz.b64",
+   "size": 39927,
+   "gitBlobSha": "5fba146b9ebd8fbbb99950fb453b0177f1f8e169",
+   "sha256": "dbb1248f837c76215aaaa9ba2d1bcee8b05f036ee8027e1419d5e75a27652936"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/66.json.gz.b64",
+   "path": "data/tafsir/tabari/66.json.gz.b64",
+   "size": 24519,
+   "gitBlobSha": "bf976cec467bbc731e1f576c08203b2c1079112f",
+   "sha256": "b13c2bd28d4ee6f1d422427876510f773c6df3c3a89f19eb8b1cf56aa5722b33"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/67.json.gz.b64",
+   "path": "data/tafsir/tabari/67.json.gz.b64",
+   "size": 15279,
+   "gitBlobSha": "d38b3ab3a579c939a98e234fa36449589eb10691",
+   "sha256": "ee034f93750c67882201ead6889131972b6f1d0c6540a7d2e50828ba5a682668"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/68.json.gz.b64",
+   "path": "data/tafsir/tabari/68.json.gz.b64",
+   "size": 44385,
+   "gitBlobSha": "d1e1eb76f1af751330d4dd107552a36853f2e13b",
+   "sha256": "aa66ab0baefadb8af3aff72470bf835535613fe68e0689227fc4cb2f952216ed"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/69.json.gz.b64",
+   "path": "data/tafsir/tabari/69.json.gz.b64",
+   "size": 28028,
+   "gitBlobSha": "b1b52b140424c7f4d2224ad32191820ec4812907",
+   "sha256": "58a14c583bfaacb17206a71ebf4e7b78822b9d6447e16c8e18aad61efe526f32"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/7.json.gz.b64",
+   "path": "data/tafsir/tabari/7.json.gz.b64",
+   "size": 472699,
+   "gitBlobSha": "442d41d4580ae8d1aa3c65da377995952ba83c6a",
+   "sha256": "163cfc15ae60072095c28d7d0666b55193d081c90439b4f5adf93a4bd9346137"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/70.json.gz.b64",
+   "path": "data/tafsir/tabari/70.json.gz.b64",
+   "size": 26760,
+   "gitBlobSha": "718dd28831c7c3efb06aee03d576db9643abba8e",
+   "sha256": "4b66cd4438f3d6f24a3c344224b796cd8654800c4612b44b5e8046b193177b43"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/71.json.gz.b64",
+   "path": "data/tafsir/tabari/71.json.gz.b64",
+   "size": 16106,
+   "gitBlobSha": "a2cc65084cdb4fb8c7d07fb977a8f5dec75b457d",
+   "sha256": "444635cee4e6667e5686d13f267a8ab985ecde01549c6d529f85d407b96d4adb"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/72.json.gz.b64",
+   "path": "data/tafsir/tabari/72.json.gz.b64",
+   "size": 29722,
+   "gitBlobSha": "774bb65c138cdac8f53b5a421abd0e0a9e2d908d",
+   "sha256": "bd4d818d13b8fff132a6d4d94d4fcb887c4fed6d73b658d03675fe3004e7a33f"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/73.json.gz.b64",
+   "path": "data/tafsir/tabari/73.json.gz.b64",
+   "size": 27643,
+   "gitBlobSha": "2ef5d142e44164a9cfc6890acaa1a3d5734ddb47",
+   "sha256": "6e1c9ed729bcf1480319fe2bc2d67fadd7027f905258433daef6f648e480454c"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/74.json.gz.b64",
+   "path": "data/tafsir/tabari/74.json.gz.b64",
+   "size": 36997,
+   "gitBlobSha": "b6476c8d13ae8f47b33422fa7216f40f2ceaa35f",
+   "sha256": "eea76dfe008709bf1c1c5c04f23b86330d379613621644256384b47206b56d17"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/75.json.gz.b64",
+   "path": "data/tafsir/tabari/75.json.gz.b64",
+   "size": 36349,
+   "gitBlobSha": "87e9d45d18064bab290098db2700bb9228a287bd",
+   "sha256": "d12abf86ff311ef247f5ddd65d9bdd615c4cb1b5993ca1c4184e9f056c06e757"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/76.json.gz.b64",
+   "path": "data/tafsir/tabari/76.json.gz.b64",
+   "size": 34881,
+   "gitBlobSha": "42aedb9ce9cfe2fcd0dee1328f889a3c1f7aa9b4",
+   "sha256": "356a118c2df62fa286294ea5efa8d75d198c574e230e7ccb439e25b8fd40332b"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/77.json.gz.b64",
+   "path": "data/tafsir/tabari/77.json.gz.b64",
+   "size": 22659,
+   "gitBlobSha": "f198a979877914b164b4d860d3aa76fa8e292980",
+   "sha256": "b4febd8859a484ffef3a55cd84ae07696f2649a2df586f73429f8f9724369690"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/78.json.gz.b64",
+   "path": "data/tafsir/tabari/78.json.gz.b64",
+   "size": 33524,
+   "gitBlobSha": "812a1983f8da174cf7d3e44a8c11fe2c913faa61",
+   "sha256": "643bc440cf660674789c3fa08dd96041062d0ab725d3a351ae38c0a5e59949ce"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/79.json.gz.b64",
+   "path": "data/tafsir/tabari/79.json.gz.b64",
+   "size": 26999,
+   "gitBlobSha": "d7b7c9ed9a746319976bebc11d7e0a549ac8794f",
+   "sha256": "1c2c365d152cd45b54f5a8010101a9a478b7e91b3a132e3e9df36a225279ad1a"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/8.json.gz.b64",
+   "path": "data/tafsir/tabari/8.json.gz.b64",
+   "size": 212760,
+   "gitBlobSha": "3235e25b40e8429da209d65e0d98d5822d008170",
+   "sha256": "25199e803ba4268e0f94a65717b31db63c405710cf2b20e572818e7fab5ea21b"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/80.json.gz.b64",
+   "path": "data/tafsir/tabari/80.json.gz.b64",
+   "size": 18217,
+   "gitBlobSha": "264c29e7161031bd40d13696eb087037174f0025",
+   "sha256": "b7fe6cd3be363fd9b637b9927c9ee48dd0ff676159b3029ddf0e2fab8f13bcb8"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/81.json.gz.b64",
+   "path": "data/tafsir/tabari/81.json.gz.b64",
+   "size": 27773,
+   "gitBlobSha": "67ca561802b7dfabe187f536da89fc90fc448494",
+   "sha256": "b3c88fc5d869ac7d3b5763e2e734bf880d38363324d13e8ca31a0aa3aeacca68"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/82.json.gz.b64",
+   "path": "data/tafsir/tabari/82.json.gz.b64",
+   "size": 8167,
+   "gitBlobSha": "c34d7a2deb99bf307e8df2a89ced74069a07c6c7",
+   "sha256": "d2f3c5ad33e614cd6b46eb8467fc9a95bb13a0f4693cc3c129ad125accc7ba38"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/83.json.gz.b64",
+   "path": "data/tafsir/tabari/83.json.gz.b64",
+   "size": 29516,
+   "gitBlobSha": "2b7547399bb9489da81d4a5c21c6e33e09af4107",
+   "sha256": "c054e4dce4624510dc776d86c0cc6e9cc8ab90b388916458a439046769e0544e"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/84.json.gz.b64",
+   "path": "data/tafsir/tabari/84.json.gz.b64",
+   "size": 18403,
+   "gitBlobSha": "cd535fd23f8b094b6d85c3319210bccf7719bcfc",
+   "sha256": "c6b16db8102e146a6593e9bf1a0205069063d403f8359d113a0920ee686f5834"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/85.json.gz.b64",
+   "path": "data/tafsir/tabari/85.json.gz.b64",
+   "size": 19866,
+   "gitBlobSha": "c35488e82058463cfdc1b8b3007659cb68d66dcd",
+   "sha256": "6ead9dcb56fd33d08987e5ec7ef9309304d933d92b61105243bee5c3fce295bf"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/86.json.gz.b64",
+   "path": "data/tafsir/tabari/86.json.gz.b64",
+   "size": 11636,
+   "gitBlobSha": "44e8b5ecf2294d2b8348f0999e868c91b3805956",
+   "sha256": "6f4703ce991fc40569694993fad62fe41a50416232c3ee92ccac12b3348d1c5e"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/87.json.gz.b64",
+   "path": "data/tafsir/tabari/87.json.gz.b64",
+   "size": 12564,
+   "gitBlobSha": "0c889bc0ec95a599143145a7613fcdedc00de5c1",
+   "sha256": "be39f9647969d6db87e28a05b7bae2cc9b9ee63eba797fa4c35dcf7e1e09acf8"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/88.json.gz.b64",
+   "path": "data/tafsir/tabari/88.json.gz.b64",
+   "size": 12098,
+   "gitBlobSha": "01e3af4fc627cb593e02929524f6985daf4b3b34",
+   "sha256": "32d7727d17c8bfb3f2c8ea5b316bc23d5ffc9a1d6b3d11fe6d06667c806c6284"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/89.json.gz.b64",
+   "path": "data/tafsir/tabari/89.json.gz.b64",
+   "size": 34890,
+   "gitBlobSha": "afd42c96f5d648e7a2adc66eab629ccf4aba59e3",
+   "sha256": "c1890bd43627f440f00a37ee51e346841fa405100e346f8a549af01164f85466"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/9.json.gz.b64",
+   "path": "data/tafsir/tabari/9.json.gz.b64",
+   "size": 372960,
+   "gitBlobSha": "feb6677c8551318bb90163186fae5bc16194c5ca",
+   "sha256": "ad7e5e292f73cfd0d7b3ed76e94c27019a62b18bb4a90f6e1ff49e1feb3ebd45"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/90.json.gz.b64",
+   "path": "data/tafsir/tabari/90.json.gz.b64",
+   "size": 18322,
+   "gitBlobSha": "219027d06ca8cfbe892b93d9e2c5b71ff8ff8c7d",
+   "sha256": "7c52165d231ffff566a38001688e07946c36c05241bf3e2ba6d464e55ab7655a"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/91.json.gz.b64",
+   "path": "data/tafsir/tabari/91.json.gz.b64",
+   "size": 13269,
+   "gitBlobSha": "965e140d28af190504d5031ff0c5c43bff88950d",
+   "sha256": "063276527f25842e4ba87997246335ee5247a6ed296cac9004be4eb8e5b81d8f"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/92.json.gz.b64",
+   "path": "data/tafsir/tabari/92.json.gz.b64",
+   "size": 18557,
+   "gitBlobSha": "cbc3a147068dd328d3e0dbf12f458fe3c11edc9c",
+   "sha256": "c061bb959d3e6d30fad60869a1ff3f1c10f61f275f6bb73e44658414eb3100fd"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/93.json.gz.b64",
+   "path": "data/tafsir/tabari/93.json.gz.b64",
+   "size": 7392,
+   "gitBlobSha": "dbf8a5ac24fc83f71758027e27ead8118bbf9e4c",
+   "sha256": "cc2685a56d6c9c866be9a278474ca92ebb36e18969dea0c799c329ab23d83122"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/94.json.gz.b64",
+   "path": "data/tafsir/tabari/94.json.gz.b64",
+   "size": 5998,
+   "gitBlobSha": "0664cfaade14a74f20caa91db3b52c3f4194e314",
+   "sha256": "56832f8217b725dbec226b587876102d49b5c264872677e928d3d3d96c8b8bbc"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/95.json.gz.b64",
+   "path": "data/tafsir/tabari/95.json.gz.b64",
+   "size": 12900,
+   "gitBlobSha": "8beb3a8cef4516e55c34e016591059855711a3bd",
+   "sha256": "ddcd7885992e785a85ca227e0314c914550dcebb6d33ccce9d0a2b2c65ff194b"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/96.json.gz.b64",
+   "path": "data/tafsir/tabari/96.json.gz.b64",
+   "size": 12434,
+   "gitBlobSha": "8d6e3197b7d874280cbf209ca0d21c544b67f0c9",
+   "sha256": "badf131e29441274dc77f08d9d64a79bb17e443bcf36a62fe81d71ee6f4b5ab5"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/97.json.gz.b64",
+   "path": "data/tafsir/tabari/97.json.gz.b64",
+   "size": 6874,
+   "gitBlobSha": "d9c153ede5fcce89a9a364627e39f86fb9185949",
+   "sha256": "ac6ebad8819c3d854b5266baf9a0ef98f3fcc8c9eb4fb34059d3699f9bdefdcf"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/98.json.gz.b64",
+   "path": "data/tafsir/tabari/98.json.gz.b64",
+   "size": 6051,
+   "gitBlobSha": "dce2cc9e3e630754838376feda2dc838e19dcc3a",
+   "sha256": "12a4ef263fa45124a78fba8d505575462d979370e5bbea5af1b44710e04f634c"
+  },
+  {
+   "sourcePath": "data/tafsir/tabari/99.json.gz.b64",
+   "path": "data/tafsir/tabari/99.json.gz.b64",
+   "size": 9463,
+   "gitBlobSha": "c841ed9882ed4c6315c516bce502fcdcf52cd90b",
+   "sha256": "1f65d73e93ee4875e4c51c92bc93019e6ba6592591baf546d7d199234374bcef"
+  },
+  {
+   "sourcePath": "data/tafsir/words/1.json.gz.b64",
+   "path": "data/tafsir/words/1.json.gz.b64",
+   "size": 2161,
+   "gitBlobSha": "d437bfb53cbd6329154734656545c3bc1a98c7af",
+   "sha256": "567f1b1061197bad31c027fd922bbccdee5608f0f1021fd9c22550f2d64936fb"
+  },
+  {
+   "sourcePath": "data/tafsir/words/10.json.gz.b64",
+   "path": "data/tafsir/words/10.json.gz.b64",
+   "size": 43477,
+   "gitBlobSha": "a5844bee85e14c87ff373a7c74d6683938467af6",
+   "sha256": "59651378d09782cc7c03290ac544b1662181b2c3568eabaf376ee3a72c75f1d6"
+  },
+  {
+   "sourcePath": "data/tafsir/words/100.json.gz.b64",
+   "path": "data/tafsir/words/100.json.gz.b64",
+   "size": 2712,
+   "gitBlobSha": "d0440d7694eb938d85afb84c74db1b0b43d26edc",
+   "sha256": "c4576e1857fd398d754dda3bd8045a7328e5ca0cccd40be83f64a1bec2af3160"
+  },
+  {
+   "sourcePath": "data/tafsir/words/101.json.gz.b64",
+   "path": "data/tafsir/words/101.json.gz.b64",
+   "size": 2023,
+   "gitBlobSha": "b2d3da786983eb7f7f0ed357ccfd06253f735c17",
+   "sha256": "3a2a32d033b3ec020ccd86f5457c0e45a977f494687d0c56200bc10d8a926698"
+  },
+  {
+   "sourcePath": "data/tafsir/words/102.json.gz.b64",
+   "path": "data/tafsir/words/102.json.gz.b64",
+   "size": 1662,
+   "gitBlobSha": "0318cfcee7969a60e624ad9419f996e9902d6a75",
+   "sha256": "c76c79028b185d0bfa0d09b6c1edac7743bc6f5ce4cdece9cb560b74c15c4cb6"
+  },
+  {
+   "sourcePath": "data/tafsir/words/103.json.gz.b64",
+   "path": "data/tafsir/words/103.json.gz.b64",
+   "size": 929,
+   "gitBlobSha": "f5aea87cba8dbc1a86b7fd5878ecc12d91b5849c",
+   "sha256": "f7b0fe8b60b57537e02f46fa15d338fafcfe73a52bdad1f8fb63b73db0771450"
+  },
+  {
+   "sourcePath": "data/tafsir/words/104.json.gz.b64",
+   "path": "data/tafsir/words/104.json.gz.b64",
+   "size": 2286,
+   "gitBlobSha": "717becf40cb023ceab8b2e7a2cd4a995327b200e",
+   "sha256": "4a3c9713126f4217facde4f8c7fcbdd646c57a166ba0ee92c1bcfbc2fa582218"
+  },
+  {
+   "sourcePath": "data/tafsir/words/105.json.gz.b64",
+   "path": "data/tafsir/words/105.json.gz.b64",
+   "size": 1443,
+   "gitBlobSha": "53e835502581175cf044e75ef211cd9778997e28",
+   "sha256": "4db395dde95c4fa30a0d71fd3f44e8fe6a8705132c146fac6f8b95796f735ef8"
+  },
+  {
+   "sourcePath": "data/tafsir/words/106.json.gz.b64",
+   "path": "data/tafsir/words/106.json.gz.b64",
+   "size": 1557,
+   "gitBlobSha": "ba1256dc547011445fb89b5d0212909c4fc4f7a2",
+   "sha256": "b2fe6910f67ba204d09bb5057001855e43cf5ae90d03d82197aa135e5400de2a"
+  },
+  {
+   "sourcePath": "data/tafsir/words/107.json.gz.b64",
+   "path": "data/tafsir/words/107.json.gz.b64",
+   "size": 1609,
+   "gitBlobSha": "8303df91d00cc2138a06e70bc4891a7ab5c9e636",
+   "sha256": "fa74e4572fa6aacc8127c600783112a714feff192aaa92ab1732dcb8131eab9f"
+  },
+  {
+   "sourcePath": "data/tafsir/words/108.json.gz.b64",
+   "path": "data/tafsir/words/108.json.gz.b64",
+   "size": 803,
+   "gitBlobSha": "7c7d3d9aa2d183aa70c9fc9f5ce2b28d87da973b",
+   "sha256": "93fa7837705b1ca717496845ac99439bd12b77b5c0e5ff8e2c53483006293f00"
+  },
+  {
+   "sourcePath": "data/tafsir/words/109.json.gz.b64",
+   "path": "data/tafsir/words/109.json.gz.b64",
+   "size": 1241,
+   "gitBlobSha": "c759812834ecfb53377d4ad61a700757ed37f430",
+   "sha256": "cf177df7f278fea47b0b320e257b83a108b4240dc02f1a16937b5488ee632fe3"
+  },
+  {
+   "sourcePath": "data/tafsir/words/11.json.gz.b64",
+   "path": "data/tafsir/words/11.json.gz.b64",
+   "size": 45548,
+   "gitBlobSha": "3e0d2654924488bf9565c34b9b0629ee64fa0b07",
+   "sha256": "eda87b02dc5ad485b0b1b58876a3351e75b4138db499842afe0b41a3e8d15e17"
+  },
+  {
+   "sourcePath": "data/tafsir/words/110.json.gz.b64",
+   "path": "data/tafsir/words/110.json.gz.b64",
+   "size": 1378,
+   "gitBlobSha": "61ec818040e4f73d6d189d1c17091efc195bdb9f",
+   "sha256": "99c1d0a2996631497e7f3271cf8f070821e0ef1c57870770bdf392822556f91d"
+  },
+  {
+   "sourcePath": "data/tafsir/words/111.json.gz.b64",
+   "path": "data/tafsir/words/111.json.gz.b64",
+   "size": 1735,
+   "gitBlobSha": "8249a9cbe1282a10030ad6c8998bf4e3e066da05",
+   "sha256": "ffc343dd2556d4986a430a6379fe9fbdc91f84fde1f6dc389155319e38659473"
+  },
+  {
+   "sourcePath": "data/tafsir/words/112.json.gz.b64",
+   "path": "data/tafsir/words/112.json.gz.b64",
+   "size": 1001,
+   "gitBlobSha": "31a61214b9744e49daea1e90bd70ec2f7f40a045",
+   "sha256": "375ad92a5128a85e5bf9a041c3f55e4c138be85cc2e535945c1261a74df18fa0"
+  },
+  {
+   "sourcePath": "data/tafsir/words/113.json.gz.b64",
+   "path": "data/tafsir/words/113.json.gz.b64",
+   "size": 1395,
+   "gitBlobSha": "a083c06aa902f2caabd1a70cb1cec91837a231af",
+   "sha256": "92696032e9e6992c09a211a1c9302a1bb25a3cf2c60848391529c28b596824cc"
+  },
+  {
+   "sourcePath": "data/tafsir/words/114.json.gz.b64",
+   "path": "data/tafsir/words/114.json.gz.b64",
+   "size": 1301,
+   "gitBlobSha": "ecad84012b0281ee9e7443530481877ffd2e9297",
+   "sha256": "e2384353d28a46d03199eb384c32ef742a4ee36271763675861860a766577414"
+  },
+  {
+   "sourcePath": "data/tafsir/words/12.json.gz.b64",
+   "path": "data/tafsir/words/12.json.gz.b64",
+   "size": 38480,
+   "gitBlobSha": "6683e3fbcbabcd00b8bde2b38f006caa9d80325d",
+   "sha256": "d96821b34d351b94cc18d2c37cf1ec45f9011031c9271eda44bf87127acb9272"
+  },
+  {
+   "sourcePath": "data/tafsir/words/13.json.gz.b64",
+   "path": "data/tafsir/words/13.json.gz.b64",
+   "size": 22525,
+   "gitBlobSha": "0261293c79762f28c1b95fa5aa8906881acdd13e",
+   "sha256": "3f87ad43e4b940d8c5e3d2e0314b4fc5f7fc6d3369152eafb40655dfb80d95c5"
+  },
+  {
+   "sourcePath": "data/tafsir/words/14.json.gz.b64",
+   "path": "data/tafsir/words/14.json.gz.b64",
+   "size": 22424,
+   "gitBlobSha": "e9ecead6adc08d0e676a7dcee138e059d50b22ab",
+   "sha256": "0f75ee82318a1361bc6a4cff8a9163717e4841b50f903a89347b74ff74e61ada"
+  },
+  {
+   "sourcePath": "data/tafsir/words/15.json.gz.b64",
+   "path": "data/tafsir/words/15.json.gz.b64",
+   "size": 17852,
+   "gitBlobSha": "8109d157a0c349164b07a3e4aec2c57a06bd2078",
+   "sha256": "9cc26ea6c0299c054c2ab264780eb95ca6eaf68d59835318701374403762993b"
+  },
+  {
+   "sourcePath": "data/tafsir/words/16.json.gz.b64",
+   "path": "data/tafsir/words/16.json.gz.b64",
+   "size": 44158,
+   "gitBlobSha": "80a2742fadcbe433addec5971d00276f5e02930b",
+   "sha256": "f44b611369f0d229e4848b8415b4d766713e8e8cd5f51130745614eb5f3ea95a"
+  },
+  {
+   "sourcePath": "data/tafsir/words/17.json.gz.b64",
+   "path": "data/tafsir/words/17.json.gz.b64",
+   "size": 38460,
+   "gitBlobSha": "008ce174727b7d4029e319514eb81751b8e44a0d",
+   "sha256": "12391e1e05fa8e67b87bf0e93f79754cf4baf43281573c69de212f1c01f86dd4"
+  },
+  {
+   "sourcePath": "data/tafsir/words/18.json.gz.b64",
+   "path": "data/tafsir/words/18.json.gz.b64",
+   "size": 37803,
+   "gitBlobSha": "01b92ebf69b395a81e344e3d7e757731c5e10853",
+   "sha256": "8b683d5d126d98851b92cf64578063f17a7f424141d3e27ee69f35ea5197b2f8"
+  },
+  {
+   "sourcePath": "data/tafsir/words/19.json.gz.b64",
+   "path": "data/tafsir/words/19.json.gz.b64",
+   "size": 24892,
+   "gitBlobSha": "1d83fed84f30cccf000d6bc33e852f1783a4ac1c",
+   "sha256": "bd23aed8dd2e3517ac59e23bac87d30cf9560749a0c6ecc9eda80fe236a22976"
+  },
+  {
+   "sourcePath": "data/tafsir/words/2.json.gz.b64",
+   "path": "data/tafsir/words/2.json.gz.b64",
+   "size": 180274,
+   "gitBlobSha": "4a9f6022f6371be1a0ef71c22740dc68dcc5cf2a",
+   "sha256": "019c25478c6eb4f92bdc35c0caf4205614981ee8f241e1403b91cbad6c2adfcc"
+  },
+  {
+   "sourcePath": "data/tafsir/words/20.json.gz.b64",
+   "path": "data/tafsir/words/20.json.gz.b64",
+   "size": 32462,
+   "gitBlobSha": "29144f460c11aa46a5d92f1a16a7d0d9f16f8ec6",
+   "sha256": "574fd2b48740c0a2d77c84bfce88206af9a38e43a273eca8f574ce72ecb8ead7"
+  },
+  {
+   "sourcePath": "data/tafsir/words/21.json.gz.b64",
+   "path": "data/tafsir/words/21.json.gz.b64",
+   "size": 31157,
+   "gitBlobSha": "f9321f435aa05040fca6accb4540edc04b560592",
+   "sha256": "39ecbc755a298cb860a3c3f5a4a97b819e42ba153a70ecc5abb6b574f7565900"
+  },
+  {
+   "sourcePath": "data/tafsir/words/22.json.gz.b64",
+   "path": "data/tafsir/words/22.json.gz.b64",
+   "size": 32612,
+   "gitBlobSha": "315c288b60ac9403bef52410a180a27aeb23cefe",
+   "sha256": "2e162635cbd5b22f779bf98a9ae0878772df41c7983b365804e1f42984d80fe2"
+  },
+  {
+   "sourcePath": "data/tafsir/words/23.json.gz.b64",
+   "path": "data/tafsir/words/23.json.gz.b64",
+   "size": 26659,
+   "gitBlobSha": "378c16301ddfa5051912272780df43624d9aa9ae",
+   "sha256": "71a931d14d1edbb7c1f4c3d3e5ea6d11269efa8fd8a7a0dd7c17805c38f7a283"
+  },
+  {
+   "sourcePath": "data/tafsir/words/24.json.gz.b64",
+   "path": "data/tafsir/words/24.json.gz.b64",
+   "size": 29459,
+   "gitBlobSha": "d47de907e0b588c9074f1d1d769432056c31f854",
+   "sha256": "06b60025af4220cfa2e6308c6fc4b3f0480dbbf2af54c5ebb2ced68ac1131032"
+  },
+  {
+   "sourcePath": "data/tafsir/words/25.json.gz.b64",
+   "path": "data/tafsir/words/25.json.gz.b64",
+   "size": 24969,
+   "gitBlobSha": "061b23df2ca89e3a98529e09546a584905a58bbf",
+   "sha256": "ea19e787958ab9a3c26f706f7a4da4c96967bf653744370c4615d7320c5f5839"
+  },
+  {
+   "sourcePath": "data/tafsir/words/26.json.gz.b64",
+   "path": "data/tafsir/words/26.json.gz.b64",
+   "size": 29139,
+   "gitBlobSha": "c10655d1455818cb0c124b9c9883aa71d8aa2b34",
+   "sha256": "a1bf9fcaa709672b9305784031ce35676024e6fb00091ca132bd39322bbc0469"
+  },
+  {
+   "sourcePath": "data/tafsir/words/27.json.gz.b64",
+   "path": "data/tafsir/words/27.json.gz.b64",
+   "size": 29666,
+   "gitBlobSha": "e9e169a180c4535aeeebc00d6ac97cc02019c4a3",
+   "sha256": "b1cd9b6138417992267a253d5e653518e37d09791f5a95f0c31844c15d6fbfb4"
+  },
+  {
+   "sourcePath": "data/tafsir/words/28.json.gz.b64",
+   "path": "data/tafsir/words/28.json.gz.b64",
+   "size": 32916,
+   "gitBlobSha": "39a928d475440db087628f221e8c87e6aa0f4f2a",
+   "sha256": "35bf33cb18864b138a69aacba2e9efc188a790af0c249e7b2515494223e39200"
+  },
+  {
+   "sourcePath": "data/tafsir/words/29.json.gz.b64",
+   "path": "data/tafsir/words/29.json.gz.b64",
+   "size": 26067,
+   "gitBlobSha": "2b6f4fee43f0cee183e220006821bd9cb6dd9265",
+   "sha256": "0118c123aa9fdf08c472eb583d6e6ac112529558299e2e40737ebc152061ba5b"
+  },
+  {
+   "sourcePath": "data/tafsir/words/3.json.gz.b64",
+   "path": "data/tafsir/words/3.json.gz.b64",
+   "size": 100344,
+   "gitBlobSha": "56b1d81795647c12a43870ee517a79126d8957b8",
+   "sha256": "cbedabb88727ff70fc899d4a93bf0cd37d86fc7ef4a7fe6ee047513d51e91656"
+  },
+  {
+   "sourcePath": "data/tafsir/words/30.json.gz.b64",
+   "path": "data/tafsir/words/30.json.gz.b64",
+   "size": 20559,
+   "gitBlobSha": "4214e25a9dbcc3894ce03cd322e20b2d0a4e83b5",
+   "sha256": "e89d9bd264156fd72f5dbbd15e75a69ce1ca5f3ce8abde1fc0c85f875babd183"
+  },
+  {
+   "sourcePath": "data/tafsir/words/31.json.gz.b64",
+   "path": "data/tafsir/words/31.json.gz.b64",
+   "size": 15368,
+   "gitBlobSha": "708de21847346053688983812c5293c275cfa3f0",
+   "sha256": "18b4dfbb59d9ab891fc061d07d4e2e61b3d4096454e5898447ff7a2aff77a5ef"
+  },
+  {
+   "sourcePath": "data/tafsir/words/32.json.gz.b64",
+   "path": "data/tafsir/words/32.json.gz.b64",
+   "size": 11538,
+   "gitBlobSha": "2a4e79f3a200954d71b9883371d11fb04c3c6f2f",
+   "sha256": "b16b172c71a4a7e009568027815929a729ba080dd47a72fa39c4186e9f7d4fef"
+  },
+  {
+   "sourcePath": "data/tafsir/words/33.json.gz.b64",
+   "path": "data/tafsir/words/33.json.gz.b64",
+   "size": 30991,
+   "gitBlobSha": "a523d33d4cc596786b55f40f078dd9608ba308c0",
+   "sha256": "31b7e5ebbca1bc40d703a353a3d3fcce55e5e028d12a2719988cfd1b573cf3ae"
+  },
+  {
+   "sourcePath": "data/tafsir/words/34.json.gz.b64",
+   "path": "data/tafsir/words/34.json.gz.b64",
+   "size": 22715,
+   "gitBlobSha": "aa9db0f77cd8f8004b37821dec7d69f1ae10712a",
+   "sha256": "90a2217a048ce3eb22d8caaf995c9906a531a27c299ac0671069bd8fd6e2422f"
+  },
+  {
+   "sourcePath": "data/tafsir/words/35.json.gz.b64",
+   "path": "data/tafsir/words/35.json.gz.b64",
+   "size": 21220,
+   "gitBlobSha": "ef320d7fcdde5920db67224b7c3a9617d3bb82af",
+   "sha256": "20f113e197dcfc5916968157e574d1ef4577d7392fb7321496051981ea46cd4d"
+  },
+  {
+   "sourcePath": "data/tafsir/words/36.json.gz.b64",
+   "path": "data/tafsir/words/36.json.gz.b64",
+   "size": 18651,
+   "gitBlobSha": "03ad9246caaabc82f371bc8db58f97ddf9a42f3c",
+   "sha256": "a99790fb080041a63f127b3fcec36b1886e44325c4c86e34126e91e9b1975155"
+  },
+  {
+   "sourcePath": "data/tafsir/words/37.json.gz.b64",
+   "path": "data/tafsir/words/37.json.gz.b64",
+   "size": 21386,
+   "gitBlobSha": "958bb0d2e1851b822e63157a182f089483adcd1a",
+   "sha256": "6e1bb9295af495d28caf15a32a1903571d923deb9dba719753381f5d6835e016"
+  },
+  {
+   "sourcePath": "data/tafsir/words/38.json.gz.b64",
+   "path": "data/tafsir/words/38.json.gz.b64",
+   "size": 20653,
+   "gitBlobSha": "18948c2794574fcda316bc1a3234ee4950b33066",
+   "sha256": "40e8421c0ddc956fe9265588449188d01861a1edb38f45d87158bbde36752c85"
+  },
+  {
+   "sourcePath": "data/tafsir/words/39.json.gz.b64",
+   "path": "data/tafsir/words/39.json.gz.b64",
+   "size": 29098,
+   "gitBlobSha": "a28ad52e3864b6d4fd954fbb4fbf54d8f2daab11",
+   "sha256": "d17515b74cca72366501be143d9afb5460ab46df8ffb9760dcf5c2f5fc6510d4"
+  },
+  {
+   "sourcePath": "data/tafsir/words/4.json.gz.b64",
+   "path": "data/tafsir/words/4.json.gz.b64",
+   "size": 103683,
+   "gitBlobSha": "17d733ce15ebaa0c39930de2168f8cd6ae57afe0",
+   "sha256": "82f2ab2f421fe574a42100297475d0ad2b8236ac605e7921b7783821e58a3de8"
+  },
+  {
+   "sourcePath": "data/tafsir/words/40.json.gz.b64",
+   "path": "data/tafsir/words/40.json.gz.b64",
+   "size": 30022,
+   "gitBlobSha": "f6e8ca0af970a1e2a4bd0df5fee2ce83c3cc5295",
+   "sha256": "61b93d87ca7b3f1ffecd18d5f77684b5df1faf399c554519d8765f061e6554f5"
+  },
+  {
+   "sourcePath": "data/tafsir/words/41.json.gz.b64",
+   "path": "data/tafsir/words/41.json.gz.b64",
+   "size": 21516,
+   "gitBlobSha": "1353b4b016586b1b290ea2ba93362c4a0e69c84d",
+   "sha256": "a8f73faa08be9a91dae1eba4c7f7307899917e22e58ecfdc7c68a8f571677208"
+  },
+  {
+   "sourcePath": "data/tafsir/words/42.json.gz.b64",
+   "path": "data/tafsir/words/42.json.gz.b64",
+   "size": 20734,
+   "gitBlobSha": "831ae58374fa67289cbb3ae81158ae0ef5c94a9f",
+   "sha256": "6c10ea36d2e9494786b360dd17f6971746e49a44a1b2b68faf7046eea12a840d"
+  },
+  {
+   "sourcePath": "data/tafsir/words/43.json.gz.b64",
+   "path": "data/tafsir/words/43.json.gz.b64",
+   "size": 22951,
+   "gitBlobSha": "53c44578f965f990800c34564195799358f986e2",
+   "sha256": "69bc751279a4893d256cb4dc3df6c2f24103442f41390e7e0d610241e2dad353"
+  },
+  {
+   "sourcePath": "data/tafsir/words/44.json.gz.b64",
+   "path": "data/tafsir/words/44.json.gz.b64",
+   "size": 10614,
+   "gitBlobSha": "2b91e7631652cd6bfd962f3bb6391a05101c380a",
+   "sha256": "63ed4ce7567a6b2e9c9cee15ec65e53da68fb2b6e89e06c79a0d23f63acd008f"
+  },
+  {
+   "sourcePath": "data/tafsir/words/45.json.gz.b64",
+   "path": "data/tafsir/words/45.json.gz.b64",
+   "size": 14019,
+   "gitBlobSha": "6bff7b050f136d7436df11ce2bf0d076b5eb0504",
+   "sha256": "9093c18c71b9831943424e0b310a9715abd64c069b749a0529a4ac886d70185d"
+  },
+  {
+   "sourcePath": "data/tafsir/words/46.json.gz.b64",
+   "path": "data/tafsir/words/46.json.gz.b64",
+   "size": 17597,
+   "gitBlobSha": "1596398872557250e27a11f5ab77b55ebbdb9522",
+   "sha256": "b0db00710fb8dd8bcf2e96498ef659e67a39ba2e9704e6d9e45f0f85b38ba3b9"
+  },
+  {
+   "sourcePath": "data/tafsir/words/47.json.gz.b64",
+   "path": "data/tafsir/words/47.json.gz.b64",
+   "size": 14703,
+   "gitBlobSha": "ace6df9f79067a1103f56d70a1a623903044fffe",
+   "sha256": "7473f984545eacf3c5e16d013cbdbe741e8c2c1ad57f9b09cd2a72dbe161cc62"
+  },
+  {
+   "sourcePath": "data/tafsir/words/48.json.gz.b64",
+   "path": "data/tafsir/words/48.json.gz.b64",
+   "size": 14485,
+   "gitBlobSha": "a43c0cf96fffc3476e0234b727704cf8e734ee2d",
+   "sha256": "60a6f184177c3fd4cb3f235c960e5a42d9c3f1b6f7669c04860703707763b618"
+  },
+  {
+   "sourcePath": "data/tafsir/words/49.json.gz.b64",
+   "path": "data/tafsir/words/49.json.gz.b64",
+   "size": 9139,
+   "gitBlobSha": "b3802e0d984216fa2edb1fab189c045acb620a46",
+   "sha256": "eabf7966bcd259b00db650db36bf20ff0a8be4c8c85fb2501b320365f46c7b95"
+  },
+  {
+   "sourcePath": "data/tafsir/words/5.json.gz.b64",
+   "path": "data/tafsir/words/5.json.gz.b64",
+   "size": 78901,
+   "gitBlobSha": "caf1c58ff35c4f980de247a46dd94acaa65c96e7",
+   "sha256": "7a90a9822664c88561ce6c10010b1faeed8a5323cdcad1274f73ce68c290f0c7"
+  },
+  {
+   "sourcePath": "data/tafsir/words/50.json.gz.b64",
+   "path": "data/tafsir/words/50.json.gz.b64",
+   "size": 11437,
+   "gitBlobSha": "610e1500fb0d10f8d892d854fc327688a6915c48",
+   "sha256": "8fb879a373aeb798477df9d0266298cb754a2cb547881e96374fd1d34ba5ae5a"
+  },
+  {
+   "sourcePath": "data/tafsir/words/51.json.gz.b64",
+   "path": "data/tafsir/words/51.json.gz.b64",
+   "size": 11619,
+   "gitBlobSha": "7a0cacb65f1377f4f4dd46b4508a6c639b1f0d88",
+   "sha256": "a7429e4e3a39eb3a2999b0b4f94901af688a29cb6f19c175a3301efb4a10d28f"
+  },
+  {
+   "sourcePath": "data/tafsir/words/52.json.gz.b64",
+   "path": "data/tafsir/words/52.json.gz.b64",
+   "size": 9727,
+   "gitBlobSha": "45ecd7676cff1be64db3d659ec8ad1ed4401c140",
+   "sha256": "8f094d94904e2ebc75aff8c27a963b740ac76dda23351772dfedc96c8008770f"
+  },
+  {
+   "sourcePath": "data/tafsir/words/53.json.gz.b64",
+   "path": "data/tafsir/words/53.json.gz.b64",
+   "size": 10789,
+   "gitBlobSha": "711bbbf933fe14ea716bbba9b030f281d2e6746d",
+   "sha256": "0bde9b61c49c64a48dd32f4fc0a99ddf5e4dfbccbfc5ac4d9c6c7b1b2f051484"
+  },
+  {
+   "sourcePath": "data/tafsir/words/54.json.gz.b64",
+   "path": "data/tafsir/words/54.json.gz.b64",
+   "size": 9326,
+   "gitBlobSha": "55c9ff8f5361596b9f21287c3afcfadada9d6a82",
+   "sha256": "60c37c474bf61d13b9a62fe2111b0d1bd65025a23345089143f016a3e63ea3be"
+  },
+  {
+   "sourcePath": "data/tafsir/words/55.json.gz.b64",
+   "path": "data/tafsir/words/55.json.gz.b64",
+   "size": 8162,
+   "gitBlobSha": "d152b12adbd69aecc0c38a36ab18f09c7c2125d6",
+   "sha256": "7c5e8142f79f97fad43f186c2def56acebaf151d496e3bcf5883262f19384465"
+  },
+  {
+   "sourcePath": "data/tafsir/words/56.json.gz.b64",
+   "path": "data/tafsir/words/56.json.gz.b64",
+   "size": 10655,
+   "gitBlobSha": "13c5850e1795cad45c444f50f5b21946c952636b",
+   "sha256": "cc437f17abc2da658874033ac5e6c4d423e96ccc766ca341d1d05855538c12b5"
+  },
+  {
+   "sourcePath": "data/tafsir/words/57.json.gz.b64",
+   "path": "data/tafsir/words/57.json.gz.b64",
+   "size": 15927,
+   "gitBlobSha": "cc9ee421c17a69b6300bd03ee08f86255b727166",
+   "sha256": "e69e36c307320f9948f1c4799366a1d8815ec19e4dd38a403b6a478dc05df0dd"
+  },
+  {
+   "sourcePath": "data/tafsir/words/58.json.gz.b64",
+   "path": "data/tafsir/words/58.json.gz.b64",
+   "size": 12235,
+   "gitBlobSha": "20f03de13d4c222ee820f627fd8e8110669365f8",
+   "sha256": "4ae08557259ff08242163475356e7f2bb519a31c050a32bdda902e4d1c5217b4"
+  },
+  {
+   "sourcePath": "data/tafsir/words/59.json.gz.b64",
+   "path": "data/tafsir/words/59.json.gz.b64",
+   "size": 13407,
+   "gitBlobSha": "156418021ea8d9888ac680b449f753349414c203",
+   "sha256": "c733918a0e3e20f4f2e12719126cdf09b57cc85ddf3c73902e69e0321f7f2180"
+  },
+  {
+   "sourcePath": "data/tafsir/words/6.json.gz.b64",
+   "path": "data/tafsir/words/6.json.gz.b64",
+   "size": 85337,
+   "gitBlobSha": "fe5dc4b37e4c2bae41a48674e7519b8b17283892",
+   "sha256": "afc5768679898031e25d314d31c8dd65a195e26f240b94ff71d8a52cbd98813c"
+  },
+  {
+   "sourcePath": "data/tafsir/words/60.json.gz.b64",
+   "path": "data/tafsir/words/60.json.gz.b64",
+   "size": 9524,
+   "gitBlobSha": "0e57865d366b328cf5a5309873fb1547ea2c5f65",
+   "sha256": "021d7e887465ca261f71d237d2a49582ad9b03a938458b4090641e2744cd55e9"
+  },
+  {
+   "sourcePath": "data/tafsir/words/61.json.gz.b64",
+   "path": "data/tafsir/words/61.json.gz.b64",
+   "size": 7214,
+   "gitBlobSha": "b2cfd3867fcb270bd2140dbc4d7aa3c0dc8cdc60",
+   "sha256": "ed05f61f49038085772cfef78f4fa0fe14497d6ba562ca80c764a2920c5809ad"
+  },
+  {
+   "sourcePath": "data/tafsir/words/62.json.gz.b64",
+   "path": "data/tafsir/words/62.json.gz.b64",
+   "size": 6351,
+   "gitBlobSha": "f50bcfd1c660c38d59cc2be28cba52f32f1dbf17",
+   "sha256": "6dfac1845697ef49dc547b5569bcbef144c973b9a6fb212c5f0c1f10690cad47"
+  },
+  {
+   "sourcePath": "data/tafsir/words/63.json.gz.b64",
+   "path": "data/tafsir/words/63.json.gz.b64",
+   "size": 6412,
+   "gitBlobSha": "d4fc356895eb51cb3c879fb4cead34c2f4a8c1f8",
+   "sha256": "ee6a4beeacad04af3722e04aad8ea67c1d4a5a3f6c1047484a18534f3d45c1e3"
+  },
+  {
+   "sourcePath": "data/tafsir/words/64.json.gz.b64",
+   "path": "data/tafsir/words/64.json.gz.b64",
+   "size": 9200,
+   "gitBlobSha": "e460e05e7f295d3dacaae3f749aece43ab2ebfba",
+   "sha256": "960f65562ff9921358eed56d1e542e436ef602de461d77a4d50a838ccfb23606"
+  },
+  {
+   "sourcePath": "data/tafsir/words/65.json.gz.b64",
+   "path": "data/tafsir/words/65.json.gz.b64",
+   "size": 8604,
+   "gitBlobSha": "38dc0bb5ad0895fdb6f4d292849e9a286924d680",
+   "sha256": "4e0ccef5d36a08d556bd3ecbe160eb8aa9de84ee4b91a2e5bc8807e5a31ffde8"
+  },
+  {
+   "sourcePath": "data/tafsir/words/66.json.gz.b64",
+   "path": "data/tafsir/words/66.json.gz.b64",
+   "size": 8041,
+   "gitBlobSha": "a9a26de974d6904e1f8a60ce53593190c81f25ef",
+   "sha256": "5c7b05b9811f5bc0b3b88a429dae738bc83c88033e5f6527b9cc314b1ce783a9"
+  },
+  {
+   "sourcePath": "data/tafsir/words/67.json.gz.b64",
+   "path": "data/tafsir/words/67.json.gz.b64",
+   "size": 9399,
+   "gitBlobSha": "6eba00579aa12b1ad0aef0bdc5143755fbe02b01",
+   "sha256": "f6efccb0387d0dafc7d4c8afba3d8dd03cee86d1dcc4eb545f4b277185bddec3"
+  },
+  {
+   "sourcePath": "data/tafsir/words/68.json.gz.b64",
+   "path": "data/tafsir/words/68.json.gz.b64",
+   "size": 9638,
+   "gitBlobSha": "577cbfefba421857ff65f9163759eeb1e66171ed",
+   "sha256": "3e9463df3e85a08b44dc9c6cad8c36e057ce9190b15745d3391838723db3a3ef"
+  },
+  {
+   "sourcePath": "data/tafsir/words/69.json.gz.b64",
+   "path": "data/tafsir/words/69.json.gz.b64",
+   "size": 8531,
+   "gitBlobSha": "60eec25bbd0faf007bc979bf63c9c86d8a997cf3",
+   "sha256": "2844befbb4a1201790ebc1e01e8c7b4a7b36924516124b326c180ef2178b2346"
+  },
+  {
+   "sourcePath": "data/tafsir/words/7.json.gz.b64",
+   "path": "data/tafsir/words/7.json.gz.b64",
+   "size": 82099,
+   "gitBlobSha": "66cddd29c8e828c8655bf33b919d1fd03e3434a8",
+   "sha256": "ba4228cd9fb5d9db0b78b3c4bb1666ec00ce8d3c9a540b49ef6a72f76782720e"
+  },
+  {
+   "sourcePath": "data/tafsir/words/70.json.gz.b64",
+   "path": "data/tafsir/words/70.json.gz.b64",
+   "size": 7295,
+   "gitBlobSha": "798431ac705fe0f886c0c79bebd263408fc2c554",
+   "sha256": "8ac9b90a4569f450b2887d3dee9a680e0be92d8764101e55cfc720d38b940d7d"
+  },
+  {
+   "sourcePath": "data/tafsir/words/71.json.gz.b64",
+   "path": "data/tafsir/words/71.json.gz.b64",
+   "size": 7251,
+   "gitBlobSha": "f33104595f79dfd154ede40bed891d861ce24ef6",
+   "sha256": "df109f310c53ab252410a6d3377010fb34e55b690fccc8f2e5808c1aa119a70c"
+  },
+  {
+   "sourcePath": "data/tafsir/words/72.json.gz.b64",
+   "path": "data/tafsir/words/72.json.gz.b64",
+   "size": 8158,
+   "gitBlobSha": "5a0060f1b286afc945588f9fed8406b3f289cb5a",
+   "sha256": "198270f8f6b0636185c509f33ff9c22ad012ff6ce21ae01ee5e66cc1a0a70f6d"
+  },
+  {
+   "sourcePath": "data/tafsir/words/73.json.gz.b64",
+   "path": "data/tafsir/words/73.json.gz.b64",
+   "size": 7405,
+   "gitBlobSha": "3403446efb4bab947dd12666dcf7580001976ebf",
+   "sha256": "b716d226ce0ab08d619acd990a561a591fe9281e033d5973afd3afa2f6c2cf7b"
+  },
+  {
+   "sourcePath": "data/tafsir/words/74.json.gz.b64",
+   "path": "data/tafsir/words/74.json.gz.b64",
+   "size": 7790,
+   "gitBlobSha": "1f8f2ceb3b881befeb5a33155ec817ba7868ae04",
+   "sha256": "7f5fa2870fa4dc5c2277354143265ba958432c10042932e654d479845c2a4c8c"
+  },
+  {
+   "sourcePath": "data/tafsir/words/75.json.gz.b64",
+   "path": "data/tafsir/words/75.json.gz.b64",
+   "size": 5723,
+   "gitBlobSha": "9f72c6544352506b4a38c29832c68e32d98f02d2",
+   "sha256": "fdb1c828378bb9510923d6a5fecab0ed38241a934aef12dab5006fd19d1836c1"
+  },
+  {
+   "sourcePath": "data/tafsir/words/76.json.gz.b64",
+   "path": "data/tafsir/words/76.json.gz.b64",
+   "size": 7992,
+   "gitBlobSha": "43aed73bcceb80ac33bf74a20f12ce97677b5e37",
+   "sha256": "838dc35720605ec7b0d90b89a153081b40eb70b7884ec2b798f63f39628894da"
+  },
+  {
+   "sourcePath": "data/tafsir/words/77.json.gz.b64",
+   "path": "data/tafsir/words/77.json.gz.b64",
+   "size": 5241,
+   "gitBlobSha": "483194dbd78868f44abfc4e6e7113acb34e3a9e3",
+   "sha256": "e877a38b91736238e594e4dca5001d9384790176c6cd56f20320e5028a5c108e"
+  },
+  {
+   "sourcePath": "data/tafsir/words/78.json.gz.b64",
+   "path": "data/tafsir/words/78.json.gz.b64",
+   "size": 6606,
+   "gitBlobSha": "7d67b4a0ec5e82e8ec57bdb652392c34f534c273",
+   "sha256": "f9e697afbcefabd2a67b0b74ed88972554939c8ea9079fce7627ddec76e181c6"
+  },
+  {
+   "sourcePath": "data/tafsir/words/79.json.gz.b64",
+   "path": "data/tafsir/words/79.json.gz.b64",
+   "size": 6764,
+   "gitBlobSha": "f05da2f14173cff472614e7dd637c3d4211766e0",
+   "sha256": "3588b55409a15088d02c8897c6fc72a150108adc360aca58d1739f5d523d7265"
+  },
+  {
+   "sourcePath": "data/tafsir/words/8.json.gz.b64",
+   "path": "data/tafsir/words/8.json.gz.b64",
+   "size": 30679,
+   "gitBlobSha": "2c297477683a56bc35adae2f0ed3ae248a9cefc9",
+   "sha256": "b5655b76d097ea5b41f5085e741cfbb007421fe79d1c3f6c4bb4a0e31a57b7c3"
+  },
+  {
+   "sourcePath": "data/tafsir/words/80.json.gz.b64",
+   "path": "data/tafsir/words/80.json.gz.b64",
+   "size": 4803,
+   "gitBlobSha": "5c4105401497d2d400aa62abe848cde06c4cb83b",
+   "sha256": "4d411706cbc3113ae94f521a5e73f30104bc44fa598b11332da6974df700f491"
+  },
+  {
+   "sourcePath": "data/tafsir/words/81.json.gz.b64",
+   "path": "data/tafsir/words/81.json.gz.b64",
+   "size": 4138,
+   "gitBlobSha": "c05c5f50948a6ee1396692e3ae73c137ce16a933",
+   "sha256": "cd24745468e3caf469951b37addaa545687ccff89ff72ebabfb043861cf1306c"
+  },
+  {
+   "sourcePath": "data/tafsir/words/82.json.gz.b64",
+   "path": "data/tafsir/words/82.json.gz.b64",
+   "size": 3080,
+   "gitBlobSha": "e752a4f7056a04389e049eb338bfbb632315c73f",
+   "sha256": "797e4be31899f71ff12623fd66fa0adf8e62a1272ae1f1ac83bca962bd832f15"
+  },
+  {
+   "sourcePath": "data/tafsir/words/83.json.gz.b64",
+   "path": "data/tafsir/words/83.json.gz.b64",
+   "size": 5261,
+   "gitBlobSha": "c5fc6d84ef1a7139584f911e82960bfd6e61a052",
+   "sha256": "eed3bd9bcbe7a63de5bc076a386b89b6358700ba146c61c384015d2893a400f4"
+  },
+  {
+   "sourcePath": "data/tafsir/words/84.json.gz.b64",
+   "path": "data/tafsir/words/84.json.gz.b64",
+   "size": 4325,
+   "gitBlobSha": "c44a2d6258dc10b3b2bf715fbdac3f5fea2c8ddc",
+   "sha256": "fcd99f4ce31b5ff8bbaa7cb8d03ba41c37b53dda645842beeba5029a91738368"
+  },
+  {
+   "sourcePath": "data/tafsir/words/85.json.gz.b64",
+   "path": "data/tafsir/words/85.json.gz.b64",
+   "size": 5155,
+   "gitBlobSha": "dd3b1a5620c435e6c40ba18a81fac8550685b5bc",
+   "sha256": "0072423a26416924f60658bb20443e874a8d971db27fd99e56fc6be43c9c786d"
+  },
+  {
+   "sourcePath": "data/tafsir/words/86.json.gz.b64",
+   "path": "data/tafsir/words/86.json.gz.b64",
+   "size": 2335,
+   "gitBlobSha": "e0805aff349660dc6966ead9d399cb067f5a71ed",
+   "sha256": "98af50bbfd656325c6f923b21fc7d2daaed6566f421fc2cb6542b4c716d35491"
+  },
+  {
+   "sourcePath": "data/tafsir/words/87.json.gz.b64",
+   "path": "data/tafsir/words/87.json.gz.b64",
+   "size": 3283,
+   "gitBlobSha": "cac4080e1500a237811796bf097683d477501246",
+   "sha256": "33a21b343fb7650f68aa3795c86bbf0a03385d392730892c7fb6da0a8478b2ca"
+  },
+  {
+   "sourcePath": "data/tafsir/words/88.json.gz.b64",
+   "path": "data/tafsir/words/88.json.gz.b64",
+   "size": 3186,
+   "gitBlobSha": "393bad2dafaa548146436b61262280abe6c8a340",
+   "sha256": "f78130be026a7f330401d03bf9fa7a5396b3c7f80b6973d975dbe330d2934acd"
+  },
+  {
+   "sourcePath": "data/tafsir/words/89.json.gz.b64",
+   "path": "data/tafsir/words/89.json.gz.b64",
+   "size": 5455,
+   "gitBlobSha": "97daa3c311022cdae47d428af71ce89f55ef6c21",
+   "sha256": "76bf11b4253321762fb35f33627ec3a570ac4282f8dd0dd55b8d4fc7f4fd09a8"
+  },
+  {
+   "sourcePath": "data/tafsir/words/9.json.gz.b64",
+   "path": "data/tafsir/words/9.json.gz.b64",
+   "size": 55979,
+   "gitBlobSha": "97efa847bc195b1a7091219f5c77871b8364f86b",
+   "sha256": "6277dc9fd4bfdaa1d052b6874c30b746285acf6ceb630165d4cb7632fad3b6f9"
+  },
+  {
+   "sourcePath": "data/tafsir/words/90.json.gz.b64",
+   "path": "data/tafsir/words/90.json.gz.b64",
+   "size": 3984,
+   "gitBlobSha": "742c37b1f4ed7bc2329dcb9921d0361466bbbacb",
+   "sha256": "778e2c5ad48dde81dc5135f1318f06b55a68ded68a1e6f1affbaf50c786604db"
+  },
+  {
+   "sourcePath": "data/tafsir/words/91.json.gz.b64",
+   "path": "data/tafsir/words/91.json.gz.b64",
+   "size": 3287,
+   "gitBlobSha": "86b1fa2908f825f7122bf736425baf81f3dc8a1a",
+   "sha256": "0a64a5422e957c96498d26de69d3361a77d79767f7fa5d67c465da49cc27847b"
+  },
+  {
+   "sourcePath": "data/tafsir/words/92.json.gz.b64",
+   "path": "data/tafsir/words/92.json.gz.b64",
+   "size": 2752,
+   "gitBlobSha": "5e54b3b19c618762bfa06fc0ceb77fdd8c85a8e0",
+   "sha256": "fb613911d901d98bb5796790c12ca572be346349e9591e5c4e13a2d607b48ad1"
+  },
+  {
+   "sourcePath": "data/tafsir/words/93.json.gz.b64",
+   "path": "data/tafsir/words/93.json.gz.b64",
+   "size": 2002,
+   "gitBlobSha": "f3a15827f701ede13f7257abdc3c7f90ef2034d1",
+   "sha256": "4c2500fff02e5d4e96ce51d0e723c1b110a7724298fc7bce5472508daf3c509e"
+  },
+  {
+   "sourcePath": "data/tafsir/words/94.json.gz.b64",
+   "path": "data/tafsir/words/94.json.gz.b64",
+   "size": 1605,
+   "gitBlobSha": "ae23790f60a52f06c747f3f63f61e0166af18ced",
+   "sha256": "07fbea1a5a2b482cfa2634e64e0795264ad309a34d022540a00af1eff3652ddc"
+  },
+  {
+   "sourcePath": "data/tafsir/words/95.json.gz.b64",
+   "path": "data/tafsir/words/95.json.gz.b64",
+   "size": 2112,
+   "gitBlobSha": "c188a7a3cdae47b8af114f88fd599f8c328fdb79",
+   "sha256": "373e64c9b24f5c0a515e312279d482a4a6e89a95212c9234a183588b7872e067"
+  },
+  {
+   "sourcePath": "data/tafsir/words/96.json.gz.b64",
+   "path": "data/tafsir/words/96.json.gz.b64",
+   "size": 3984,
+   "gitBlobSha": "bc4334898dcf1fc180e579a11f5bcd4cd2da68c8",
+   "sha256": "4fb3d1bfef31ee1662d8fe631e942359aa031bc4acff9711ce38bdc555561a58"
+  },
+  {
+   "sourcePath": "data/tafsir/words/97.json.gz.b64",
+   "path": "data/tafsir/words/97.json.gz.b64",
+   "size": 2197,
+   "gitBlobSha": "a55eec6938516e4e0e9e2c6dee990ca4049263b6",
+   "sha256": "c0c6e32b98c3e08fa6ed9a34e9d84798012f6ec142018e7a8b69bcbe356fadcd"
+  },
+  {
+   "sourcePath": "data/tafsir/words/98.json.gz.b64",
+   "path": "data/tafsir/words/98.json.gz.b64",
+   "size": 4118,
+   "gitBlobSha": "e04ea594482b86564d30d76651a3e344ecc9bf51",
+   "sha256": "9db5bf28646980d7b3e8713e3845e935e8f2beccd4e523a98db3d5f992ee9d82"
+  },
+  {
+   "sourcePath": "data/tafsir/words/99.json.gz.b64",
+   "path": "data/tafsir/words/99.json.gz.b64",
+   "size": 1877,
+   "gitBlobSha": "da88ee01854d3449e183865cb3f4e4dd44147a6b",
+   "sha256": "5b1d31a0d45939ea656d592fb6459c523afc4f9cb98dac07e01b6494514e3469"
+  },
+  {
+   "sourcePath": "public/data/tafsir-by-page.json",
+   "path": "public/data/tafsir-by-page.json",
+   "size": 4443409,
+   "gitBlobSha": "584b4792dbb3061490f020128db05542f44e7a31",
+   "sha256": "02f2691e82d316c0f5725e6d28663d36a2c440f339fa4e67c3fbe29691cedf89"
+  }
+ ],
+ "fileCount": 686,
+ "totalBytes": 35991150
+}
